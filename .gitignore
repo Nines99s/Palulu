@@ -17,6 +17,7 @@ release-new
 # Local temp / tooling
 .tmp/
 .cursor/
+docs/
 
 # Large generated assets (optional offline mirror; run mirror-map-tiles.mjs locally)
 public/map/

@@ -1,0 +1,4915 @@
+{
+  "meta": {
+    "source": "https://paldb.cc/js/map_data_cn.js",
+    "generatedAt": "2026-07-25T12:00:45.331Z",
+    "counts": {
+      "effigy": 360,
+      "journal": 55,
+      "skill_fruit": 31,
+      "enemy_camp": 44,
+      "skippedOffMap": 0
+    }
+  },
+  "markers": [
+    {
+      "id": "effigy-0",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -363776.78,
+      "worldY": 272943.88,
+      "mapX": 11278.63,
+      "mapY": 8065.08
+    },
+    {
+      "id": "effigy-1",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -822996.2,
+      "worldY": -455299.3,
+      "mapX": 3043.17,
+      "mapY": 13258.24
+    },
+    {
+      "id": "effigy-2",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -927026.2,
+      "worldY": -403247.66,
+      "mapX": 3631.81,
+      "mapY": 14434.68
+    },
+    {
+      "id": "effigy-3",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -795815.56,
+      "worldY": -490104.88,
+      "mapX": 2649.57,
+      "mapY": 12950.86
+    },
+    {
+      "id": "effigy-4",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -64421.47,
+      "worldY": 95773.875,
+      "mapX": 9275.08,
+      "mapY": 4679.77
+    },
+    {
+      "id": "effigy-5",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 63373.848,
+      "worldY": 34058.387,
+      "mapX": 8577.16,
+      "mapY": 3234.58
+    },
+    {
+      "id": "effigy-6",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -836733.9,
+      "worldY": -436815.38,
+      "mapX": 3252.2,
+      "mapY": 13413.6
+    },
+    {
+      "id": "effigy-7",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -37510,
+      "worldY": 442970,
+      "mapX": 13201.4,
+      "mapY": 4375.44
+    },
+    {
+      "id": "effigy-8",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -451761.8,
+      "worldY": -71656.484,
+      "mapX": 7381.66,
+      "mapY": 9060.07
+    },
+    {
+      "id": "effigy-9",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -89166.805,
+      "worldY": 375571.2,
+      "mapX": 12439.21,
+      "mapY": 4959.61
+    },
+    {
+      "id": "effigy-10",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -762176.4,
+      "worldY": -339917.84,
+      "mapX": 4347.98,
+      "mapY": 12570.45
+    },
+    {
+      "id": "effigy-11",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -666777.75,
+      "worldY": -296914.56,
+      "mapX": 4834.29,
+      "mapY": 11491.62
+    },
+    {
+      "id": "effigy-12",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -36020,
+      "worldY": 550610,
+      "mapX": 14418.67,
+      "mapY": 4358.59
+    },
+    {
+      "id": "effigy-13",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -223491.4,
+      "worldY": -51539.64,
+      "mapX": 7609.16,
+      "mapY": 6478.64
+    },
+    {
+      "id": "effigy-14",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 87402.38,
+      "worldY": 62371.13,
+      "mapX": 8897.33,
+      "mapY": 2962.84
+    },
+    {
+      "id": "effigy-15",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -1194.593,
+      "worldY": 166765.62,
+      "mapX": 10077.9,
+      "mapY": 3964.76
+    },
+    {
+      "id": "effigy-16",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 172923.05,
+      "worldY": 260092.39,
+      "mapX": 11133.3,
+      "mapY": 1995.72
+    },
+    {
+      "id": "effigy-17",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -225371.64,
+      "worldY": -103211.82,
+      "mapX": 7024.81,
+      "mapY": 6499.9
+    },
+    {
+      "id": "effigy-18",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -638559.25,
+      "worldY": -346189.44,
+      "mapX": 4277.06,
+      "mapY": 11172.5
+    },
+    {
+      "id": "effigy-19",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -729332.1,
+      "worldY": -357029.22,
+      "mapX": 4154.47,
+      "mapY": 12199.02
+    },
+    {
+      "id": "effigy-20",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -450064.38,
+      "worldY": -107654.67,
+      "mapX": 6974.57,
+      "mapY": 9040.88
+    },
+    {
+      "id": "effigy-21",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 79798.17,
+      "worldY": -28012.621,
+      "mapX": 7875.21,
+      "mapY": 3048.84
+    },
+    {
+      "id": "effigy-22",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -35090,
+      "worldY": 126840,
+      "mapX": 9626.39,
+      "mapY": 4348.07
+    },
+    {
+      "id": "effigy-23",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 84690,
+      "worldY": 259530,
+      "mapX": 11126.94,
+      "mapY": 2993.52
+    },
+    {
+      "id": "effigy-24",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -704669.2,
+      "worldY": -386894.9,
+      "mapX": 3816.73,
+      "mapY": 11920.12
+    },
+    {
+      "id": "effigy-25",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -655858.56,
+      "worldY": -463511.1,
+      "mapX": 2950.31,
+      "mapY": 11368.14
+    },
+    {
+      "id": "effigy-26",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 98100,
+      "worldY": 77360,
+      "mapX": 9066.84,
+      "mapY": 2841.87
+    },
+    {
+      "id": "effigy-27",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 93630.24,
+      "worldY": 7813.876,
+      "mapX": 8280.36,
+      "mapY": 2892.42
+    },
+    {
+      "id": "effigy-28",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 84166,
+      "worldY": 71646,
+      "mapX": 9002.22,
+      "mapY": 2999.44
+    },
+    {
+      "id": "effigy-29",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 13358.703,
+      "worldY": 36095.484,
+      "mapX": 8600.19,
+      "mapY": 3800.18
+    },
+    {
+      "id": "effigy-30",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -349638.6,
+      "worldY": -7258.1973,
+      "mapX": 8109.92,
+      "mapY": 7905.2
+    },
+    {
+      "id": "effigy-31",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -639045,
+      "worldY": -221154.42,
+      "mapX": 5691.04,
+      "mapY": 11178
+    },
+    {
+      "id": "effigy-32",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -592896.4,
+      "worldY": -169670.72,
+      "mapX": 6273.25,
+      "mapY": 10656.12
+    },
+    {
+      "id": "effigy-33",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 96670,
+      "worldY": 294990,
+      "mapX": 11527.94,
+      "mapY": 2858.04
+    },
+    {
+      "id": "effigy-34",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -623477.56,
+      "worldY": -228131.78,
+      "mapX": 5612.13,
+      "mapY": 11001.95
+    },
+    {
+      "id": "effigy-35",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -98829.62,
+      "worldY": 121683.375,
+      "mapX": 9568.08,
+      "mapY": 5068.88
+    },
+    {
+      "id": "effigy-36",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -608479.4,
+      "worldY": -126420.77,
+      "mapX": 6762.35,
+      "mapY": 10832.34
+    },
+    {
+      "id": "effigy-37",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -571482.8,
+      "worldY": -289720.78,
+      "mapX": 4915.64,
+      "mapY": 10413.96
+    },
+    {
+      "id": "effigy-38",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 32445.771,
+      "worldY": 114013.63,
+      "mapX": 9481.34,
+      "mapY": 3584.33
+    },
+    {
+      "id": "effigy-39",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -393209.9,
+      "worldY": -206295.75,
+      "mapX": 5859.07,
+      "mapY": 8397.93
+    },
+    {
+      "id": "effigy-40",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 203099.7,
+      "worldY": 368516.12,
+      "mapX": 12359.43,
+      "mapY": 1654.46
+    },
+    {
+      "id": "effigy-41",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -21300,
+      "worldY": 208570,
+      "mapX": 10550.65,
+      "mapY": 4192.12
+    },
+    {
+      "id": "effigy-42",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -558307.6,
+      "worldY": -617707.06,
+      "mapX": 1206.56,
+      "mapY": 10264.97
+    },
+    {
+      "id": "effigy-43",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -168650,
+      "worldY": 574690,
+      "mapX": 14690.98,
+      "mapY": 5858.46
+    },
+    {
+      "id": "effigy-44",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -764070,
+      "worldY": -116230,
+      "mapX": 6877.59,
+      "mapY": 12591.86
+    },
+    {
+      "id": "effigy-45",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -805820,
+      "worldY": -102910,
+      "mapX": 7028.22,
+      "mapY": 13064
+    },
+    {
+      "id": "effigy-46",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -832250,
+      "worldY": -80950,
+      "mapX": 7276.56,
+      "mapY": 13362.89
+    },
+    {
+      "id": "effigy-47",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -806370,
+      "worldY": -70850,
+      "mapX": 7390.78,
+      "mapY": 13070.22
+    },
+    {
+      "id": "effigy-48",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -751550,
+      "worldY": -87070,
+      "mapX": 7207.35,
+      "mapY": 12450.28
+    },
+    {
+      "id": "effigy-49",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -775140,
+      "worldY": -65190,
+      "mapX": 7454.79,
+      "mapY": 12717.05
+    },
+    {
+      "id": "effigy-50",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -771490,
+      "worldY": -28050,
+      "mapX": 7874.79,
+      "mapY": 12675.77
+    },
+    {
+      "id": "effigy-51",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -763477.8,
+      "worldY": 35179.83,
+      "mapX": 8589.84,
+      "mapY": 12585.17
+    },
+    {
+      "id": "effigy-52",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -841200,
+      "worldY": -34110,
+      "mapX": 7806.26,
+      "mapY": 13464.1
+    },
+    {
+      "id": "effigy-53",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -820520,
+      "worldY": -13650,
+      "mapX": 8037.64,
+      "mapY": 13230.24
+    },
+    {
+      "id": "effigy-54",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -829440,
+      "worldY": 52170,
+      "mapX": 8781.97,
+      "mapY": 13331.11
+    },
+    {
+      "id": "effigy-55",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -777090,
+      "worldY": 57250,
+      "mapX": 8839.42,
+      "mapY": 12739.1
+    },
+    {
+      "id": "effigy-56",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -743640,
+      "worldY": -15540,
+      "mapX": 8016.26,
+      "mapY": 12360.83
+    },
+    {
+      "id": "effigy-57",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -793330,
+      "worldY": 4170,
+      "mapX": 8239.16,
+      "mapY": 12922.76
+    },
+    {
+      "id": "effigy-58",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -800046.7,
+      "worldY": 28960.422,
+      "mapX": 8519.5,
+      "mapY": 12998.71
+    },
+    {
+      "id": "effigy-59",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -131854.39,
+      "worldY": -123072.77,
+      "mapX": 6800.21,
+      "mapY": 5442.35
+    },
+    {
+      "id": "effigy-60",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 7327.298,
+      "worldY": -148580.77,
+      "mapX": 6511.75,
+      "mapY": 3868.39
+    },
+    {
+      "id": "effigy-61",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -2613.3462,
+      "worldY": -128534.23,
+      "mapX": 6738.45,
+      "mapY": 3980.8
+    },
+    {
+      "id": "effigy-62",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -31001.732,
+      "worldY": -28149.623,
+      "mapX": 7873.67,
+      "mapY": 4301.84
+    },
+    {
+      "id": "effigy-63",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -39432.48,
+      "worldY": -146954.39,
+      "mapX": 6530.14,
+      "mapY": 4397.18
+    },
+    {
+      "id": "effigy-64",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -54258.652,
+      "worldY": -103561.63,
+      "mapX": 7020.86,
+      "mapY": 4564.84
+    },
+    {
+      "id": "effigy-65",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -46171.168,
+      "worldY": -145089.39,
+      "mapX": 6551.23,
+      "mapY": 4473.38
+    },
+    {
+      "id": "effigy-66",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -36635.742,
+      "worldY": -154496.88,
+      "mapX": 6444.85,
+      "mapY": 4365.55
+    },
+    {
+      "id": "effigy-67",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -26300.373,
+      "worldY": -88939.81,
+      "mapX": 7186.21,
+      "mapY": 4248.67
+    },
+    {
+      "id": "effigy-68",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -15718.587,
+      "worldY": -123831.945,
+      "mapX": 6791.63,
+      "mapY": 4129.01
+    },
+    {
+      "id": "effigy-69",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 24000.049,
+      "worldY": -90318.12,
+      "mapX": 7170.62,
+      "mapY": 3679.84
+    },
+    {
+      "id": "effigy-70",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -29613.047,
+      "worldY": -62733.164,
+      "mapX": 7482.57,
+      "mapY": 4286.13
+    },
+    {
+      "id": "effigy-71",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -2174.123,
+      "worldY": -99294.164,
+      "mapX": 7069.12,
+      "mapY": 3975.84
+    },
+    {
+      "id": "effigy-72",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -57183.656,
+      "worldY": -174532.38,
+      "mapX": 6218.27,
+      "mapY": 4597.92
+    },
+    {
+      "id": "effigy-73",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -31603.006,
+      "worldY": -174971.92,
+      "mapX": 6213.3,
+      "mapY": 4308.64
+    },
+    {
+      "id": "effigy-74",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -118280,
+      "worldY": 127920,
+      "mapX": 9638.6,
+      "mapY": 5288.84
+    },
+    {
+      "id": "effigy-75",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -104410,
+      "worldY": 148540,
+      "mapX": 9871.79,
+      "mapY": 5131.99
+    },
+    {
+      "id": "effigy-76",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -110010,
+      "worldY": 134360,
+      "mapX": 9711.43,
+      "mapY": 5195.32
+    },
+    {
+      "id": "effigy-77",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -93370,
+      "worldY": 116180,
+      "mapX": 9505.84,
+      "mapY": 5007.14
+    },
+    {
+      "id": "effigy-78",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -76050,
+      "worldY": 101920,
+      "mapX": 9344.58,
+      "mapY": 4811.27
+    },
+    {
+      "id": "effigy-79",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -67410,
+      "worldY": 112370,
+      "mapX": 9462.76,
+      "mapY": 4713.57
+    },
+    {
+      "id": "effigy-80",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -72050,
+      "worldY": 126140,
+      "mapX": 9618.48,
+      "mapY": 4766.04
+    },
+    {
+      "id": "effigy-81",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -78240,
+      "worldY": 163260,
+      "mapX": 10038.25,
+      "mapY": 4836.04
+    },
+    {
+      "id": "effigy-82",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -29460,
+      "worldY": 169950,
+      "mapX": 10113.91,
+      "mapY": 4284.4
+    },
+    {
+      "id": "effigy-83",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -39520,
+      "worldY": 116950,
+      "mapX": 9514.55,
+      "mapY": 4398.17
+    },
+    {
+      "id": "effigy-84",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 9380,
+      "worldY": 123290,
+      "mapX": 9586.25,
+      "mapY": 3845.17
+    },
+    {
+      "id": "effigy-85",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 25150,
+      "worldY": 111360,
+      "mapX": 9451.33,
+      "mapY": 3666.84
+    },
+    {
+      "id": "effigy-86",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 23170,
+      "worldY": 93760,
+      "mapX": 9252.3,
+      "mapY": 3689.23
+    },
+    {
+      "id": "effigy-87",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -18370,
+      "worldY": 35380,
+      "mapX": 8592.1,
+      "mapY": 4158.99
+    },
+    {
+      "id": "effigy-88",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 12640,
+      "worldY": -11770,
+      "mapX": 8058.9,
+      "mapY": 3808.31
+    },
+    {
+      "id": "effigy-89",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 97050,
+      "worldY": -35980,
+      "mapX": 7785.11,
+      "mapY": 2853.74
+    },
+    {
+      "id": "effigy-90",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 114620,
+      "worldY": -21710,
+      "mapX": 7946.49,
+      "mapY": 2655.05
+    },
+    {
+      "id": "effigy-91",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 154130,
+      "worldY": 9300,
+      "mapX": 8297.17,
+      "mapY": 2208.24
+    },
+    {
+      "id": "effigy-92",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 125450,
+      "worldY": 43700,
+      "mapX": 8686.19,
+      "mapY": 2532.58
+    },
+    {
+      "id": "effigy-93",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 156890,
+      "worldY": 46140,
+      "mapX": 8713.78,
+      "mapY": 2177.03
+    },
+    {
+      "id": "effigy-94",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 131050,
+      "worldY": 63690,
+      "mapX": 8912.25,
+      "mapY": 2469.25
+    },
+    {
+      "id": "effigy-95",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 138070,
+      "worldY": 98190,
+      "mapX": 9302.4,
+      "mapY": 2389.86
+    },
+    {
+      "id": "effigy-96",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 86670,
+      "worldY": 77140,
+      "mapX": 9064.35,
+      "mapY": 2971.13
+    },
+    {
+      "id": "effigy-97",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 78140,
+      "worldY": 222490,
+      "mapX": 10708.07,
+      "mapY": 3067.59
+    },
+    {
+      "id": "effigy-98",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 44170,
+      "worldY": 199960,
+      "mapX": 10453.28,
+      "mapY": 3451.75
+    },
+    {
+      "id": "effigy-99",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 3650,
+      "worldY": 179700,
+      "mapX": 10224.17,
+      "mapY": 3909.97
+    },
+    {
+      "id": "effigy-100",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 21310,
+      "worldY": 104160,
+      "mapX": 9369.91,
+      "mapY": 3710.26
+    },
+    {
+      "id": "effigy-101",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": -9580,
+      "worldY": 66220,
+      "mapX": 8940.86,
+      "mapY": 4059.59
+    },
+    {
+      "id": "effigy-102",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 52970,
+      "worldY": 44790,
+      "mapX": 8698.52,
+      "mapY": 3352.23
+    },
+    {
+      "id": "effigy-103",
+      "category": "effigy",
+      "label": "燎火鹿雕像",
+      "type": "Rooby Effigy",
+      "worldX": 89730,
+      "worldY": 68030,
+      "mapX": 8961.33,
+      "mapY": 2936.52
+    },
+    {
+      "id": "effigy-104",
+      "category": "effigy",
+      "label": "八云犬雕像",
+      "type": "Yakumo Effigy",
+      "worldX": -761030,
+      "worldY": -357740,
+      "mapX": 4146.44,
+      "mapY": 12557.49
+    },
+    {
+      "id": "effigy-105",
+      "category": "effigy",
+      "label": "八云犬雕像",
+      "type": "Yakumo Effigy",
+      "worldX": -793670.56,
+      "worldY": 28823.3,
+      "mapX": 8517.95,
+      "mapY": 12926.61
+    },
+    {
+      "id": "effigy-106",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 177760,
+      "worldY": 280970,
+      "mapX": 11369.4,
+      "mapY": 1941.02
+    },
+    {
+      "id": "effigy-107",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 153970,
+      "worldY": 285020,
+      "mapX": 11415.2,
+      "mapY": 2210.05
+    },
+    {
+      "id": "effigy-108",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -68040,
+      "worldY": -256420,
+      "mapX": 5292.23,
+      "mapY": 4720.69
+    },
+    {
+      "id": "effigy-109",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 105640,
+      "worldY": 290440,
+      "mapX": 11476.49,
+      "mapY": 2756.6
+    },
+    {
+      "id": "effigy-110",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 82390,
+      "worldY": 283820,
+      "mapX": 11401.63,
+      "mapY": 3019.53
+    },
+    {
+      "id": "effigy-111",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 36610,
+      "worldY": 271050,
+      "mapX": 11257.21,
+      "mapY": 3537.24
+    },
+    {
+      "id": "effigy-112",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -397470,
+      "worldY": -433860,
+      "mapX": 3285.62,
+      "mapY": 8446.11
+    },
+    {
+      "id": "effigy-113",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -16270,
+      "worldY": 248250,
+      "mapX": 10999.38,
+      "mapY": 4135.24
+    },
+    {
+      "id": "effigy-114",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -25370,
+      "worldY": 286320,
+      "mapX": 11429.9,
+      "mapY": 4238.15
+    },
+    {
+      "id": "effigy-115",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -59500,
+      "worldY": 349900,
+      "mapX": 12148.9,
+      "mapY": 4624.11
+    },
+    {
+      "id": "effigy-116",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -94670,
+      "worldY": 365390,
+      "mapX": 12324.07,
+      "mapY": 5021.84
+    },
+    {
+      "id": "effigy-117",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -94030,
+      "worldY": 414520,
+      "mapX": 12879.67,
+      "mapY": 5014.6
+    },
+    {
+      "id": "effigy-118",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -109050,
+      "worldY": 496610,
+      "mapX": 13808,
+      "mapY": 5184.46
+    },
+    {
+      "id": "effigy-119",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -12490,
+      "worldY": 460970,
+      "mapX": 13404.96,
+      "mapY": 4092.49
+    },
+    {
+      "id": "effigy-120",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 64620,
+      "worldY": 438550,
+      "mapX": 13151.42,
+      "mapY": 3220.48
+    },
+    {
+      "id": "effigy-121",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 119140,
+      "worldY": 408730,
+      "mapX": 12814.19,
+      "mapY": 2603.93
+    },
+    {
+      "id": "effigy-122",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 180560,
+      "worldY": 385170,
+      "mapX": 12547.76,
+      "mapY": 1909.36
+    },
+    {
+      "id": "effigy-123",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 216740,
+      "worldY": 302670,
+      "mapX": 11614.79,
+      "mapY": 1500.21
+    },
+    {
+      "id": "effigy-124",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 131880,
+      "worldY": 317520,
+      "mapX": 11782.73,
+      "mapY": 2459.86
+    },
+    {
+      "id": "effigy-125",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 3610,
+      "worldY": 388720,
+      "mapX": 12587.91,
+      "mapY": 3910.42
+    },
+    {
+      "id": "effigy-126",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -9390,
+      "worldY": 291840,
+      "mapX": 11492.32,
+      "mapY": 4057.44
+    },
+    {
+      "id": "effigy-127",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 87490,
+      "worldY": 354630,
+      "mapX": 12202.39,
+      "mapY": 2961.85
+    },
+    {
+      "id": "effigy-128",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 26890,
+      "worldY": 400750,
+      "mapX": 12723.95,
+      "mapY": 3647.16
+    },
+    {
+      "id": "effigy-129",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -60960,
+      "worldY": 371580,
+      "mapX": 12394.08,
+      "mapY": 4640.63
+    },
+    {
+      "id": "effigy-130",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -44770,
+      "worldY": 438420,
+      "mapX": 13149.95,
+      "mapY": 4457.54
+    },
+    {
+      "id": "effigy-131",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 111360,
+      "worldY": 360140,
+      "mapX": 12264.7,
+      "mapY": 2691.92
+    },
+    {
+      "id": "effigy-132",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": 136200,
+      "worldY": 338080,
+      "mapX": 12015.23,
+      "mapY": 2411.01
+    },
+    {
+      "id": "effigy-133",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -61820,
+      "worldY": 445360,
+      "mapX": 13228.43,
+      "mapY": 4650.35
+    },
+    {
+      "id": "effigy-134",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -54300,
+      "worldY": 413060,
+      "mapX": 12863.16,
+      "mapY": 4565.31
+    },
+    {
+      "id": "effigy-135",
+      "category": "effigy",
+      "label": "肚肚鳄雕像",
+      "type": "Munchill Effigy",
+      "worldX": -465970,
+      "worldY": 366330,
+      "mapX": 12334.7,
+      "mapY": 9220.75
+    },
+    {
+      "id": "effigy-136",
+      "category": "effigy",
+      "label": "佩克龙雕像",
+      "type": "Relaxaurus Effigy",
+      "worldX": -20450,
+      "worldY": -132160,
+      "mapX": 6697.45,
+      "mapY": 4182.51
+    },
+    {
+      "id": "effigy-137",
+      "category": "effigy",
+      "label": "佩克龙雕像",
+      "type": "Relaxaurus Effigy",
+      "worldX": 159960,
+      "worldY": 91220,
+      "mapX": 9223.58,
+      "mapY": 2142.31
+    },
+    {
+      "id": "effigy-138",
+      "category": "effigy",
+      "label": "佩克龙雕像",
+      "type": "Relaxaurus Effigy",
+      "worldX": 40790,
+      "worldY": 388870,
+      "mapX": 12589.6,
+      "mapY": 3489.97
+    },
+    {
+      "id": "effigy-139",
+      "category": "effigy",
+      "label": "佩克龙雕像",
+      "type": "Relaxaurus Effigy",
+      "worldX": -409850,
+      "worldY": -97150,
+      "mapX": 7093.36,
+      "mapY": 8586.11
+    },
+    {
+      "id": "effigy-140",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -65670,
+      "worldY": 4620,
+      "mapX": 8244.25,
+      "mapY": 4693.89
+    },
+    {
+      "id": "effigy-141",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -63420,
+      "worldY": -6190,
+      "mapX": 8122,
+      "mapY": 4668.44
+    },
+    {
+      "id": "effigy-142",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -55100,
+      "worldY": -11450,
+      "mapX": 8062.52,
+      "mapY": 4574.36
+    },
+    {
+      "id": "effigy-143",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -65270,
+      "worldY": -17190,
+      "mapX": 7997.6,
+      "mapY": 4689.37
+    },
+    {
+      "id": "effigy-144",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -41340,
+      "worldY": -19460,
+      "mapX": 7971.93,
+      "mapY": 4418.75
+    },
+    {
+      "id": "effigy-145",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -38180,
+      "worldY": -27950,
+      "mapX": 7875.92,
+      "mapY": 4383.01
+    },
+    {
+      "id": "effigy-146",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -55500,
+      "worldY": -47200,
+      "mapX": 7658.23,
+      "mapY": 4578.88
+    },
+    {
+      "id": "effigy-147",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -76850,
+      "worldY": -68220,
+      "mapX": 7420.52,
+      "mapY": 4820.32
+    },
+    {
+      "id": "effigy-148",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -77440,
+      "worldY": -96090,
+      "mapX": 7105.35,
+      "mapY": 4826.99
+    },
+    {
+      "id": "effigy-149",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -63840,
+      "worldY": -82160,
+      "mapX": 7262.88,
+      "mapY": 4673.19
+    },
+    {
+      "id": "effigy-150",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -51440,
+      "worldY": -87750,
+      "mapX": 7199.66,
+      "mapY": 4532.97
+    },
+    {
+      "id": "effigy-151",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -49480,
+      "worldY": -109990,
+      "mapX": 6948.16,
+      "mapY": 4510.8
+    },
+    {
+      "id": "effigy-152",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -75960,
+      "worldY": -132870,
+      "mapX": 6689.42,
+      "mapY": 4810.26
+    },
+    {
+      "id": "effigy-153",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -120630,
+      "worldY": -135290,
+      "mapX": 6662.05,
+      "mapY": 5315.41
+    },
+    {
+      "id": "effigy-154",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -84330,
+      "worldY": -160450,
+      "mapX": 6377.52,
+      "mapY": 4904.91
+    },
+    {
+      "id": "effigy-155",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -39340,
+      "worldY": -166540,
+      "mapX": 6308.65,
+      "mapY": 4396.13
+    },
+    {
+      "id": "effigy-156",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -3910,
+      "worldY": -164200,
+      "mapX": 6335.12,
+      "mapY": 3995.47
+    },
+    {
+      "id": "effigy-157",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": 32920,
+      "worldY": -86950,
+      "mapX": 7208.71,
+      "mapY": 3578.97
+    },
+    {
+      "id": "effigy-158",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": 5750,
+      "worldY": -124110,
+      "mapX": 6788.48,
+      "mapY": 3886.22
+    },
+    {
+      "id": "effigy-159",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -36650,
+      "worldY": -69910,
+      "mapX": 7401.41,
+      "mapY": 4365.71
+    },
+    {
+      "id": "effigy-160",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -29760,
+      "worldY": -109580,
+      "mapX": 6952.8,
+      "mapY": 4287.8
+    },
+    {
+      "id": "effigy-161",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -40640,
+      "worldY": -79040,
+      "mapX": 7298.16,
+      "mapY": 4410.83
+    },
+    {
+      "id": "effigy-162",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -36600,
+      "worldY": -130330,
+      "mapX": 6718.14,
+      "mapY": 4365.15
+    },
+    {
+      "id": "effigy-163",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": 29500,
+      "worldY": -109230,
+      "mapX": 6956.75,
+      "mapY": 3617.64
+    },
+    {
+      "id": "effigy-164",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -16760,
+      "worldY": -114480,
+      "mapX": 6897.38,
+      "mapY": 4140.78
+    },
+    {
+      "id": "effigy-165",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -41470,
+      "worldY": -157590,
+      "mapX": 6409.87,
+      "mapY": 4420.22
+    },
+    {
+      "id": "effigy-166",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -39940,
+      "worldY": -149880,
+      "mapX": 6497.06,
+      "mapY": 4402.92
+    },
+    {
+      "id": "effigy-167",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -38440,
+      "worldY": -63780,
+      "mapX": 7470.73,
+      "mapY": 4385.95
+    },
+    {
+      "id": "effigy-168",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -18670,
+      "worldY": -50530,
+      "mapX": 7620.57,
+      "mapY": 4162.38
+    },
+    {
+      "id": "effigy-169",
+      "category": "effigy",
+      "label": "达鼠泥雕像",
+      "type": "Herbil Effigy",
+      "worldX": -39670,
+      "worldY": -47310,
+      "mapX": 7656.99,
+      "mapY": 4399.86
+    },
+    {
+      "id": "effigy-170",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -903490,
+      "worldY": -413810,
+      "mapX": 3512.36,
+      "mapY": 14168.52
+    },
+    {
+      "id": "effigy-171",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -872080,
+      "worldY": -374080,
+      "mapX": 3961.65,
+      "mapY": 13813.31
+    },
+    {
+      "id": "effigy-172",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -769950,
+      "worldY": -305290,
+      "mapX": 4739.58,
+      "mapY": 12658.36
+    },
+    {
+      "id": "effigy-173",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -740560,
+      "worldY": -246540,
+      "mapX": 5403.96,
+      "mapY": 12326
+    },
+    {
+      "id": "effigy-174",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -651870,
+      "worldY": -222000,
+      "mapX": 5681.48,
+      "mapY": 11323.03
+    },
+    {
+      "id": "effigy-175",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -580480,
+      "worldY": -292190,
+      "mapX": 4887.72,
+      "mapY": 10515.71
+    },
+    {
+      "id": "effigy-176",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -559820,
+      "worldY": -362810,
+      "mapX": 4089.1,
+      "mapY": 10282.07
+    },
+    {
+      "id": "effigy-177",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -619190,
+      "worldY": -353480,
+      "mapX": 4194.61,
+      "mapY": 10953.46
+    },
+    {
+      "id": "effigy-178",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -697430,
+      "worldY": -360000,
+      "mapX": 4120.88,
+      "mapY": 11838.25
+    },
+    {
+      "id": "effigy-179",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -720810,
+      "worldY": -359460,
+      "mapX": 4126.99,
+      "mapY": 12102.65
+    },
+    {
+      "id": "effigy-180",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -619910,
+      "worldY": -135650,
+      "mapX": 6657.98,
+      "mapY": 10961.61
+    },
+    {
+      "id": "effigy-181",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -566500,
+      "worldY": -151680,
+      "mapX": 6476.7,
+      "mapY": 10357.61
+    },
+    {
+      "id": "effigy-182",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -570220,
+      "worldY": -173120,
+      "mapX": 6234.24,
+      "mapY": 10399.68
+    },
+    {
+      "id": "effigy-183",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -564930,
+      "worldY": -230160,
+      "mapX": 5589.2,
+      "mapY": 10339.86
+    },
+    {
+      "id": "effigy-184",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -814680,
+      "worldY": -383050,
+      "mapX": 3860.21,
+      "mapY": 13164.2
+    },
+    {
+      "id": "effigy-185",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -847130,
+      "worldY": -432930,
+      "mapX": 3296.14,
+      "mapY": 13531.16
+    },
+    {
+      "id": "effigy-186",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -870010,
+      "worldY": -413650,
+      "mapX": 3514.17,
+      "mapY": 13789.9
+    },
+    {
+      "id": "effigy-187",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -544490,
+      "worldY": -286940,
+      "mapX": 4947.09,
+      "mapY": 10108.71
+    },
+    {
+      "id": "effigy-188",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -502430,
+      "worldY": -384330,
+      "mapX": 3845.74,
+      "mapY": 9633.06
+    },
+    {
+      "id": "effigy-189",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -511450,
+      "worldY": -385230,
+      "mapX": 3835.56,
+      "mapY": 9735.07
+    },
+    {
+      "id": "effigy-190",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -572100,
+      "worldY": -399660,
+      "mapX": 3672.38,
+      "mapY": 10420.94
+    },
+    {
+      "id": "effigy-191",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -590660,
+      "worldY": -486560,
+      "mapX": 2689.65,
+      "mapY": 10630.83
+    },
+    {
+      "id": "effigy-192",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -600050,
+      "worldY": -490560,
+      "mapX": 2644.42,
+      "mapY": 10737.02
+    },
+    {
+      "id": "effigy-193",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -748650,
+      "worldY": -395270,
+      "mapX": 3722.02,
+      "mapY": 12417.48
+    },
+    {
+      "id": "effigy-194",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -772070,
+      "worldY": -397300,
+      "mapX": 3699.07,
+      "mapY": 12682.33
+    },
+    {
+      "id": "effigy-195",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -769310,
+      "worldY": -450000,
+      "mapX": 3103.1,
+      "mapY": 12651.12
+    },
+    {
+      "id": "effigy-196",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -778550,
+      "worldY": -462420,
+      "mapX": 2962.65,
+      "mapY": 12755.61
+    },
+    {
+      "id": "effigy-197",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -891380,
+      "worldY": -467810,
+      "mapX": 2901.69,
+      "mapY": 14031.57
+    },
+    {
+      "id": "effigy-198",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -699730,
+      "worldY": -324580,
+      "mapX": 4521.43,
+      "mapY": 11864.26
+    },
+    {
+      "id": "effigy-199",
+      "category": "effigy",
+      "label": "新叶猿雕像",
+      "type": "Tanzee Effigy",
+      "worldX": -659810,
+      "worldY": -290910,
+      "mapX": 4902.2,
+      "mapY": 11412.82
+    },
+    {
+      "id": "effigy-200",
+      "category": "effigy",
+      "label": "秘斯媞雅雕像",
+      "type": "Lunaris Effigy",
+      "worldX": -110780,
+      "worldY": 324060,
+      "mapX": 11856.69,
+      "mapY": 5204.02
+    },
+    {
+      "id": "effigy-201",
+      "category": "effigy",
+      "label": "秘斯媞雅雕像",
+      "type": "Lunaris Effigy",
+      "worldX": -89530,
+      "worldY": 270350,
+      "mapX": 11249.3,
+      "mapY": 4963.71
+    },
+    {
+      "id": "effigy-202",
+      "category": "effigy",
+      "label": "秘斯媞雅雕像",
+      "type": "Lunaris Effigy",
+      "worldX": -257580,
+      "worldY": 185030,
+      "mapX": 10284.44,
+      "mapY": 6864.14
+    },
+    {
+      "id": "effigy-203",
+      "category": "effigy",
+      "label": "秘斯媞雅雕像",
+      "type": "Lunaris Effigy",
+      "worldX": -145050,
+      "worldY": 89690,
+      "mapX": 9206.27,
+      "mapY": 5591.57
+    },
+    {
+      "id": "effigy-204",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -795780,
+      "worldY": 50060,
+      "mapX": 8758.11,
+      "mapY": 12950.46
+    },
+    {
+      "id": "effigy-205",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -812670,
+      "worldY": 62770,
+      "mapX": 8901.85,
+      "mapY": 13141.47
+    },
+    {
+      "id": "effigy-206",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -835680,
+      "worldY": 56120,
+      "mapX": 8826.64,
+      "mapY": 13401.68
+    },
+    {
+      "id": "effigy-207",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -813100,
+      "worldY": 41850,
+      "mapX": 8665.27,
+      "mapY": 13146.33
+    },
+    {
+      "id": "effigy-208",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -833940,
+      "worldY": 22380,
+      "mapX": 8445.09,
+      "mapY": 13382
+    },
+    {
+      "id": "effigy-209",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -840380,
+      "worldY": 5090,
+      "mapX": 8249.56,
+      "mapY": 13454.83
+    },
+    {
+      "id": "effigy-210",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -816830,
+      "worldY": -2350,
+      "mapX": 8165.42,
+      "mapY": 13188.51
+    },
+    {
+      "id": "effigy-211",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -838150,
+      "worldY": -19220,
+      "mapX": 7974.65,
+      "mapY": 13429.61
+    },
+    {
+      "id": "effigy-212",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -842940,
+      "worldY": -32440,
+      "mapX": 7825.15,
+      "mapY": 13483.78
+    },
+    {
+      "id": "effigy-213",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -810720,
+      "worldY": -22400,
+      "mapX": 7938.69,
+      "mapY": 13119.41
+    },
+    {
+      "id": "effigy-214",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -838520,
+      "worldY": -8810,
+      "mapX": 8092.37,
+      "mapY": 13433.79
+    },
+    {
+      "id": "effigy-215",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -840290,
+      "worldY": -48800,
+      "mapX": 7640.14,
+      "mapY": 13453.81
+    },
+    {
+      "id": "effigy-216",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -833910,
+      "worldY": -78770,
+      "mapX": 7301.22,
+      "mapY": 13381.66
+    },
+    {
+      "id": "effigy-217",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -826120,
+      "worldY": -96960,
+      "mapX": 7095.51,
+      "mapY": 13293.57
+    },
+    {
+      "id": "effigy-218",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -805107,
+      "worldY": -109978,
+      "mapX": 6948.3,
+      "mapY": 13055.94
+    },
+    {
+      "id": "effigy-219",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -794820,
+      "worldY": -107900,
+      "mapX": 6971.79,
+      "mapY": 12939.61
+    },
+    {
+      "id": "effigy-220",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -741021.75,
+      "worldY": -102582.99,
+      "mapX": 7031.92,
+      "mapY": 12331.22
+    },
+    {
+      "id": "effigy-221",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -729500,
+      "worldY": -92910,
+      "mapX": 7141.31,
+      "mapY": 12200.92
+    },
+    {
+      "id": "effigy-222",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -752078.44,
+      "worldY": -82057.9,
+      "mapX": 7264.03,
+      "mapY": 12456.26
+    },
+    {
+      "id": "effigy-223",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -751900,
+      "worldY": -64560,
+      "mapX": 7461.91,
+      "mapY": 12454.24
+    },
+    {
+      "id": "effigy-224",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -776180,
+      "worldY": -55950,
+      "mapX": 7559.28,
+      "mapY": 12728.81
+    },
+    {
+      "id": "effigy-225",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -786660,
+      "worldY": -34190,
+      "mapX": 7805.36,
+      "mapY": 12847.33
+    },
+    {
+      "id": "effigy-226",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -753200,
+      "worldY": -26060,
+      "mapX": 7897.3,
+      "mapY": 12468.94
+    },
+    {
+      "id": "effigy-227",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -762729,
+      "worldY": 5168,
+      "mapX": 8250.44,
+      "mapY": 12576.7
+    },
+    {
+      "id": "effigy-228",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -749300,
+      "worldY": -1770,
+      "mapX": 8171.98,
+      "mapY": 12424.83
+    },
+    {
+      "id": "effigy-229",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -776370,
+      "worldY": 41610,
+      "mapX": 8662.55,
+      "mapY": 12730.96
+    },
+    {
+      "id": "effigy-230",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -807550,
+      "worldY": 46200,
+      "mapX": 8714.46,
+      "mapY": 13083.56
+    },
+    {
+      "id": "effigy-231",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -790410,
+      "worldY": 8200,
+      "mapX": 8284.73,
+      "mapY": 12889.73
+    },
+    {
+      "id": "effigy-232",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -777430,
+      "worldY": -3440,
+      "mapX": 8153.1,
+      "mapY": 12742.95
+    },
+    {
+      "id": "effigy-233",
+      "category": "effigy",
+      "label": "瞅什魔雕像",
+      "type": "Depresso Effigy",
+      "worldX": -797526.44,
+      "worldY": -74016.04,
+      "mapX": 7354.98,
+      "mapY": 12970.21
+    },
+    {
+      "id": "effigy-234",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -310470,
+      "worldY": -51430,
+      "mapX": 7610.4,
+      "mapY": 7462.25
+    },
+    {
+      "id": "effigy-235",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -369870,
+      "worldY": -49330,
+      "mapX": 7634.14,
+      "mapY": 8133.99
+    },
+    {
+      "id": "effigy-236",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -403680,
+      "worldY": -106880,
+      "mapX": 6983.33,
+      "mapY": 8516.33
+    },
+    {
+      "id": "effigy-237",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -417110,
+      "worldY": -151170,
+      "mapX": 6482.47,
+      "mapY": 8668.21
+    },
+    {
+      "id": "effigy-238",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": 81420,
+      "worldY": 512960,
+      "mapX": 13992.89,
+      "mapY": 3030.5
+    },
+    {
+      "id": "effigy-239",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -273910,
+      "worldY": -133790,
+      "mapX": 6679.01,
+      "mapY": 7048.81
+    },
+    {
+      "id": "effigy-240",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -341720,
+      "worldY": -90930,
+      "mapX": 7163.7,
+      "mapY": 7815.65
+    },
+    {
+      "id": "effigy-241",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -254730,
+      "worldY": -120200,
+      "mapX": 6832.7,
+      "mapY": 6831.91
+    },
+    {
+      "id": "effigy-242",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -307780,
+      "worldY": -118180,
+      "mapX": 6855.54,
+      "mapY": 7431.83
+    },
+    {
+      "id": "effigy-243",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -324270,
+      "worldY": -118760,
+      "mapX": 6848.98,
+      "mapY": 7618.31
+    },
+    {
+      "id": "effigy-244",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -244030,
+      "worldY": -65120,
+      "mapX": 7455.58,
+      "mapY": 6710.9
+    },
+    {
+      "id": "effigy-245",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -1005226.5,
+      "worldY": -377002.9,
+      "mapX": 3928.6,
+      "mapY": 15319.02
+    },
+    {
+      "id": "effigy-246",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -298610,
+      "worldY": -8360,
+      "mapX": 8097.46,
+      "mapY": 7328.13
+    },
+    {
+      "id": "effigy-247",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -321830,
+      "worldY": 5240,
+      "mapX": 8251.26,
+      "mapY": 7590.72
+    },
+    {
+      "id": "effigy-248",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -367430,
+      "worldY": 19600,
+      "mapX": 8413.65,
+      "mapY": 8106.39
+    },
+    {
+      "id": "effigy-249",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -425590,
+      "worldY": -14550,
+      "mapX": 8027.46,
+      "mapY": 8764.11
+    },
+    {
+      "id": "effigy-250",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -396200,
+      "worldY": -30690,
+      "mapX": 7844.94,
+      "mapY": 8431.74
+    },
+    {
+      "id": "effigy-251",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -435830,
+      "worldY": -62690,
+      "mapX": 7483.06,
+      "mapY": 8879.91
+    },
+    {
+      "id": "effigy-252",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -460340,
+      "worldY": -85870,
+      "mapX": 7220.92,
+      "mapY": 9157.08
+    },
+    {
+      "id": "effigy-253",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -457620,
+      "worldY": -113800,
+      "mapX": 6905.07,
+      "mapY": 9126.32
+    },
+    {
+      "id": "effigy-254",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -457470,
+      "worldY": -153860,
+      "mapX": 6452.05,
+      "mapY": 9124.63
+    },
+    {
+      "id": "effigy-255",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -414270,
+      "worldY": -211450,
+      "mapX": 5800.78,
+      "mapY": 8636.09
+    },
+    {
+      "id": "effigy-256",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -366560,
+      "worldY": -222270,
+      "mapX": 5678.42,
+      "mapY": 8096.55
+    },
+    {
+      "id": "effigy-257",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -316030,
+      "worldY": -221990,
+      "mapX": 5681.59,
+      "mapY": 7525.13
+    },
+    {
+      "id": "effigy-258",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -272060,
+      "worldY": -209210,
+      "mapX": 5826.11,
+      "mapY": 7027.89
+    },
+    {
+      "id": "effigy-259",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -242960,
+      "worldY": -192720,
+      "mapX": 6012.59,
+      "mapY": 6698.8
+    },
+    {
+      "id": "effigy-260",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -227330,
+      "worldY": -122400,
+      "mapX": 6807.82,
+      "mapY": 6522.05
+    },
+    {
+      "id": "effigy-261",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -233370,
+      "worldY": -88310,
+      "mapX": 7193.33,
+      "mapY": 6590.35
+    },
+    {
+      "id": "effigy-262",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -211180,
+      "worldY": -80990,
+      "mapX": 7276.11,
+      "mapY": 6339.41
+    },
+    {
+      "id": "effigy-263",
+      "category": "effigy",
+      "label": "企丸丸雕像",
+      "type": "Pengullet Effigy",
+      "worldX": -260590,
+      "worldY": -60160,
+      "mapX": 7511.67,
+      "mapY": 6898.18
+    },
+    {
+      "id": "effigy-264",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -176630,
+      "worldY": -22150,
+      "mapX": 7941.51,
+      "mapY": 5948.7
+    },
+    {
+      "id": "effigy-265",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -168370,
+      "worldY": 35570,
+      "mapX": 8594.25,
+      "mapY": 5855.29
+    },
+    {
+      "id": "effigy-266",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -184840,
+      "worldY": 117270,
+      "mapX": 9518.17,
+      "mapY": 6041.54
+    },
+    {
+      "id": "effigy-267",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -198800,
+      "worldY": 134470,
+      "mapX": 9712.68,
+      "mapY": 6199.41
+    },
+    {
+      "id": "effigy-268",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -162710,
+      "worldY": 156190,
+      "mapX": 9958.3,
+      "mapY": 5791.28
+    },
+    {
+      "id": "effigy-269",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -118800,
+      "worldY": 169000,
+      "mapX": 10103.17,
+      "mapY": 5294.72
+    },
+    {
+      "id": "effigy-270",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -69650,
+      "worldY": 191650,
+      "mapX": 10359.31,
+      "mapY": 4738.9
+    },
+    {
+      "id": "effigy-271",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -61750,
+      "worldY": 268730,
+      "mapX": 11230.98,
+      "mapY": 4649.56
+    },
+    {
+      "id": "effigy-272",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -99850,
+      "worldY": 338010,
+      "mapX": 12014.44,
+      "mapY": 5080.42
+    },
+    {
+      "id": "effigy-273",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -142710,
+      "worldY": 341980,
+      "mapX": 12059.34,
+      "mapY": 5565.11
+    },
+    {
+      "id": "effigy-274",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -203150,
+      "worldY": 287220,
+      "mapX": 11440.08,
+      "mapY": 6248.61
+    },
+    {
+      "id": "effigy-275",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -247440,
+      "worldY": 260930,
+      "mapX": 11142.77,
+      "mapY": 6749.47
+    },
+    {
+      "id": "effigy-276",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -216770,
+      "worldY": 237000,
+      "mapX": 10872.15,
+      "mapY": 6402.63
+    },
+    {
+      "id": "effigy-277",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -261650,
+      "worldY": 186730,
+      "mapX": 10303.67,
+      "mapY": 6910.16
+    },
+    {
+      "id": "effigy-278",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -285110,
+      "worldY": 152310,
+      "mapX": 9914.42,
+      "mapY": 7175.46
+    },
+    {
+      "id": "effigy-279",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -268230,
+      "worldY": 116820,
+      "mapX": 9513.08,
+      "mapY": 6984.57
+    },
+    {
+      "id": "effigy-280",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -241360,
+      "worldY": -14430,
+      "mapX": 8028.82,
+      "mapY": 6680.71
+    },
+    {
+      "id": "effigy-281",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -305320,
+      "worldY": 37250,
+      "mapX": 8613.25,
+      "mapY": 7404.01
+    },
+    {
+      "id": "effigy-282",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -357120,
+      "worldY": 31380,
+      "mapX": 8546.87,
+      "mapY": 7989.8
+    },
+    {
+      "id": "effigy-283",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -355920,
+      "worldY": 90270,
+      "mapX": 9212.83,
+      "mapY": 7976.23
+    },
+    {
+      "id": "effigy-284",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -286910,
+      "worldY": 110730,
+      "mapX": 9444.21,
+      "mapY": 7195.82
+    },
+    {
+      "id": "effigy-285",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -319590,
+      "worldY": 44590,
+      "mapX": 8696.25,
+      "mapY": 7565.39
+    },
+    {
+      "id": "effigy-286",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -244510,
+      "worldY": 74600,
+      "mapX": 9035.63,
+      "mapY": 6716.33
+    },
+    {
+      "id": "effigy-287",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -230880,
+      "worldY": 9040,
+      "mapX": 8294.23,
+      "mapY": 6562.19
+    },
+    {
+      "id": "effigy-288",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -243870,
+      "worldY": 131430,
+      "mapX": 9678.3,
+      "mapY": 6709.09
+    },
+    {
+      "id": "effigy-289",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -161650,
+      "worldY": 153000,
+      "mapX": 9922.23,
+      "mapY": 5779.3
+    },
+    {
+      "id": "effigy-290",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -139690,
+      "worldY": 216410,
+      "mapX": 10639.31,
+      "mapY": 5530.96
+    },
+    {
+      "id": "effigy-291",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -91500,
+      "worldY": 246590,
+      "mapX": 10980.6,
+      "mapY": 4985.99
+    },
+    {
+      "id": "effigy-292",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -106400,
+      "worldY": 291550,
+      "mapX": 11489.04,
+      "mapY": 5154.49
+    },
+    {
+      "id": "effigy-293",
+      "category": "effigy",
+      "label": "棉悠悠雕像",
+      "type": "Lamball Effigy",
+      "worldX": -188890,
+      "worldY": 251370,
+      "mapX": 11034.66,
+      "mapY": 6087.34
+    },
+    {
+      "id": "skill_fruit-0",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -551626.2,
+      "worldY": -148708.84,
+      "mapX": 6510.3,
+      "mapY": 10189.41
+    },
+    {
+      "id": "skill_fruit-1",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -595484.1,
+      "worldY": -488487.44,
+      "mapX": 2667.86,
+      "mapY": 10685.38
+    },
+    {
+      "id": "skill_fruit-2",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -891999.8,
+      "worldY": -495104.2,
+      "mapX": 2593.03,
+      "mapY": 14038.58
+    },
+    {
+      "id": "skill_fruit-3",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -799673.56,
+      "worldY": -242199.94,
+      "mapX": 5453.04,
+      "mapY": 12994.49
+    },
+    {
+      "id": "skill_fruit-4",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -546740.9,
+      "worldY": -288299.94,
+      "mapX": 4931.71,
+      "mapY": 10134.16
+    },
+    {
+      "id": "skill_fruit-5",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -660664.1,
+      "worldY": -286253.1,
+      "mapX": 4954.86,
+      "mapY": 11422.48
+    },
+    {
+      "id": "skill_fruit-6",
+      "category": "skill_fruit",
+      "label": "技能果树（暗岛）",
+      "type": "Fruit Tree",
+      "worldX": -766031.1,
+      "worldY": -416395.75,
+      "mapX": 3483.12,
+      "mapY": 12614.04
+    },
+    {
+      "id": "skill_fruit-7",
+      "category": "skill_fruit",
+      "label": "技能果树（沙漠）",
+      "type": "Fruit Tree",
+      "worldX": 98365.55,
+      "worldY": 308512.5,
+      "mapX": 11680.87,
+      "mapY": 2838.87
+    },
+    {
+      "id": "skill_fruit-8",
+      "category": "skill_fruit",
+      "label": "技能果树（沙漠）",
+      "type": "Fruit Tree",
+      "worldX": -7392.7817,
+      "worldY": 291161.6,
+      "mapX": 11484.65,
+      "mapY": 4034.85
+    },
+    {
+      "id": "skill_fruit-9",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -331352.47,
+      "worldY": 251147.8,
+      "mapX": 11032.15,
+      "mapY": 7698.4
+    },
+    {
+      "id": "skill_fruit-10",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -217275.77,
+      "worldY": 45631.85,
+      "mapX": 8708.04,
+      "mapY": 6408.35
+    },
+    {
+      "id": "skill_fruit-11",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -165098.64,
+      "worldY": 155823.5,
+      "mapX": 9954.16,
+      "mapY": 5818.29
+    },
+    {
+      "id": "skill_fruit-12",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -135018.69,
+      "worldY": 225124.6,
+      "mapX": 10737.86,
+      "mapY": 5478.13
+    },
+    {
+      "id": "skill_fruit-13",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -269151.5,
+      "worldY": 324098.53,
+      "mapX": 11857.12,
+      "mapY": 6994.99
+    },
+    {
+      "id": "skill_fruit-14",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -361622.2,
+      "worldY": 69231.836,
+      "mapX": 8974.92,
+      "mapY": 8040.71
+    },
+    {
+      "id": "skill_fruit-15",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -139111.08,
+      "worldY": -50039.27,
+      "mapX": 7626.12,
+      "mapY": 5524.41
+    },
+    {
+      "id": "skill_fruit-16",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -309227,
+      "worldY": 72250.74,
+      "mapX": 9009.06,
+      "mapY": 7448.19
+    },
+    {
+      "id": "skill_fruit-17",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -146655.1,
+      "worldY": 181435.05,
+      "mapX": 10243.79,
+      "mapY": 5609.72
+    },
+    {
+      "id": "skill_fruit-18",
+      "category": "skill_fruit",
+      "label": "技能果树（草原）",
+      "type": "Fruit Tree",
+      "worldX": -141963.81,
+      "worldY": 311323.34,
+      "mapX": 11712.65,
+      "mapY": 5556.67
+    },
+    {
+      "id": "skill_fruit-19",
+      "category": "skill_fruit",
+      "label": "技能果树（樱岛）",
+      "type": "Fruit Tree",
+      "worldX": -19813.479,
+      "worldY": -53836.41,
+      "mapX": 7583.18,
+      "mapY": 4175.31
+    },
+    {
+      "id": "skill_fruit-20",
+      "category": "skill_fruit",
+      "label": "技能果树（樱岛）",
+      "type": "Fruit Tree",
+      "worldX": 18483.11,
+      "worldY": -116758.34,
+      "mapX": 6871.62,
+      "mapY": 3742.23
+    },
+    {
+      "id": "skill_fruit-21",
+      "category": "skill_fruit",
+      "label": "技能果树（樱岛）",
+      "type": "Fruit Tree",
+      "worldX": -48988.18,
+      "worldY": -105792.49,
+      "mapX": 6995.63,
+      "mapY": 4505.24
+    },
+    {
+      "id": "skill_fruit-22",
+      "category": "skill_fruit",
+      "label": "技能果树（樱岛）",
+      "type": "Fruit Tree",
+      "worldX": -39438.85,
+      "worldY": -155134.83,
+      "mapX": 6437.63,
+      "mapY": 4397.25
+    },
+    {
+      "id": "skill_fruit-23",
+      "category": "skill_fruit",
+      "label": "技能果树（天坠岛）",
+      "type": "Fruit Tree",
+      "worldX": -781076.2,
+      "worldY": -91020,
+      "mapX": 7162.68,
+      "mapY": 12784.18
+    },
+    {
+      "id": "skill_fruit-24",
+      "category": "skill_fruit",
+      "label": "技能果树（天坠岛）",
+      "type": "Fruit Tree",
+      "worldX": -718127.1,
+      "worldY": -96580.62,
+      "mapX": 7099.8,
+      "mapY": 12072.31
+    },
+    {
+      "id": "skill_fruit-25",
+      "category": "skill_fruit",
+      "label": "技能果树（天坠岛）",
+      "type": "Fruit Tree",
+      "worldX": -755686.3,
+      "worldY": -33184.125,
+      "mapX": 7816.73,
+      "mapY": 12497.06
+    },
+    {
+      "id": "skill_fruit-26",
+      "category": "skill_fruit",
+      "label": "技能果树（天坠岛）",
+      "type": "Fruit Tree",
+      "worldX": -744526.9,
+      "worldY": -18491.602,
+      "mapX": 7982.88,
+      "mapY": 12370.86
+    },
+    {
+      "id": "skill_fruit-27",
+      "category": "skill_fruit",
+      "label": "技能果树（雪山）",
+      "type": "Fruit Tree",
+      "worldX": 73162.14,
+      "worldY": 241800.22,
+      "mapX": 10926.44,
+      "mapY": 3123.88
+    },
+    {
+      "id": "skill_fruit-28",
+      "category": "skill_fruit",
+      "label": "技能果树（雪山）",
+      "type": "Fruit Tree",
+      "worldX": 143300.66,
+      "worldY": 89052.25,
+      "mapX": 9199.06,
+      "mapY": 2330.71
+    },
+    {
+      "id": "skill_fruit-29",
+      "category": "skill_fruit",
+      "label": "技能果树（火山）",
+      "type": "Fruit Tree",
+      "worldX": -410394.66,
+      "worldY": -96702.57,
+      "mapX": 7098.42,
+      "mapY": 8592.27
+    },
+    {
+      "id": "skill_fruit-30",
+      "category": "skill_fruit",
+      "label": "技能果树（火山）",
+      "type": "Fruit Tree",
+      "worldX": -243049.17,
+      "worldY": -128179.305,
+      "mapX": 6742.46,
+      "mapY": 6699.81
+    },
+    {
+      "id": "effigy-294",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -379832.34,
+      "worldY": 269566.94,
+      "mapX": 11240.44,
+      "mapY": 8246.65
+    },
+    {
+      "id": "effigy-295",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -279662.22,
+      "worldY": 165160.98,
+      "mapX": 10059.75,
+      "mapY": 7113.86
+    },
+    {
+      "id": "effigy-296",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -284318.72,
+      "worldY": 235440.81,
+      "mapX": 10854.52,
+      "mapY": 7166.52
+    },
+    {
+      "id": "effigy-297",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -339168.3,
+      "worldY": 184004.11,
+      "mapX": 10272.84,
+      "mapY": 7786.79
+    },
+    {
+      "id": "effigy-298",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -122963.32,
+      "worldY": 241358.67,
+      "mapX": 10921.45,
+      "mapY": 5341.8
+    },
+    {
+      "id": "effigy-299",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -123372.08,
+      "worldY": 254804.31,
+      "mapX": 11073.5,
+      "mapY": 5346.42
+    },
+    {
+      "id": "effigy-300",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -167820.19,
+      "worldY": 244594.11,
+      "mapX": 10958.03,
+      "mapY": 5849.07
+    },
+    {
+      "id": "effigy-301",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -125688.01,
+      "worldY": 265536.03,
+      "mapX": 11194.86,
+      "mapY": 5372.61
+    },
+    {
+      "id": "effigy-302",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -212417.38,
+      "worldY": 115026.09,
+      "mapX": 9492.79,
+      "mapY": 6353.41
+    },
+    {
+      "id": "effigy-303",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -368061.75,
+      "worldY": -134742.97,
+      "mapX": 6668.24,
+      "mapY": 8113.54
+    },
+    {
+      "id": "effigy-304",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -253480.95,
+      "worldY": 127130.92,
+      "mapX": 9629.68,
+      "mapY": 6817.78
+    },
+    {
+      "id": "effigy-305",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -262533.38,
+      "worldY": 137185,
+      "mapX": 9743.38,
+      "mapY": 6920.15
+    },
+    {
+      "id": "effigy-306",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -251718.06,
+      "worldY": 103839.81,
+      "mapX": 9366.29,
+      "mapY": 6797.85
+    },
+    {
+      "id": "effigy-307",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -219204.39,
+      "worldY": 131607.97,
+      "mapX": 9680.31,
+      "mapY": 6430.16
+    },
+    {
+      "id": "effigy-308",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -174405.39,
+      "worldY": 171382.86,
+      "mapX": 10130.11,
+      "mapY": 5923.54
+    },
+    {
+      "id": "effigy-309",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -176707.25,
+      "worldY": 165453.42,
+      "mapX": 10063.06,
+      "mapY": 5949.57
+    },
+    {
+      "id": "effigy-310",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -244672.3,
+      "worldY": 114650.336,
+      "mapX": 9488.54,
+      "mapY": 6718.17
+    },
+    {
+      "id": "effigy-311",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -346038.66,
+      "worldY": 280366.38,
+      "mapX": 11362.57,
+      "mapY": 7864.49
+    },
+    {
+      "id": "effigy-312",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -335199.72,
+      "worldY": 155333.55,
+      "mapX": 9948.62,
+      "mapY": 7741.91
+    },
+    {
+      "id": "effigy-313",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -323221.72,
+      "worldY": 92608.07,
+      "mapX": 9239.27,
+      "mapY": 7606.46
+    },
+    {
+      "id": "effigy-314",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -267271.56,
+      "worldY": 5157.4414,
+      "mapX": 8250.32,
+      "mapY": 6973.73
+    },
+    {
+      "id": "effigy-315",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -301715.5,
+      "worldY": 89024.086,
+      "mapX": 9198.74,
+      "mapY": 7363.25
+    },
+    {
+      "id": "effigy-316",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -270319.34,
+      "worldY": 66094.72,
+      "mapX": 8939.44,
+      "mapY": 7008.2
+    },
+    {
+      "id": "effigy-317",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -312657.4,
+      "worldY": 63055.145,
+      "mapX": 8905.07,
+      "mapY": 7486.99
+    },
+    {
+      "id": "effigy-318",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -311347.9,
+      "worldY": 30955.096,
+      "mapX": 8542.06,
+      "mapY": 7472.18
+    },
+    {
+      "id": "effigy-319",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -397320.12,
+      "worldY": 235532.6,
+      "mapX": 10855.56,
+      "mapY": 8444.41
+    },
+    {
+      "id": "effigy-320",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -230035.34,
+      "worldY": 282109,
+      "mapX": 11382.28,
+      "mapY": 6552.64
+    },
+    {
+      "id": "effigy-321",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -168085.8,
+      "worldY": 251818.27,
+      "mapX": 11039.73,
+      "mapY": 5852.08
+    },
+    {
+      "id": "effigy-322",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -134415.73,
+      "worldY": 298847.34,
+      "mapX": 11571.57,
+      "mapY": 5471.31
+    },
+    {
+      "id": "effigy-323",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -141739.11,
+      "worldY": 253601.6,
+      "mapX": 11059.9,
+      "mapY": 5554.13
+    },
+    {
+      "id": "effigy-324",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -43289.695,
+      "worldY": 222904.34,
+      "mapX": 10712.75,
+      "mapY": 4440.8
+    },
+    {
+      "id": "effigy-325",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -116367.92,
+      "worldY": 236065.12,
+      "mapX": 10861.58,
+      "mapY": 5267.22
+    },
+    {
+      "id": "effigy-326",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -117922.18,
+      "worldY": 234327.5,
+      "mapX": 10841.93,
+      "mapY": 5284.79
+    },
+    {
+      "id": "effigy-327",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -345872.16,
+      "worldY": 143002.52,
+      "mapX": 9809.17,
+      "mapY": 7862.6
+    },
+    {
+      "id": "effigy-328",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -229410.61,
+      "worldY": 74031.38,
+      "mapX": 9029.2,
+      "mapY": 6545.58
+    },
+    {
+      "id": "effigy-329",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -251193.53,
+      "worldY": 51458.055,
+      "mapX": 8773.92,
+      "mapY": 6791.91
+    },
+    {
+      "id": "effigy-330",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -170706.95,
+      "worldY": 50483.023,
+      "mapX": 8762.9,
+      "mapY": 5881.72
+    },
+    {
+      "id": "effigy-331",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -398954.66,
+      "worldY": -88981.43,
+      "mapX": 7185.74,
+      "mapY": 8462.9
+    },
+    {
+      "id": "effigy-332",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -266489.38,
+      "worldY": 53997.203,
+      "mapX": 8802.64,
+      "mapY": 6964.89
+    },
+    {
+      "id": "effigy-333",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -211442.88,
+      "worldY": -11077.083,
+      "mapX": 8066.73,
+      "mapY": 6342.39
+    },
+    {
+      "id": "effigy-334",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -330213.25,
+      "worldY": -78304.17,
+      "mapX": 7306.48,
+      "mapY": 7685.52
+    },
+    {
+      "id": "effigy-335",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -221216.3,
+      "worldY": -185877.44,
+      "mapX": 6089.97,
+      "mapY": 6452.91
+    },
+    {
+      "id": "effigy-336",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -257769.03,
+      "worldY": -204290.3,
+      "mapX": 5881.75,
+      "mapY": 6866.27
+    },
+    {
+      "id": "effigy-337",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -472013.25,
+      "worldY": -81182.28,
+      "mapX": 7273.94,
+      "mapY": 9289.09
+    },
+    {
+      "id": "effigy-338",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -464655.66,
+      "worldY": -55120.855,
+      "mapX": 7568.66,
+      "mapY": 9205.89
+    },
+    {
+      "id": "effigy-339",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -441338.44,
+      "worldY": -35181.277,
+      "mapX": 7794.15,
+      "mapY": 8942.2
+    },
+    {
+      "id": "effigy-340",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -247190,
+      "worldY": -123170,
+      "mapX": 6799.11,
+      "mapY": 6746.64
+    },
+    {
+      "id": "effigy-341",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 28540.93,
+      "worldY": 78688.37,
+      "mapX": 9081.86,
+      "mapY": 3628.49
+    },
+    {
+      "id": "effigy-342",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 103584.43,
+      "worldY": -39480.152,
+      "mapX": 7745.53,
+      "mapY": 2779.85
+    },
+    {
+      "id": "effigy-343",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 149874.27,
+      "worldY": 79632.49,
+      "mapX": 9092.54,
+      "mapY": 2256.37
+    },
+    {
+      "id": "effigy-344",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 201322.67,
+      "worldY": 300351.3,
+      "mapX": 11588.57,
+      "mapY": 1674.56
+    },
+    {
+      "id": "effigy-345",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 161910,
+      "worldY": 380520,
+      "mapX": 12495.17,
+      "mapY": 2120.26
+    },
+    {
+      "id": "effigy-346",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 75319.81,
+      "worldY": 464887.22,
+      "mapX": 13449.26,
+      "mapY": 3099.48
+    },
+    {
+      "id": "effigy-347",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -53225.363,
+      "worldY": 390773.53,
+      "mapX": 12611.13,
+      "mapY": 4553.16
+    },
+    {
+      "id": "effigy-348",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 5974.9287,
+      "worldY": 362868.44,
+      "mapX": 12295.56,
+      "mapY": 3883.68
+    },
+    {
+      "id": "effigy-349",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": 20805.258,
+      "worldY": 296330.5,
+      "mapX": 11543.1,
+      "mapY": 3715.97
+    },
+    {
+      "id": "effigy-350",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -117949.9,
+      "worldY": 375409.84,
+      "mapX": 12437.39,
+      "mapY": 5285.11
+    },
+    {
+      "id": "effigy-351",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -272316.8,
+      "worldY": 326450.25,
+      "mapX": 11883.72,
+      "mapY": 7030.79
+    },
+    {
+      "id": "effigy-352",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -337495,
+      "worldY": 229740,
+      "mapX": 10790.05,
+      "mapY": 7767.87
+    },
+    {
+      "id": "effigy-353",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -288426.22,
+      "worldY": 141552.4,
+      "mapX": 9792.77,
+      "mapY": 7212.97
+    },
+    {
+      "id": "effigy-354",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -294814.9,
+      "worldY": 212861.92,
+      "mapX": 10599.19,
+      "mapY": 7285.21
+    },
+    {
+      "id": "effigy-355",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -316086.1,
+      "worldY": 169211.53,
+      "mapX": 10105.56,
+      "mapY": 7525.76
+    },
+    {
+      "id": "effigy-356",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -361760.56,
+      "worldY": 181721.6,
+      "mapX": 10247.03,
+      "mapY": 8042.28
+    },
+    {
+      "id": "effigy-357",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -313237.38,
+      "worldY": 215705.83,
+      "mapX": 10631.35,
+      "mapY": 7493.55
+    },
+    {
+      "id": "effigy-358",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -311674.97,
+      "worldY": 188520.72,
+      "mapX": 10323.92,
+      "mapY": 7475.88
+    },
+    {
+      "id": "effigy-359",
+      "category": "effigy",
+      "label": "翠叶鼠雕像",
+      "type": "Lifmunk Effigy",
+      "worldX": -308236.6,
+      "worldY": 151805.16,
+      "mapX": 9908.71,
+      "mapY": 7436.99
+    },
+    {
+      "id": "journal-0",
+      "category": "journal",
+      "label": "漂流者的手记　Day5",
+      "type": "Journals",
+      "worldX": 82137.266,
+      "worldY": 232163.86,
+      "mapX": 10817.46,
+      "mapY": 3022.39
+    },
+    {
+      "id": "journal-1",
+      "category": "journal",
+      "label": "比约恩·塞里格森的日记1",
+      "type": "Journals",
+      "worldX": -727250.7,
+      "worldY": -337204.9,
+      "mapX": 4378.66,
+      "mapY": 12175.49
+    },
+    {
+      "id": "journal-2",
+      "category": "journal",
+      "label": "比约恩·塞里格森的日记2",
+      "type": "Journals",
+      "worldX": -661788.2,
+      "worldY": -286540.38,
+      "mapX": 4951.61,
+      "mapY": 11435.19
+    },
+    {
+      "id": "journal-3",
+      "category": "journal",
+      "label": "比约恩·塞里格森的日记3",
+      "type": "Journals",
+      "worldX": -680766,
+      "worldY": -228162.77,
+      "mapX": 5611.78,
+      "mapY": 11649.81
+    },
+    {
+      "id": "journal-4",
+      "category": "journal",
+      "label": "比约恩·塞里格森的日记4",
+      "type": "Journals",
+      "worldX": -554410.1,
+      "worldY": -145171.53,
+      "mapX": 6550.3,
+      "mapY": 10220.89
+    },
+    {
+      "id": "journal-5",
+      "category": "journal",
+      "label": "比约恩·塞里格森的日记5",
+      "type": "Journals",
+      "worldX": -897682.2,
+      "worldY": -441227,
+      "mapX": 3202.31,
+      "mapY": 14102.84
+    },
+    {
+      "id": "journal-6",
+      "category": "journal",
+      "label": "马库斯·德莱顿的日记2",
+      "type": "Journals",
+      "worldX": 27732.367,
+      "worldY": 432083.25,
+      "mapX": 13078.29,
+      "mapY": 3637.63
+    },
+    {
+      "id": "journal-7",
+      "category": "journal",
+      "label": "马库斯·德莱顿的日记3",
+      "type": "Journals",
+      "worldX": 121473.12,
+      "worldY": 356847.9,
+      "mapX": 12227.47,
+      "mapY": 2577.55
+    },
+    {
+      "id": "journal-8",
+      "category": "journal",
+      "label": "佐伊·雷恩的日记2 ",
+      "type": "Journals",
+      "worldX": -378067.7,
+      "worldY": 235013.86,
+      "mapX": 10849.69,
+      "mapY": 8226.69
+    },
+    {
+      "id": "journal-9",
+      "category": "journal",
+      "label": "佐伊·雷恩的日记3",
+      "type": "Journals",
+      "worldX": -278642.03,
+      "worldY": 215975.7,
+      "mapX": 10634.4,
+      "mapY": 7102.32
+    },
+    {
+      "id": "journal-10",
+      "category": "journal",
+      "label": "佐伊·雷恩的日记4",
+      "type": "Journals",
+      "worldX": -201123.97,
+      "worldY": -24022.127,
+      "mapX": 7920.34,
+      "mapY": 6225.69
+    },
+    {
+      "id": "journal-11",
+      "category": "journal",
+      "label": "漂流者的手记　Day6",
+      "type": "Journals",
+      "worldX": -210150.4,
+      "worldY": 50624.293,
+      "mapX": 8764.49,
+      "mapY": 6327.77
+    },
+    {
+      "id": "journal-12",
+      "category": "journal",
+      "label": "佐伊·雷恩的日记5",
+      "type": "Journals",
+      "worldX": -209798.6,
+      "worldY": -6681.2607,
+      "mapX": 8116.44,
+      "mapY": 6323.79
+    },
+    {
+      "id": "journal-13",
+      "category": "journal",
+      "label": "一封笔迹稚嫩的信",
+      "type": "Journals",
+      "worldX": -185964.25,
+      "worldY": 55638.52,
+      "mapX": 8821.2,
+      "mapY": 6054.26
+    },
+    {
+      "id": "journal-14",
+      "category": "journal",
+      "label": "漂流者的手记　Day11",
+      "type": "Journals",
+      "worldX": -305819.06,
+      "worldY": 213786.97,
+      "mapX": 10609.65,
+      "mapY": 7409.66
+    },
+    {
+      "id": "journal-15",
+      "category": "journal",
+      "label": "漂流者的手记　Day12-1",
+      "type": "Journals",
+      "worldX": -338282.1,
+      "worldY": 79978.52,
+      "mapX": 9096.45,
+      "mapY": 7776.77
+    },
+    {
+      "id": "journal-16",
+      "category": "journal",
+      "label": "漂流者的手记　Day12-2",
+      "type": "Journals",
+      "worldX": -108816.96,
+      "worldY": 209024.47,
+      "mapX": 10555.79,
+      "mapY": 5181.82
+    },
+    {
+      "id": "journal-17",
+      "category": "journal",
+      "label": "漂流者的手记　Day15",
+      "type": "Journals",
+      "worldX": -146580.02,
+      "worldY": 301270.1,
+      "mapX": 11598.96,
+      "mapY": 5608.87
+    },
+    {
+      "id": "journal-18",
+      "category": "journal",
+      "label": "漂流者的手记　Day18",
+      "type": "Journals",
+      "worldX": -315241.1,
+      "worldY": 173395.64,
+      "mapX": 10152.87,
+      "mapY": 7516.21
+    },
+    {
+      "id": "journal-19",
+      "category": "journal",
+      "label": "漂流者的手记　Day22",
+      "type": "Journals",
+      "worldX": -118766.625,
+      "worldY": 385155.4,
+      "mapX": 12547.6,
+      "mapY": 5294.34
+    },
+    {
+      "id": "journal-20",
+      "category": "journal",
+      "label": "漂流者的手记　Day30",
+      "type": "Journals",
+      "worldX": -35730.336,
+      "worldY": 290459.88,
+      "mapX": 11476.71,
+      "mapY": 4355.31
+    },
+    {
+      "id": "journal-21",
+      "category": "journal",
+      "label": "漂流者的手记　Day32",
+      "type": "Journals",
+      "worldX": 55488.26,
+      "worldY": 392859.38,
+      "mapX": 12634.72,
+      "mapY": 3323.75
+    },
+    {
+      "id": "journal-22",
+      "category": "journal",
+      "label": "黑崎纱夜的日记1",
+      "type": "Journals",
+      "worldX": -30652.635,
+      "worldY": -112970.734,
+      "mapX": 6914.45,
+      "mapY": 4297.89
+    },
+    {
+      "id": "journal-23",
+      "category": "journal",
+      "label": "黑崎纱夜的日记5",
+      "type": "Journals",
+      "worldX": -18655.814,
+      "worldY": -152533.75,
+      "mapX": 6467.05,
+      "mapY": 4162.22
+    },
+    {
+      "id": "journal-24",
+      "category": "journal",
+      "label": "黑崎纱夜的日记2",
+      "type": "Journals",
+      "worldX": -5174.2944,
+      "worldY": -64212.773,
+      "mapX": 7465.84,
+      "mapY": 4009.76
+    },
+    {
+      "id": "journal-25",
+      "category": "journal",
+      "label": "黑崎纱夜的日记3",
+      "type": "Journals",
+      "worldX": -85253.055,
+      "worldY": -161407.5,
+      "mapX": 6366.7,
+      "mapY": 4915.35
+    },
+    {
+      "id": "journal-26",
+      "category": "journal",
+      "label": "黑崎纱夜的日记4",
+      "type": "Journals",
+      "worldX": -18050.459,
+      "worldY": -129575.17,
+      "mapX": 6726.68,
+      "mapY": 4155.38
+    },
+    {
+      "id": "journal-27",
+      "category": "journal",
+      "label": "漂流者的手记　Day3",
+      "type": "Journals",
+      "worldX": -297552.5,
+      "worldY": 244560.22,
+      "mapX": 10957.65,
+      "mapY": 7316.17
+    },
+    {
+      "id": "journal-28",
+      "category": "journal",
+      "label": "漂流者的手记　Day -xx",
+      "type": "Journals",
+      "worldX": -340151.28,
+      "worldY": 219815.88,
+      "mapX": 10677.83,
+      "mapY": 7797.91
+    },
+    {
+      "id": "journal-29",
+      "category": "journal",
+      "label": "佐伊·雷恩的日记1",
+      "type": "Journals",
+      "worldX": -354575.56,
+      "worldY": 156361.98,
+      "mapX": 9960.25,
+      "mapY": 7961.03
+    },
+    {
+      "id": "journal-30",
+      "category": "journal",
+      "label": "漂流者的手记　Day1-1",
+      "type": "Journals",
+      "worldX": -363278.84,
+      "worldY": 276903.75,
+      "mapX": 11323.41,
+      "mapY": 8059.45
+    },
+    {
+      "id": "journal-31",
+      "category": "journal",
+      "label": "漂流者的手记　Day1-2",
+      "type": "Journals",
+      "worldX": -334784.28,
+      "worldY": 197304.75,
+      "mapX": 10423.25,
+      "mapY": 7737.21
+    },
+    {
+      "id": "journal-32",
+      "category": "journal",
+      "label": "漂流者的手记　Day2",
+      "type": "Journals",
+      "worldX": -355891.75,
+      "worldY": 267443.47,
+      "mapX": 11216.43,
+      "mapY": 7975.91
+    },
+    {
+      "id": "journal-33",
+      "category": "journal",
+      "label": "漂流者的手记　Day8",
+      "type": "Journals",
+      "worldX": -315600.6,
+      "worldY": 187181.95,
+      "mapX": 10308.78,
+      "mapY": 7520.27
+    },
+    {
+      "id": "journal-34",
+      "category": "journal",
+      "label": "漂流者的手记　Day38",
+      "type": "Journals",
+      "worldX": -185327.23,
+      "worldY": 37273.098,
+      "mapX": 8613.51,
+      "mapY": 6047.05
+    },
+    {
+      "id": "journal-35",
+      "category": "journal",
+      "label": "莉莉·艾佛哈特的日记3",
+      "type": "Journals",
+      "worldX": -245568.66,
+      "worldY": 154861.5,
+      "mapX": 9943.28,
+      "mapY": 6728.3
+    },
+    {
+      "id": "journal-36",
+      "category": "journal",
+      "label": "漂流者的手记　Day10",
+      "type": "Journals",
+      "worldX": -294513.2,
+      "worldY": 149428.8,
+      "mapX": 9881.84,
+      "mapY": 7281.8
+    },
+    {
+      "id": "journal-37",
+      "category": "journal",
+      "label": "漂流者的手记　Day29",
+      "type": "Journals",
+      "worldX": -402455.38,
+      "worldY": -28051.02,
+      "mapX": 7874.78,
+      "mapY": 8502.48
+    },
+    {
+      "id": "journal-38",
+      "category": "journal",
+      "label": "漂流者的手记　Day25",
+      "type": "Journals",
+      "worldX": -425135.84,
+      "worldY": -174718.52,
+      "mapX": 6216.17,
+      "mapY": 8758.97
+    },
+    {
+      "id": "journal-39",
+      "category": "journal",
+      "label": "阿克塞尔·特拉弗斯的日记1",
+      "type": "Journals",
+      "worldX": -249441.14,
+      "worldY": -148442.66,
+      "mapX": 6513.31,
+      "mapY": 6772.1
+    },
+    {
+      "id": "journal-40",
+      "category": "journal",
+      "label": "漂流者的手记　Day13",
+      "type": "Journals",
+      "worldX": -226549.75,
+      "worldY": -100793.73,
+      "mapX": 7052.16,
+      "mapY": 6513.23
+    },
+    {
+      "id": "journal-41",
+      "category": "journal",
+      "label": "漂流者的手记　Day0",
+      "type": "Journals",
+      "worldX": -257842.55,
+      "worldY": -47222.984,
+      "mapX": 7657.97,
+      "mapY": 6867.11
+    },
+    {
+      "id": "journal-42",
+      "category": "journal",
+      "label": "莉莉·艾佛哈特的日记1",
+      "type": "Journals",
+      "worldX": -223189.58,
+      "worldY": 134498.48,
+      "mapX": 9713,
+      "mapY": 6475.23
+    },
+    {
+      "id": "journal-43",
+      "category": "journal",
+      "label": "莉莉·艾佛哈特的日记2",
+      "type": "Journals",
+      "worldX": -241933.28,
+      "worldY": 258173.56,
+      "mapX": 11111.6,
+      "mapY": 6687.19
+    },
+    {
+      "id": "journal-44",
+      "category": "journal",
+      "label": "漂流者的手记　Day12-3",
+      "type": "Journals",
+      "worldX": -111750.63,
+      "worldY": 242254.94,
+      "mapX": 10931.58,
+      "mapY": 5215
+    },
+    {
+      "id": "journal-45",
+      "category": "journal",
+      "label": "维克托·阿什福德的日记1",
+      "type": "Journals",
+      "worldX": -42137.543,
+      "worldY": 117812.77,
+      "mapX": 9524.31,
+      "mapY": 4427.77
+    },
+    {
+      "id": "journal-46",
+      "category": "journal",
+      "label": "维克托·阿什福德的日记2",
+      "type": "Journals",
+      "worldX": 145643.56,
+      "worldY": 95477.3,
+      "mapX": 9271.72,
+      "mapY": 2304.21
+    },
+    {
+      "id": "journal-47",
+      "category": "journal",
+      "label": "维克托·阿什福德的日记3",
+      "type": "Journals",
+      "worldX": 103666.92,
+      "worldY": 72074.055,
+      "mapX": 9007.06,
+      "mapY": 2778.91
+    },
+    {
+      "id": "journal-48",
+      "category": "journal",
+      "label": "马库斯·德莱顿的日记1",
+      "type": "Journals",
+      "worldX": 42675.42,
+      "worldY": 313641.2,
+      "mapX": 11738.86,
+      "mapY": 3468.65
+    },
+    {
+      "id": "journal-49",
+      "category": "journal",
+      "label": "苍璃的日记1",
+      "type": "Journals",
+      "worldX": -775847,
+      "worldY": 43094,
+      "mapX": 8679.34,
+      "mapY": 12725.05
+    },
+    {
+      "id": "journal-50",
+      "category": "journal",
+      "label": "苍璃的日记2",
+      "type": "Journals",
+      "worldX": -803033,
+      "worldY": 48318,
+      "mapX": 8738.41,
+      "mapY": 13032.48
+    },
+    {
+      "id": "journal-51",
+      "category": "journal",
+      "label": "苍璃的日记6",
+      "type": "Journals",
+      "worldX": -739450,
+      "worldY": -99350,
+      "mapX": 7068.48,
+      "mapY": 12313.44
+    },
+    {
+      "id": "journal-52",
+      "category": "journal",
+      "label": "苍璃的日记3",
+      "type": "Journals",
+      "worldX": -811860,
+      "worldY": -109820,
+      "mapX": 6950.08,
+      "mapY": 13132.31
+    },
+    {
+      "id": "journal-53",
+      "category": "journal",
+      "label": "苍璃的日记4",
+      "type": "Journals",
+      "worldX": -817090,
+      "worldY": -42400,
+      "mapX": 7712.51,
+      "mapY": 13191.45
+    },
+    {
+      "id": "journal-54",
+      "category": "journal",
+      "label": "苍璃的日记5",
+      "type": "Journals",
+      "worldX": -734100,
+      "worldY": -50560,
+      "mapX": 7620.23,
+      "mapY": 12252.94
+    },
+    {
+      "id": "enemy_camp-0",
+      "category": "enemy_camp",
+      "label": "帕鲁保护团体据点",
+      "type": "Believer_02_01_C",
+      "worldX": -62424,
+      "worldY": 208884,
+      "mapX": 10554.2,
+      "mapY": 4657.18
+    },
+    {
+      "id": "enemy_camp-1",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（沙漠）",
+      "type": "Desert_Hunter_C",
+      "worldX": -96390,
+      "worldY": 491169,
+      "mapX": 13746.47,
+      "mapY": 5041.29
+    },
+    {
+      "id": "enemy_camp-2",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（沙漠）",
+      "type": "Desert_Hunter_C",
+      "worldX": 73899,
+      "worldY": 375042,
+      "mapX": 12433.23,
+      "mapY": 3115.55
+    },
+    {
+      "id": "enemy_camp-3",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（沙漠）",
+      "type": "Desert_Hunter_C",
+      "worldX": -15606,
+      "worldY": 306192,
+      "mapX": 11654.62,
+      "mapY": 4127.73
+    },
+    {
+      "id": "enemy_camp-4",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（沙漠）",
+      "type": "Desert_Hunter_C",
+      "worldX": -55080,
+      "worldY": 377796,
+      "mapX": 12464.37,
+      "mapY": 4574.13
+    },
+    {
+      "id": "enemy_camp-5",
+      "category": "enemy_camp",
+      "label": "永炎同心会据点",
+      "type": "FireCult_02_01_C",
+      "worldX": -329103,
+      "worldY": -31632,
+      "mapX": 7834.28,
+      "mapY": 7672.97
+    },
+    {
+      "id": "enemy_camp-6",
+      "category": "enemy_camp",
+      "label": "永炎同心会据点",
+      "type": "FireCult_02_01_C",
+      "worldX": -276777,
+      "worldY": -158775,
+      "mapX": 6396.47,
+      "mapY": 7081.23
+    },
+    {
+      "id": "enemy_camp-7",
+      "category": "enemy_camp",
+      "label": "永炎同心会据点",
+      "type": "FireCult_02_01_C",
+      "worldX": -352971,
+      "worldY": -199167,
+      "mapX": 5939.69,
+      "mapY": 7942.88
+    },
+    {
+      "id": "enemy_camp-8",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（森林）",
+      "type": "Forest1_C",
+      "worldX": -263007,
+      "worldY": 163443,
+      "mapX": 10040.32,
+      "mapY": 6925.51
+    },
+    {
+      "id": "enemy_camp-9",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（森林）",
+      "type": "Forest1_C",
+      "worldX": -216189,
+      "worldY": 192819,
+      "mapX": 10372.53,
+      "mapY": 6396.06
+    },
+    {
+      "id": "enemy_camp-10",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（森林）",
+      "type": "Forest1_C",
+      "worldX": -201960,
+      "worldY": 280488,
+      "mapX": 11363.95,
+      "mapY": 6235.15
+    },
+    {
+      "id": "enemy_camp-11",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（森林）",
+      "type": "Forest1_C",
+      "worldX": -171207,
+      "worldY": 194655,
+      "mapX": 10393.29,
+      "mapY": 5887.37
+    },
+    {
+      "id": "enemy_camp-12",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（森林）",
+      "type": "Forest1_C",
+      "worldX": -131733,
+      "worldY": 265800,
+      "mapX": 11197.84,
+      "mapY": 5440.97
+    },
+    {
+      "id": "enemy_camp-13",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -340578,
+      "worldY": 72102,
+      "mapX": 9007.38,
+      "mapY": 7802.73
+    },
+    {
+      "id": "enemy_camp-14",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -274482,
+      "worldY": 72561,
+      "mapX": 9012.57,
+      "mapY": 7055.28
+    },
+    {
+      "id": "enemy_camp-15",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -261171,
+      "worldY": 33546,
+      "mapX": 8571.36,
+      "mapY": 6904.75
+    },
+    {
+      "id": "enemy_camp-16",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -231336,
+      "worldY": 17481,
+      "mapX": 8389.69,
+      "mapY": 6567.35
+    },
+    {
+      "id": "enemy_camp-17",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -191862,
+      "worldY": 91839,
+      "mapX": 9230.58,
+      "mapY": 6120.95
+    },
+    {
+      "id": "enemy_camp-18",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -205173,
+      "worldY": 54660,
+      "mapX": 8810.13,
+      "mapY": 6271.48
+    },
+    {
+      "id": "enemy_camp-19",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass2_C",
+      "worldX": -184518,
+      "worldY": -25665,
+      "mapX": 7901.76,
+      "mapY": 6037.9
+    },
+    {
+      "id": "enemy_camp-20",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -426411,
+      "worldY": 96888,
+      "mapX": 9287.67,
+      "mapY": 8773.39
+    },
+    {
+      "id": "enemy_camp-21",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -262089,
+      "worldY": 302979,
+      "mapX": 11618.29,
+      "mapY": 6915.13
+    },
+    {
+      "id": "enemy_camp-22",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -127143,
+      "worldY": -65139,
+      "mapX": 7455.36,
+      "mapY": 5389.07
+    },
+    {
+      "id": "enemy_camp-23",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -351135,
+      "worldY": 173541,
+      "mapX": 10154.52,
+      "mapY": 7922.12
+    },
+    {
+      "id": "enemy_camp-24",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -348381,
+      "worldY": 134067,
+      "mapX": 9708.12,
+      "mapY": 7890.97
+    },
+    {
+      "id": "enemy_camp-25",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -316710,
+      "worldY": 145542,
+      "mapX": 9837.89,
+      "mapY": 7532.82
+    },
+    {
+      "id": "enemy_camp-26",
+      "category": "enemy_camp",
+      "label": "盗猎团据点（草原）",
+      "type": "Grass_C",
+      "worldX": -311202,
+      "worldY": 212556,
+      "mapX": 10595.73,
+      "mapY": 7470.53
+    },
+    {
+      "id": "enemy_camp-27",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_01_01_C",
+      "worldX": 145962,
+      "worldY": 531561,
+      "mapX": 14203.25,
+      "mapY": 2300.61
+    },
+    {
+      "id": "enemy_camp-28",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_01_01_C",
+      "worldX": 239598,
+      "worldY": 383763,
+      "mapX": 12531.85,
+      "mapY": 1241.71
+    },
+    {
+      "id": "enemy_camp-29",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_01_02_C",
+      "worldX": 246483,
+      "worldY": 498,
+      "mapX": 8197.63,
+      "mapY": 1163.85
+    },
+    {
+      "id": "enemy_camp-30",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_01_04_C",
+      "worldX": -241434,
+      "worldY": 479235,
+      "mapX": 13611.51,
+      "mapY": 6681.55
+    },
+    {
+      "id": "enemy_camp-31",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_01_04_C",
+      "worldX": -441558,
+      "worldY": 274980,
+      "mapX": 11301.66,
+      "mapY": 8944.68
+    },
+    {
+      "id": "enemy_camp-32",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_02_01_C",
+      "worldX": -889542,
+      "worldY": -295098,
+      "mapX": 4854.83,
+      "mapY": 14010.79
+    },
+    {
+      "id": "enemy_camp-33",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_02_01_C",
+      "worldX": -528309,
+      "worldY": -512664,
+      "mapX": 2394.45,
+      "mapY": 9925.72
+    },
+    {
+      "id": "enemy_camp-34",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_02_02_C",
+      "worldX": -615060,
+      "worldY": 498,
+      "mapX": 8197.63,
+      "mapY": 10906.76
+    },
+    {
+      "id": "enemy_camp-35",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_02_02_C",
+      "worldX": -288252,
+      "worldY": -361194,
+      "mapX": 4107.38,
+      "mapY": 7211
+    },
+    {
+      "id": "enemy_camp-36",
+      "category": "enemy_camp",
+      "label": "盗猎团海上据点",
+      "type": "Hunter_SeaBase_02_03_C",
+      "worldX": -928098,
+      "worldY": -528270,
+      "mapX": 2217.97,
+      "mapY": 14446.8
+    },
+    {
+      "id": "enemy_camp-37",
+      "category": "enemy_camp",
+      "label": "天阴会据点",
+      "type": "Ninja_01_01_C",
+      "worldX": -21114,
+      "worldY": -57795,
+      "mapX": 7538.42,
+      "mapY": 4190.02
+    },
+    {
+      "id": "enemy_camp-38",
+      "category": "enemy_camp",
+      "label": "天阴会据点",
+      "type": "Ninja_02_02_C",
+      "worldX": -24786,
+      "worldY": -120219,
+      "mapX": 6832.48,
+      "mapY": 4231.55
+    },
+    {
+      "id": "enemy_camp-39",
+      "category": "enemy_camp",
+      "label": "天阴会据点",
+      "type": "Ninja_C",
+      "worldX": -39474,
+      "worldY": -159234,
+      "mapX": 6391.28,
+      "mapY": 4397.65
+    },
+    {
+      "id": "enemy_camp-40",
+      "category": "enemy_camp",
+      "label": "天阴会据点",
+      "type": "Ninja_C",
+      "worldX": -41769,
+      "worldY": -26583,
+      "mapX": 7891.38,
+      "mapY": 4423.6
+    },
+    {
+      "id": "enemy_camp-41",
+      "category": "enemy_camp",
+      "label": "基因研究部队据点",
+      "type": "Scientist_C",
+      "worldX": -6885,
+      "worldY": 68889,
+      "mapX": 8971.04,
+      "mapY": 4029.11
+    },
+    {
+      "id": "enemy_camp-42",
+      "category": "enemy_camp",
+      "label": "基因研究部队据点",
+      "type": "Scientist_C",
+      "worldX": 86751,
+      "worldY": 20694,
+      "mapX": 8426.02,
+      "mapY": 2970.21
+    },
+    {
+      "id": "enemy_camp-43",
+      "category": "enemy_camp",
+      "label": "基因研究部队据点",
+      "type": "Scientist_C",
+      "worldX": 80784,
+      "worldY": -22911,
+      "mapX": 7932.91,
+      "mapY": 3037.69
+    }
+  ]
+}

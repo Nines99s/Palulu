@@ -1,0 +1,1076 @@
+[
+  {
+    "type": "unique",
+    "parentANameEn": "Relaxaurus",
+    "parentBNameEn": "Sparkit",
+    "childNameEn": "Relaxaurus Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Incineram",
+    "parentBNameEn": "Maraith",
+    "childNameEn": "Incineram Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Mau",
+    "parentBNameEn": "Pengullet",
+    "childNameEn": "Mau Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Vanwyrm",
+    "parentBNameEn": "Foxcicle",
+    "childNameEn": "Vanwyrm Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Eikthyrdeer",
+    "parentBNameEn": "Hangyu",
+    "childNameEn": "Eikthyrdeer Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Elphidran",
+    "parentBNameEn": "Surfent",
+    "childNameEn": "Elphidran Aqua"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Pyrin",
+    "parentBNameEn": "Katress",
+    "childNameEn": "Pyrin Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Mammorest",
+    "parentBNameEn": "Wumpo",
+    "childNameEn": "Mammorest Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Mossanda",
+    "parentBNameEn": "Grizzbolt",
+    "childNameEn": "Mossanda Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Dinossom",
+    "parentBNameEn": "Rayhound",
+    "childNameEn": "Dinossom Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jolthog",
+    "parentBNameEn": "Pengullet",
+    "childNameEn": "Jolthog Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Frostallion",
+    "parentBNameEn": "Helzephyr",
+    "childNameEn": "Frostallion Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Kingpaca",
+    "parentBNameEn": "Reindrix",
+    "childNameEn": "Kingpaca Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Lyleen",
+    "parentBNameEn": "Menasting",
+    "childNameEn": "Lyleen Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Leezpunk",
+    "parentBNameEn": "Flambelle",
+    "childNameEn": "Leezpunk Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blazehowl",
+    "parentBNameEn": "Felbat",
+    "childNameEn": "Blazehowl Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Robinquill",
+    "parentBNameEn": "Fuddler",
+    "childNameEn": "Robinquill Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Broncherry",
+    "parentBNameEn": "Fuack",
+    "childNameEn": "Broncherry Aqua"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Surfent",
+    "parentBNameEn": "Dumud",
+    "childNameEn": "Surfent Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Gobfin",
+    "parentBNameEn": "Rooby",
+    "childNameEn": "Gobfin Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Suzaku",
+    "parentBNameEn": "Jormuntide",
+    "childNameEn": "Suzaku Aqua"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Reptyro",
+    "parentBNameEn": "Foxcicle",
+    "childNameEn": "Reptyro Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Hangyu",
+    "parentBNameEn": "Swee",
+    "childNameEn": "Hangyu Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide",
+    "parentBNameEn": "Blazehowl",
+    "childNameEn": "Jormuntide Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Bellanoir",
+    "parentBNameEn": "Bellanoir Libero",
+    "childNameEn": "Bellanoir"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Katress",
+    "parentBNameEn": "Wixen",
+    "childNameEn": "Wixen Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Katress",
+    "parentBNameEn": "Wixen",
+    "childNameEn": "Katress Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Gorirat",
+    "parentBNameEn": "Kikit",
+    "childNameEn": "Gorirat Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Chillet",
+    "parentBNameEn": "Arsox",
+    "childNameEn": "Chillet Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Quivern",
+    "parentBNameEn": "Lullu",
+    "childNameEn": "Quivern Botan"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Helzephyr",
+    "parentBNameEn": "Beakon",
+    "childNameEn": "Helzephyr Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Bushi",
+    "parentBNameEn": "Sootseer",
+    "childNameEn": "Bushi Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Menasting",
+    "parentBNameEn": "Knocklem",
+    "childNameEn": "Menasting Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Foxparks",
+    "parentBNameEn": "Foxcicle",
+    "childNameEn": "Foxparks Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Dazzi",
+    "parentBNameEn": "Omascul",
+    "childNameEn": "Dazzi Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Cryolinx",
+    "parentBNameEn": "Dazemu",
+    "childNameEn": "Cryolinx Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Fenglope",
+    "parentBNameEn": "Azurmane",
+    "childNameEn": "Fenglope Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Caprity",
+    "parentBNameEn": "Tarantriss",
+    "childNameEn": "Caprity Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Loupmoon",
+    "parentBNameEn": "Sweepa",
+    "childNameEn": "Loupmoon Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Faleris",
+    "parentBNameEn": "Jormuntide",
+    "childNameEn": "Faleris Aqua"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Ribbuny",
+    "parentBNameEn": "Bristla",
+    "childNameEn": "Ribbuny Botan"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Warsect",
+    "parentBNameEn": "Digtoise",
+    "childNameEn": "Warsect Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Kitsun",
+    "parentBNameEn": "Nyafia",
+    "childNameEn": "Kitsun Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Gildane",
+    "parentBNameEn": "Eikthyrdeer Terra",
+    "childNameEn": "Celesdir"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Blue Slime",
+    "childNameEn": "Blue Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Red Slime",
+    "childNameEn": "Red Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Purple Slime",
+    "childNameEn": "Purple Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Illuminant Slime",
+    "childNameEn": "Illuminant Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Rainbow Slime",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Enchanted Sword",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Green Slime",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Red Slime",
+    "childNameEn": "Purple Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Purple Slime",
+    "childNameEn": "Purple Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Illuminant Slime",
+    "childNameEn": "Illuminant Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Rainbow Slime",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Enchanted Sword",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blue Slime",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Purple Slime",
+    "childNameEn": "Purple Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Illuminant Slime",
+    "childNameEn": "Illuminant Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Rainbow Slime",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Enchanted Sword",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Red Slime",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Illuminant Slime",
+    "childNameEn": "Illuminant Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Rainbow Slime",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Enchanted Sword",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Illuminant Bat"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Illuminant Bat"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Purple Slime",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Slime",
+    "parentBNameEn": "Rainbow Slime",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Slime",
+    "parentBNameEn": "Enchanted Sword",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Slime",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Slime",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Slime",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Slime",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Rainbow Slime",
+    "parentBNameEn": "Enchanted Sword",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Rainbow Slime",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Rainbow Slime",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Rainbow Slime"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Rainbow Slime",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Rainbow Slime",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Enchanted Sword",
+    "parentBNameEn": "Cave Bat",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Enchanted Sword",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Enchanted Sword"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Enchanted Sword",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Enchanted Sword",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Cave Bat",
+    "parentBNameEn": "Illuminant Bat",
+    "childNameEn": "Illuminant Bat"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Cave Bat",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Cave Bat",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Bat",
+    "parentBNameEn": "Eye of Cthulhu",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Illuminant Bat",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Demon Eye"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Eye of Cthulhu",
+    "parentBNameEn": "Demon Eye",
+    "childNameEn": "Eye of Cthulhu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Killamari",
+    "parentBNameEn": "Ribbuny",
+    "childNameEn": "Killamari Primo"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Pengullet",
+    "parentBNameEn": "Sparkit",
+    "childNameEn": "Pengullet Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Penking",
+    "parentBNameEn": "Rayhound",
+    "childNameEn": "Penking Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Celaray",
+    "parentBNameEn": "Univolt",
+    "childNameEn": "Celaray Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Fuack",
+    "parentBNameEn": "Flambelle",
+    "childNameEn": "Fuack Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Dumud",
+    "parentBNameEn": "Eikthyrdeer Terra",
+    "childNameEn": "Dumud Gild"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Turtacle",
+    "parentBNameEn": "Digtoise",
+    "childNameEn": "Turtacle Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Croajiro",
+    "parentBNameEn": "Bushi Noct",
+    "childNameEn": "Croajiro Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Azurobe",
+    "parentBNameEn": "Frostplume",
+    "childNameEn": "Azurobe Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Whalaska",
+    "parentBNameEn": "Chillet Ignis",
+    "childNameEn": "Whalaska Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Ghangler",
+    "parentBNameEn": "Sootseer",
+    "childNameEn": "Ghangler Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Finsider",
+    "parentBNameEn": "Gobfin Ignis",
+    "childNameEn": "Finsider Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Tanzee",
+    "parentBNameEn": "Flambelle",
+    "childNameEn": "Tanzee Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Univolt",
+    "parentBNameEn": "Frostplume",
+    "childNameEn": "Univolt Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Rayhound",
+    "parentBNameEn": "Foxcicle",
+    "childNameEn": "Rayhound Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Beakon",
+    "parentBNameEn": "Frostplume",
+    "childNameEn": "Beakon Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Woolipop",
+    "parentBNameEn": "Kikit",
+    "childNameEn": "Woolipop Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Prixter",
+    "parentBNameEn": "Helzephyr Lux",
+    "childNameEn": "Prixter Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Smokie",
+    "parentBNameEn": "Munchill",
+    "childNameEn": "Smokie Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Nitemary",
+    "parentBNameEn": "Petallia",
+    "childNameEn": "Nitemary Botan"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Starryon",
+    "parentBNameEn": "Celesdir",
+    "childNameEn": "Starryon Primo"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Gloopie",
+    "parentBNameEn": "Valentail",
+    "childNameEn": "Gloopie Primo"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Sibelyx",
+    "parentBNameEn": "Lapure",
+    "childNameEn": "Sibelyx Primo"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Knocklem",
+    "parentBNameEn": "Ragnahawk",
+    "childNameEn": "Knocklem Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Petallia",
+    "parentBNameEn": "Bushi",
+    "childNameEn": "Petallia Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Celesdir",
+    "parentBNameEn": "Kitsun Noct",
+    "childNameEn": "Celesdir Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Polapup",
+    "parentBNameEn": "Surfent Terra",
+    "childNameEn": "Polapup Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Solmora",
+    "parentBNameEn": "Slowatt",
+    "childNameEn": "Solmora Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Dualith",
+    "parentBNameEn": "Sootseer",
+    "childNameEn": "Dualith Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Tetroise",
+    "parentBNameEn": "Celesdir",
+    "childNameEn": "Tetroise Primo"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Eidrolon",
+    "parentBNameEn": "Suzaku",
+    "childNameEn": "Eidrolon Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Moldron",
+    "parentBNameEn": "Reptyro Cryst",
+    "childNameEn": "Moldron Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Pierdon",
+    "parentBNameEn": "Wumpo",
+    "childNameEn": "Pierdon Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Skutlass",
+    "parentBNameEn": "Gobfin Ignis",
+    "childNameEn": "Skutlass Ignis"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Snock",
+    "parentBNameEn": "Turtacle Terra",
+    "childNameEn": "Snock Lux"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Needoll",
+    "parentBNameEn": "Prunelia",
+    "childNameEn": "Needoll Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Elgrove",
+    "parentBNameEn": "Pierdon Cryst",
+    "childNameEn": "Elgrove Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Grizzbolt",
+    "parentBNameEn": "Incineram",
+    "childNameEn": "Nyafia"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Nyafia",
+    "parentBNameEn": "Incineram",
+    "childNameEn": "Blazehowl"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blazehowl",
+    "parentBNameEn": "Grizzbolt",
+    "childNameEn": "Bulldosu"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Bulldosu",
+    "parentBNameEn": "Grizzbolt",
+    "childNameEn": "Pierdon"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Grizzbolt",
+    "parentBNameEn": "Hangyu",
+    "childNameEn": "Valentail"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Valentail",
+    "parentBNameEn": "Bulldosu",
+    "childNameEn": "Digtoise"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Digtoise",
+    "parentBNameEn": "Grizzbolt",
+    "childNameEn": "Warsect"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Warsect Terra",
+    "parentBNameEn": "Grizzbolt",
+    "childNameEn": "Wumpo"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Wumpo",
+    "parentBNameEn": "Pierdon",
+    "childNameEn": "Pierdon Cryst"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Pierdon Cryst",
+    "parentBNameEn": "Warsect",
+    "childNameEn": "Sekhmet"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Sekhmet",
+    "parentBNameEn": "Pierdon Cryst",
+    "childNameEn": "Whalaska"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Whalaska",
+    "parentBNameEn": "Pierdon Cryst",
+    "childNameEn": "Jormuntide"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide",
+    "parentBNameEn": "Jormuntide Ignis",
+    "childNameEn": "Flaracle"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide Ignis",
+    "parentBNameEn": "Flaracle",
+    "childNameEn": "Solenne"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide",
+    "parentBNameEn": "Flaracle",
+    "childNameEn": "Astegon"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Pierdon Cryst",
+    "parentBNameEn": "Jormuntide Ignis",
+    "childNameEn": "Eidrolon"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Eidrolon",
+    "parentBNameEn": "Solenne",
+    "childNameEn": "Renjishi"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Renjishi",
+    "parentBNameEn": "Jormuntide Ignis",
+    "childNameEn": "Ophydia"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blazehowl",
+    "parentBNameEn": "Jormuntide Ignis",
+    "childNameEn": "Mycora"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Warsect",
+    "parentBNameEn": "Jormuntide Ignis",
+    "childNameEn": "Gildane"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Hangyu",
+    "parentBNameEn": "Eikthyrdeer",
+    "childNameEn": "Eikthyrdeer Terra"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Eikthyrdeer Terra",
+    "parentBNameEn": "Gildane",
+    "childNameEn": "Celesdir"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Warsect",
+    "parentBNameEn": "Grizzbolt",
+    "childNameEn": "Starryon"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Eikthyrdeer Terra",
+    "parentBNameEn": "Blazehowl",
+    "childNameEn": "Foxcicle"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Kitsun Noct",
+    "parentBNameEn": "Celesdir",
+    "childNameEn": "Celesdir Noct"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Grizzbolt",
+    "parentBNameEn": "Celesdir",
+    "childNameEn": "Tetroise"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Tetroise Primo",
+    "parentBNameEn": "Renjishi",
+    "childNameEn": "Knocklem"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Foxcicle",
+    "parentBNameEn": "Wumpo",
+    "childNameEn": "Dynamoff"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Loomen",
+    "parentBNameEn": "Blazamut",
+    "childNameEn": "Wumpo Botan"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Loomen",
+    "parentBNameEn": "Wumpo Botan",
+    "childNameEn": "Moldron"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blazamut",
+    "parentBNameEn": "Moldron",
+    "childNameEn": "Jormuntide"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blazamut",
+    "parentBNameEn": "Jormuntide Ignis",
+    "childNameEn": "Renjishi"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Renjishi",
+    "parentBNameEn": "Ophydia",
+    "childNameEn": "Knocklem"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide Ignis",
+    "parentBNameEn": "Jormuntide",
+    "childNameEn": "Flaracle"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Renjishi",
+    "parentBNameEn": "Knocklem",
+    "childNameEn": "Solenne"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Ophydia",
+    "parentBNameEn": "Blazamut",
+    "childNameEn": "Eidrolon"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide Ignis",
+    "parentBNameEn": "Chillet",
+    "childNameEn": "Nyafia"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Blazamut",
+    "parentBNameEn": "Pupperai",
+    "childNameEn": "Kitsun"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Renjishi",
+    "parentBNameEn": "Dinossom",
+    "childNameEn": "Suzaku"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Suzaku",
+    "parentBNameEn": "Knocklem",
+    "childNameEn": "Gildane"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Solenne",
+    "parentBNameEn": "Nyafia",
+    "childNameEn": "Mycora"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Gildane",
+    "parentBNameEn": "Blazehowl",
+    "childNameEn": "Ragnahawk"
+  },
+  {
+    "type": "unique",
+    "parentANameEn": "Jormuntide Ignis",
+    "parentBNameEn": "Pupperai",
+    "childNameEn": "Dynamoff"
+  }
+]

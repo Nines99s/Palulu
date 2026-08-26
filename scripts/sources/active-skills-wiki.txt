@@ -1,0 +1,240 @@
+﻿| Skill Name | Element | CT | Power | Description | Skill Fruit |
+| --- | --- | --- | --- | --- | --- |
+| Acid Rain | Water | 18 | 80 | Creates acidic clouds that pour down acid rain on enemies. | Water Skill Fruit: Acid Rain |
+| Aegis Charge | Dragon | 50 | 170 | Silvegis's exclusive skill. Deploys a shield in front that reduces all types of attacks, then charges forward, crushing the enemy. | Breeding Only |
+| Air Blade | Neutral | 20 | 85 | Sends out sharp blades of air in a fan shape. | Skill Fruit: Air Blade |
+| Air Cannon | Neutral | 2 | 25 | Quickly fires a burst of highly pressurized air. | Skill Fruit: Air Cannon |
+| Antler Uppercut | Neutral | 5 | 50 | Eikthyrdeer's exclusive skill. Charges at foes and uses antlers to launch them into the air. If used while riding, the direction of the charge can be controlled. | Breeding Only |
+| Apocalypse | Dark | 55 | 110 | Generates several dark vortexes in the surrounding area. | Dark Skill Fruit: Apocalypse |
+| Aqua Burst | Water | 30 | 100 | Creates a giant ball of water and hurls it at an enemy. | Water Skill Fruit: Aqua Burst |
+| Aqua Gun | Water | 4 | 40 | Hurls a ball of water straight at an enemy. | Water Skill Fruit: Aqua Gun |
+| Aqua Surge | Water | 56 | 160 | Generates waves that surge around the enemy from all sides. They converge and explode at the center, erupting into a column of water. | Water Skill Fruit: Aqua Surge |
+| Astral Ray | Dark | 45 | 170 | Xenolord's exclusive skill. Concentrates energy filled with darkness and releases it all at once in a straight line. | Breeding Only |
+| Beam Comet | Dragon | 50 | 140 | Jetragon's exclusive skill. Flies at enemies on illuminated wings while firing innumerable beams. The beams explode on impact. | Breeding Only |
+| Beam Slash | Dragon | 28 | 120 | Xenolord's exclusive skill. Generates a high-output beam sword with the right hand and delivers two powerful slashes while moving at high speed. | Breeding Only |
+| Beam Slicer | Dragon | 45 | 130 | Mows down the frontal area with a beam imbued with dragon power. The area touched by the beam will also explode after a few moments. | Dragon Skill Fruit: Beam Slicer |
+| Beckon Lightning | Electric | 9 | 65 | Rayhound's exclusive skill. Summons lightning one after another in front, then charges forward at high speed through the gaps between the falling bolts. | Breeding Only |
+| Bee Quiet | Grass | 55 | 250 | Risks its life to cause a violent explosion, but receives the honor of falling in battle. | Breeding Only |
+| Blast Cannon | Dragon | 30 | 100 | Fires an energy bullet imbued with dragon power at the enemy's location. Upon impact, the bullet shatters and creates a frontal long-range explosion. | Dragon Skill Fruit: Blast Cannon |
+| Blast Punch | Electric | 14 | 85 | Mossanda Lux's exclusive skill. Winds up its fist before pummeling an enemy with a flurry of electrically charged punches. | Breeding Only |
+| Blazing Horn | Fire | 9 | 50 | Arsox's exclusive skill. Takes aim and rushes at an enemy with a mad dash. | Breeding Only |
+| Blizzard Claw | Ice | 14 | 85 | Cryolinx's exclusive skill. First, it strikes with its claws, followed by a second slash, and culminates with a powerful slash using its entire body. When swinging the claws, ice pillars are launched forward in a fan shape. | Breeding Only |
+| Blizzard Spike | Ice | 45 | 130 | Creates a giant lump of ice and hurls it at an enemy. It deals damage to those in the surrounding area upon impact. | Ice Skill Fruit: Blizzard Spike |
+| Bog Blast | Ground | 4 | 40 | Hurls sticky mud at an enemy. | Ground Skill Fruit: Bog Blast |
+| Bolt Blink | Electric | 45 | 200 | Azurmane's exclusive skill. Moves with the speed of lightning, engulfing everything in its path. | Breeding Only |
+| Botanical Smash | Grass | 8 | 60 | Dinossom's exclusive skill. Uses large tail to smash the ground in front of it, damaging enemies over a wide area. | Breeding Only |
+| Bountiful Protection | Neutral | 240 | 0 | Lyleen's exclusive skill. Uses her healing power to recover her health. Doesn't heal anyone else. | Breeding Only |
+| Brawn Impact | Fire | 38 | 150 | Blazamut's exclusive skill. Waves and pumps up its arms, the slams them together to create a large explosion in the surrounding area. | Breeding Only |
+| Bubble Blast | Water | 13 | 65 | Fires numerous bubbles that slowly pursue an enemy. | Water Skill Fruit: Bubble Blast |
+| Cat Press | Neutral | 9 | 60 | Grintale's exclusive skill. Grins menacingly before leaping into the air and smashing foes with its body. | Breeding Only |
+| Chaotic Spray | Ice | 17 | 95 | Munchill's exclusive skill. Coughs up three cold grenades kept undigested inside its body and lobs them at enemies. May occasionally spit out something more dangerous...? | Breeding Only |
+| Charge Cannon | Dragon | 50 | 140 | Fires an energy orb infused with draconic power at the enemy. The orb causes a wide-area explosion upon impact. | Dragon Skill Fruit: Charge Cannon |
+| Chicken Rush | Neutral | 1 | 30 | Chikipi's special skill. Flies at enemies in its sight, attacking them with its sharp beak. | Breeding Only |
+| Circle Vine | Grass | 40 | 120 | Sprots sharp roots in and around the enemy's location. | Grass Skill Fruit: Circle Vine |
+| Cloud Tempest | Neutral | 15 | 90 | Fenglope's exclusive skill. Charges forward while manipulating the atmosphere to create a pressurized wind tunnel around itself. | Breeding Only |
+| Comet Strike | Dragon | 35 | 110 | Drops a meteorite straight down, generating a shock wave around the impact area. | Dragon Skill Fruit: Comet Strike |
+| Cosmic Meteor | Dragon | 50 | 180 | Xenolord's exclusive skill. Soars into the air at the speed of light and releases countless meteor projectiles. Afterwards, transforms into a comet and charges forward, causing a massive explosion upon impact. | Breeding Only |
+| Crash Dash | Ground | 28 | 120 | Gildane's exclusive skill. Charges forward, hurling rocks to the left and right with great force. | Breeding Only |
+| Cross Lightning | Electric | 7 | 1 | Generates two lightning bolts that advance left and right, blocking either direction. | Breeding Only |
+| Crosswind | Grass | 45 | 140 | Conjures blades of wind in front of the enemy, converging to deliver a cutting cross attack. | Grass Skill Fruit: Crosswind |
+| Crushing Punch | Grass | 18 | 85 | Mossanda's exclusive skill. Winds up its fist before striking an enemy with a devastating punch. | Breeding Only |
+| Crystal Breath | Ice | 22 | 90 | Enshrouds an enemy in a frigid blast of air, dealing continuous damage. | Ice Skill Fruit: Crystal Breath |
+| Crystal Wing | Ice | 24 | 110 | Frostallion's exclusive skill. Dashes forward while creating frigid air around its wings, using them to slash enemies. | Breeding Only |
+| Curtain Splash | Water | 40 | 120 | Continously creates walls made from water columns at the enemy's location. | Water Skill Fruit: Curtain Splash |
+| Daring Flames | Fire | 10 | 75 | Kitsun's exclusive skill. Charges forward with great speed while clad in intense blue flames. | Breeding Only |
+| Daring Shadowstorm | Dark | 10 | 75 | Kitsun Noct's exclusive skill. Charges forward with great speed while enveloped in intense purple flames. | Breeding Only |
+| Dark Arrow | Dark | 10 | 65 | Fires off dark energy that homes in on an enemy. | Dark Skill Fruit: Dark Arrow |
+| Dark Ball | Dark | 4 | 40 | Unleashes a sphere of darkness that slowly tracks down the enemy. | Breeding Only |
+| Dark Cannon | Dark | 2 | 50 | Hurls an energy ball imbued with dark energy at an enemy. | Dark Skill Fruit: Dark Cannon |
+| Dark Charge | Dark | 14 | 85 | Pyrin Noct's exclusive skill. Charges forward while clad in a veil of dark flames. Flames continue to burn in its trajectory. | Breeding Only |
+| Dark Laser | Dark | 55 | 150 | Charges dark energy before blasting enemies with a powerful beam. | Dark Skill Fruit: Dark Laser |
+| Dark Shot | Dark | 4 | 40 | Fires a dark energy projectile that accelerates over time. | File:Dark Skill Fruit: Dark Shot icon.png Dark Skill Fruit: Dark Shot |
+| Dash Kick | Grass | 28 | 125 | Palumba's exclusive skill. Dashes to build up speed, then launches a devastating airborne kick at its target. | Breeding Only |
+| Deep Breath | Grass | 30 | 135 | Braloha's exclusive skill. From the base of its long neck to the tip of its snout, it gradually spreads the breath of grass element. | Breeding Only |
+| Diamond Rain | Ice | 60 | 160 | Creates numerous lumps of ice that are consecutively dropped on a foe's head. | Ice Skill Fruit: Diamond Rain |
+| Divine Disaster | Dark | 45 | 160 | Shadowbeak's exclusive skill. Charges forward while generating orbs of light that automatically capture enemies. The orbs automatically capture enemies, before releasing a barrage of lasers. | Breeding Only |
+| Divine Disaster II | Dark | 45 | 170 | Shadowbeak's exclusive skill. As it charges forward, emits countless blue rays that automatically locate and pursue the enemy. | Breeding Only |
+| Divine Wing | Neutral | 35 | 140 | Hartalis' exclusive skill. Leaps back and sprouts wings of light, then dives toward the enemy. | Breeding Only |
+| Draconic Breath | Dragon | 15 | 70 | Exhales breath imbued with draconic energy, dealing continuous damage to those in front of it. | Dragon Skill Fruit: Draconic Breath |
+| Dragon Burst | Dragon | 10 | 55 | Quickly discharges draconic energy, damaging those around it. | Dragon Skill Fruit: Dragon Burst |
+| Dragon Cannon | Dragon | 2 | 30 | Hurls an energy ball imbued with draconic energy at an enemy. | Dragon Skill Fruit: Dragon Cannon |
+| Dragon Meteor | Dragon | 55 | 150 | Calls down numerous small meteorites and launches them at an enemy. | Dragon Skill Fruit: Dragon Meteor |
+| Earth Dash | Ground | 21 | 100 | Dazemu's special skill. Accelerates all at once and rushes forward at high speed. | Breeding Only |
+| Earth Impact | Ground | 30 | 100 | Mammorest's exclusive skill. Uses massive body to shake the earth, dealing damage over a wide area. | Breeding Only |
+| Electric Ball | Electric | 9 | 50 | Fires an electric ball that slowly pursues an enemy. | Electric Skill Fruit: Electric Ball |
+| Emperor Slide | Ice | 10 | 70 | Penking's exclusive skill. Lies on its belly while generating frozen air all around it before sliding at enemies at high speed. | Breeding Only |
+| Evil Slash | Dark | 17 | 95 | Xenovader's exclusive skill. A flash jump followed by a left-hand slash. | Breeding Only |
+| Fierce Fang | Neutral | 2 | 45 | Direhowl's special skill. Swiftly leaps at an enemy and bites into them. | Breeding Only |
+| Fire Ball | Fire | 55 | 150 | Creates a giant ball of flames and hurls it at an enemy. The ball explodes over a wide area upon impact. | Fire Skill Fruit: Fire Ball |
+| Fire Tackle | Fire | 120 | 115 | Breeding Only |
+| Firefist Breathstorm | Dragon | 30 | 130 | Astegon's exclusive skill. After throwing two punches forward, it exhales a dragon breath downward. | Breeding Only |
+| Flame Breath | Fire | 15 | 90 | Vanwyrm's exclusive skill. Advances while breathing fire from its mouth. | Breeding Only |
+| Flame Funnel | Fire | 40 | 120 | Creates multiple spheres of fiery energy, from which countless fireballs shoot towards the enemy. | Fire Skill Fruit: Flame Funnel |
+| Flame Wall | Fire | 30 | 100 | Creates a wall of flames at the enemy's location. The wall of flame will remain for a while, and deal damage to the enemies it touches. | Fire Skill Fruit: Flame Wall |
+| Flame Waltz | Dark | 45 | 130 | Bellanoir Libero's exclusive skill. Dances gracefully while creating an extending ring of flames. Then, it fires mysterious flames that home in on enemies. | Breeding Only |
+| Flare Arrow | Fire | 10 | 55 | Fires three flaming arrows in succession that home in on an enemy. | Fire Skill Fruit: Flare Arrow |
+| Flare Storm | Fire | 18 | 80 | Generates two flaming tornadoes on either side before launching them at an enemy. | Fire Skill Fruit: Flare Storm |
+| Flare Twister | Fire | 45 | 130 | Creates multiple flame tornadoes. The tornado continues to spin in circles. | Breeding Only |
+| Fluffy Tackle | Neutral | 4 | 40 | Melpaca's exclusive skill. Charges forward while clad in an aura of sublime adorableness. | Breeding Only |
+| Focus Shot | Grass | 9 | 65 | Robinquill's exclusive skill. Takes aim while drawing its bow before loosing a powerful shot at an enemy. | Breeding Only |
+| Forceful Charge | Ground | 28 | 120 | Anubis's special skill. Pursues its foe with a high speed dash while releasing energy and unleashes a powerful punch. | Breeding Only |
+| Freeze Wall | Ice | 30 | 100 | Creates a wall of ice that rises from the ground. The ice wall remains standing for a while, and breaks after taking enough damage. | Ice Skill Fruit: Freeze Wall |
+| Freezing Charge | Ice | 9 | 65 | Reindrix's exclusive skill. Charges at an enemy with antlers adorned in ice. | Breeding Only |
+| Frenzied Charge | Dark | 15 | 100 | Eye of Cthulhu's exclusive skill. Repeatedly charges at the enemy at high speed. | Breeding Only |
+| Frost Burst | Ice | 45 | 100 | Reptyro Cryst's exclusive skill. Raises its front legs and slams them into the ground causing frozen blasts under its enemies. It simultaneously pounds them with snow balls from above. | Breeding Only |
+| Frost Talon | Ice | 17 | 95 | Bastigor's exclusive skill. Stomps the ground, creating a fissure of ice ahead. Then, rapidly closes the distance and slashes with the right hand. | Breeding Only |
+| Gale Claw | Neutral | 8 | 60 | Galeclaw's exclusive skill. Soars through the air with its talons outstretched forward. | Breeding Only |
+| Geyser Gush | Water | 60 | 180 | Erupts massive pillars of water beneath and around the enemy. | Breeding Only |
+| Giga Horn | Ground | 11 | 75 | Warsect's exclusive skill. Skewers enemies with its four sturdy horns. | Breeding Only |
+| Glacial Impact | Ice | 52 | 190 | Bastigor's exclusive skill. Let out a mighty roar and leap into the air. Then, embed both arms into the ground to create a massive ice crack. Continue to channel power into the ground, ultimately causing a large explosion of ice energy | Breeding Only |
+| Grass Tornado | Grass | 18 | 80 | Generates two tornadoes on either side before launching them at an enemy. | Grass Skill Fruit: Grass Tornado |
+| Ground Cutter | Ground | 35 | 145 | Knocklem's exclusive skill. Takes a big swing and throws the ring on its back. The ring flies in a circular trajectory. | Breeding Only |
+| Ground Pound | Neutral | 14 | 85 | Gorirat's exclusive skill. Pounds the ground twice before leaping into the air and unleashing a powerful punch. | Breeding Only |
+| Ground Smash | Ground | 35 | 140 | Anubis's special skill. Leaps high into the air before diving to the ground with a punch. The force of the impact deals damage over a wide area. | Breeding Only |
+| Grudge Barrage | Dark | 31 | 130 | Splatterina's exclusive skill. Teleports instantly and launches a slash. It then teleports above the enemy, drives its weapon into them, and unleashes a wave of dark energy. | Breeding Only |
+| Heavy Thunder Tank | Electric | 42 | 160 | Grizzbolt's exclusive skill. Attacks with a minigun pulled out from somewhere. Ends with a single, charged power shot. | Breeding Only |
+| Hellfire Claw | Fire | 10 | 70 | Incineram's exclusive skill. Draws near enemies using its left claw to slash them into the air before cutting them down with its right claw. | Breeding Only |
+| High Breach | Ice | 40 | 165 | Whalaska's exclusive skill. Charges straight ahead and briefly submerges, then bursts high into the air to launch an attack. An ice-element explosion occurs upon emerging. | Breeding Only |
+| Holy Burst | Neutral | 30 | 120 | Creates a wide explosion of light at the enemy's location and around it. | Skill Fruit: Holy Burst |
+| Holy Nova | Neutral | 45 | 200 | Celesdir's exclusive skill. After igniting a burst of holy light across a vast area ahead, it strides forward, radiating holy light around itself. | Breeding Only |
+| Hydro Jet | Water | 2 | 30 | Hurls a high speed ball of water at an enemy. | Water Skill Fruit: Hydro Jet |
+| Hydro Laser | Water | 55 | 150 | Shoots pressurized water at extreme velocities, sweeping over a wide area in front of it. | Water Skill Fruit: Hydro Laser |
+| Hydro Slicer | Water | 45 | 130 | Mows down the frontal area with a blast of compressed water. The area struck by the blast erupts with water after a short delay. | Water Skill Fruit: Hydro Slicer |
+| Hydro Spin | Water | 15 | 95 | Turtacle's exclusive skill. Uses jet-powered propulsion to spin rapidly and launch itself at the enemy. | Breeding Only |
+| Iaigiri | Fire | 9 | 65 | Bushi's exclusive skill. After Holding the sword, he appears in front of the enemy in an instant and unleashes a Ultra-fast sword draw attack. | Breeding Only |
+| Ice Missile | Ice | 3 | 30 | Creates ice lances in the air that fly towards enemies. | Ice Skill Fruit: Ice Missile |
+| Iceberg | Ice | 15 | 70 | Summons a sharp ice lance under an enemy. | Ice Skill Fruit: Iceberg |
+| Icicle Cutter | Ice | 10 | 55 | Creates a crescent blade of ice and hurls it forward. | Ice Skill Fruit: Icicle Cutter |
+| Icicle Line | Ice | 40 | 120 | Generates a pillar of ice that moves in a straight line. | Ice Skill Fruit: Icicle Line |
+| Ignis Blast | Fire | 2 | 30 | Hurls a ball of fire straight at an enemy. | Fire Skill Fruit: Ignis Blast |
+| Ignis Breath | Fire | 15 | 70 | Shoots flames at an enemy, dealing continuous damage. | Fire Skill Fruit: Ignis Breath |
+| Ignis Charge | Fire | 14 | 85 | Pyrin's exclusive skill. Charges forward while engulfed in a veil of flames. Flames continue to burn in its path. | Breeding Only |
+| Ignis Rage | Fire | 40 | 120 | Energizes the surrounding ground, causing it to explode after a set amount of time. | Fire Skill Fruit: Ignis Rage |
+| Ignis Slam | Fire | 14 | 85 | Pyrin's exclusive skill. Charges forward while clad in a veil of flames. Flames continue to burn in its wake. | Breeding Only |
+| Implode | Neutral | 55 | 230 | Risks its life to cause a violent explosion. Becomes incapacitated afterwards. | Skill Fruit: Implode |
+| Intimidate | Neutral | 1 | 1 | en Text | Breeding Only |
+| Jumping Claw | Dark | 7 | 55 | Loupmoon's exclusive skill. Leaps forward and attacks twice with vicious claws imbued with dark energy. | Breeding Only |
+| Jumping Stinger | Ground | 24 | 110 | Menasting's exclusive skill. Jumps high and stabs its prey with its tail. The poison from the tail is deadly. | Breeding Only |
+| Kerauno | Electric | 30 | 100 | Orserk's exclusive skill. Summons a blade of lightning while leaping into the air before throwing it at an enemy. | Breeding Only |
+| Kingly Slam | Neutral | 21 | 100 | Kingpaca's exclusive skill. Leaps high into the air before smashing into an enemy with its massive body. | Breeding Only |
+| Konoha Flip | Grass | 20 | 105 | Herbil's exclusive skill. After a brief moment of preparation, charges at the enemy at high speed, finishing with a flip. | Breeding Only |
+| Lantern Sweep | Water | 15 | 95 | Ghangler's exclusive skill. Lashes forward with the lantern atop its head, sweeping broadly ahead. | Breeding Only |
+| Lawn Bowling | Grass | 20 | 100 | Wumpo Botan's exclusive skill. Rolls a ball made of grass as it moves forward, and when it grows large enough, it throws it to cause an explosion. | Breeding Only |
+| Leaping Roundhouse | Grass | 15 | 90 | Verdash's exclusive skill. While jumping forward, it sweeps the surroundings with a high-speed spinning kick. | Breeding Only |
+| Lethal Step | Dark | 35 | 140 | Starryon's exclusive skill. Confuses enemies with flickering steps and launches slashing attack with its sharp horn. | Breeding Only |
+| Lightning Bolt | Electric | 55 | 150 | Charges electric energy before blasting enemies with a powerful shock. | Electric Skill Fruit: Lightning Bolt |
+| Lightning Claw | Electric | 22 | 90 | Grizzbolt's special skill. After leaping at an enemy and tearing at it twice with its electrically charged claws, it attacks the ground, sending an electric shock throughout the area. | Breeding Only |
+| Lightning Dive | Electric | 12 | 80 | Beakon's exclusive skill. First, it strikes the enemy's location with lightning. Then, while gliding forward, it drops lightning to the left and right. | Breeding Only |
+| Lightning Gale | Electric | 8 | 60 | Univolt's exclusive skill. Generates bolts of lightning all around while charging at its target. | Breeding Only |
+| Lightning Streak | Electric | 16 | 75 | Quickly discharges electricity, shocking those around it. | Electric Skill Fruit: Lightning Streak |
+| Lightning Strike | Electric | 40 | 120 | Acts as a lightning rod, calling down thunderbolts that electrocute the surrounding area. | Electric Skill Fruit: Lightning Strike |
+| Lock-on Laser | Electric | 15 | 70 | Takes aim at an enemy before firing a super high speed laser. | Electric Skill Fruit: Lock-on Laser |
+| Lock-On Lunge | Dark | 15 | 100 | Eye of Cthulhu's exclusive skill. Repeatedly charges at the enemy. | Breeding Only |
+| Magma Serpent | Fire | 30 | 145 | Jormuntide Ignis's exclusive skill. Letting out a roar, it charges toward the enemy, twisting its fire-covered body as it advances. | Breeding Only |
+| Magna Crush | Dragon | 42 | 160 | Blazamut's exclusive skill. After making a big jump, while moving at high speed in the air, gathers strength and unleashes a punch with full might. | Breeding Only |
+| Megaton Implode | Neutral | 55 | 500 | Risks life to cause a massive explosion. Those who perish for their duty become glistening stars in the night sky. | Breeding Only |
+| Moonlight Beam | Neutral | 40 | 170 | Selyne's exclusive skill. Stores energy in the moon on its back, then fires a crescent-shaped beam forward. | Breeding Only |
+| Multicutter | Grass | 12 | 60 | The user fires three high-speed blades of wind in quick succession that fly straight at enemies. | Grass Skill Fruit: Multicutter |
+| Muscle Slam | Neutral | 12 | 80 | Broncherry's exclusive skill. Turns sideways before tackling enemies in front of it, sending them flying into the air. | Breeding Only |
+| Mystic Whirlwind | Dragon | 10 | 70 | Elphidran's exclusive skill. Generates twin whirlwinds imbued with a mysterious power that pursues enemies. | Breeding Only |
+| Needle Spear | Grass | 7 | 55 | Beegarde's exclusive skill. Charges at the enemy at high speed, delivering a final thrust with a spear. | Breeding Only |
+| Nightmare Ball | Dark | 30 | 100 | Creates a giant ball of darkness and hurls it at an enemy. | Dark Skill Fruit: Nightmare Ball |
+| Nightmare Bloom | Dark | 50 | 160 | Bellanoir Libero's exclusive skill. Disappears suddenly, then reappears while firing a barrage of beams. The beams spread like a beautiful flower in bloom. | Breeding Only |
+| Nightmare Ray | Dark | 50 | 140 | Bellanoir's exclusive skill. Disappears suddenly, then reappears while firing a barrage of beams. | Breeding Only |
+| Ocular Rush | Dark | 1 | 60 | Demon Eye's exclusive skill. Charges at the enemy, bouncing off the ground or walls on impact. | Breeding Only |
+| Omega Laser | Dragon | 55 | 200 | Xenolord's exclusive skill. Summons the light of destruction from subspace and continuously fires it in all directions, burning everything in its sight to ashes. | Breeding Only |
+| Pal Blast | Neutral | 55 | 150 | Charges destructive energy before firing a high-powered beam forward across a wide area. | Skill Fruit: Pal Blast |
+| Phantom Peck | Dark | 7 | 55 | Cawgnito's exclusive skill. Teleports next to an enemy before attacking with its beak. | Breeding Only |
+| Phoenix Flare | Fire | 28 | 135 | Faleris's special skill. Covers its body in a tornado of flames before charging forward. | Breeding Only |
+| Phoenix Tide | Water | 28 | 135 | Faleris Aqua's exclusive skill. After summoning a massive tornado, it envelops its body in water and charges forward. | Breeding Only |
+| Plasma Funnel | Electric | 13 | 65 | Creates two balls of electric energy that fire numerous bolts of lightning at enemies. | Electric Skill Fruit: Plasma Funnel |
+| Poison Blast | Dark | 2 | 30 | Hurls poison sludge at an enemy. | Dark Skill Fruit: Poison Blast |
+| Poison Fog | Dark | 30 | 0 | Generates a fog of poison in front, causing the opponent to become poisoned. | Breeding Only |
+| Poison Shower | Dark | 22 | 90 | Focuses energy into the body and scatters poison orbs in all directions. | Breeding Only |
+| Polykeraunos | Electric | 50 | 180 | Orserk's exclusive skill. Summons numerous thunder spears and hurls them at the enemy. The first spear is imbued with the power of lightning and explodes after a few seconds. | Breeding Only |
+| Power Bomb | Neutral | 15 | 70 | Charges a massive amount of energy before firing a large destructive ball. | Skill Fruit: Power Bomb |
+| Power Shot | Neutral | 4 | 35 | Charges energy into a focused blast. | Skill Fruit: Power Shot |
+| Predator Blast | Neutral | 20 | 200 | Breeding Only |
+| Predator Mark | Neutral | 20 | 180 | Breeding Only |
+| Predator Surge | Neutral | 20 | 100 | Breeding Only |
+| Psycho Gravity | Dark | 35 | 110 | Utilizes psychokinesis to grab enemies before flinging them to the ground from above. | Breeding Only |
+| Punch | Neutral | 1 | 12 | Punch with conviction; believe in the power of the fist. | Breeding Only |
+| Punch Flurry | Neutral | 1 | 40 | Cattiva's special skill. Pursues enemies, repeatedly punching them with both its fists. | Breeding Only |
+| Purifying Light | Neutral | 100 | 250 | Hartalis' exclusive skill. Leaps high into the air, condensing immense energy into a descending sphere of light. When it strikes the ground, it purifies all on the ground below. | Breeding Only |
+| Radiant Barrage | Neutral | 40 | 120 | Unleashes a sphere of light that slowly tracks down an enemy. As it nears its target, it splits into countless light bullets that strike all at once. | Breeding Only |
+| Raging Flame Wave | Fire | 38 | 145 | Faleris's exclusive skill. Generates multiple tornadoes of scorching fire and charges forward. The tornadoes converge in the center and eventually merge into a single massive tornado. | Breeding Only |
+| Reckless Charge | Neutral | 2 | 55 | Rushoar's special skill. Takes aim at a foe and rushes at them with a mad charge. | Breeding Only |
+| Reflect Leaf | Grass | 42 | 130 | Launches a blade of wind that rebounds off enemies or trees, striking repeatedly. Can ricochet up to four times. | Grass Skill Fruit: Reflect Leaf |
+| Rock Lance | Ground | 55 | 150 | Generates a sharp rock spear under an enemy. | Ground Skill Fruit: Rock Lance |
+| Rockburst | Ground | 35 | 130 | Causes the ground to shake before hurling a massive stone mass at its surroundings. | Ground Skill Fruit: Rockburst |
+| Rocket Slam | Dragon | 6 | 50 | Chillet's exclusive skill. Gathers a bit of strength and it leaps forward. When landing it's always scared so it closes its eyes. | Breeding Only |
+| Roly Poly | Neutral | 1 | 35 | Lamball's special skill. Curls into a ball, rolling after any enemies in its way. Becomes dizzy and unable to move after the attack ends. | Breeding Only |
+| Rush Beak | Fire | 14 | 85 | Ragnahawk's exclusive skill. While flapping forward, it strikes with its beak to ignite fires in front, right, and left, causing a small explosion. | Breeding Only |
+| Sacred Rain | Neutral | 60 | 200 | Hartalis' exclusive skill. Fades from sight, then calls down a massive barrage of light pillars centered on its position. | Breeding Only |
+| Sand Tornado | Ground | 18 | 80 | Generates two sand tornadoes on either side before launching them at an enemy. | Ground Skill Fruit: Sand Tornado |
+| Sand Twister | Ground | 60 | 160 | Creates multiple sand tornadoes. The tornadoes continuously spin in circles. | Ground Skill Fruit: Sand Twister |
+| Satellite Bit | Dragon | 12 | 80 | Xenolord's exclusive skill. Generates four satellite-like wings with auto-attack functionality. These wings will automatically track and attack the enemy when the next attack is launched. | Breeding Only |
+| Scorching Lantern Sweep | Fire | 15 | 95 | Ghangler Ignis's exclusive skill. Lashes forward with the flaming lantern atop its head, sweeping broadly ahead. | Breeding Only |
+| Seed Machine Gun | Grass | 9 | 50 | Fires a volley of hard seeds at enemies in front of it. | Grass Skill Fruit: Seed Machine Gun |
+| Seed Mine | Grass | 13 | 65 | Launches a deadly seed. If it hits an enemy, the seed explodes. | Grass Skill Fruit: Seed Mine |
+| Seigetsu Blade | Neutral | 24 | 110 | Selyne's exclusive skill. Fires two consecutive high-speed blades imbued with the power of moonlight. | Breeding Only |
+| Servant Call | Dark | 10 | 50 | Eye of Cthulhu's exclusive skill. Summons four Servants that charge at enemies to deal damage. Servants disappear after taking damage or after a short time. | Breeding Only |
+| Shadow Burst | Dark | 10 | 55 | Quickly discharges dark energy, damaging those around it. | Dark Skill Fruit: Shadow Burst |
+| Shell Spin | Ground | 9 | 65 | Digtoise's exclusive skill. Moves while spinning its whole body at high speeds. Drills through enemies, dealing continuous damage. | Breeding Only |
+| Shockwave | Electric | 4 | 40 | Quickly discharges electricity, shacking those around it. | Electric Skill Fruit: Shockwave |
+| Slime Press (Dark) | Dark | 1 | 50 | Purple Slime's exclusive skill. Leaps toward the enemy and delivers an attack. | Breeding Only |
+| Slime Press (Fire) | Fire | 1 | 50 | Red Slime's exclusive skill. Leaps toward the enemy and delivers an attack. | Breeding Only |
+| Slime Press (Grass) | Grass | 1 | 50 | Green Slime's exclusive skill. Leaps toward the enemy and delivers an attack. | Breeding Only |
+| Slime Press (Neutral) | Neutral | 1 | 50 | Illuminant Slime's exclusive skill. Leaps toward the enemy and delivers an attack. | Breeding Only |
+| Slime Press (Rainbow) | Neutral | 1 | 100 | Rainbow Slime's exclusive skill. Leaps toward the enemy and delivers an attack. | Breeding Only |
+| Slime Press (Water) | Water | 1 | 50 | Blue Slime's exclusive skill. Leaps toward the enemy and delivers an attack. | Breeding Only |
+| Slither Slam | Water | 30 | 145 | Jormuntide's exclusive skill. Letting out a roar, it charges toward the enemy, twisting its water-covered body as it advances. | Breeding Only |
+| Snow Bowling | Ice | 20 | 100 | Wumpo's exclusive skill. Rolls a snowball as it moves forward, and when it grows large enough, it throws it to cause an explosion. | Breeding Only |
+| Snow Claw | Ice | 7 | 55 | Loupmoon Cryst's exclusive skill. Leaps forward and attacks twice with vicious claws imbued with ice element. | Breeding Only |
+| Solar Blast | Grass | 55 | 150 | Charges solar energy before blasting enemies with a powerful beam. | Grass Skill Fruit: Solar Blast |
+| Soul Drain | Dark | 30 | 100 | Omascul's exclusive skill. Suddenly appears near the enemy, firmly restraining them with its arms, and absorbs the HP of the restrained enemy. | Breeding Only |
+| Spark Blast | Electric | 2 | 30 | The user releases a lightning ball that expands outward in a forward, circular pattern. | Electric Skill Fruit: Spark Blast |
+| Spear Thrust | Neutral | 40 | 120 | Paladius's exclusive skill. Clads itself in holy power before charging forward with its spear. The shield in its other hand protects from attacks during the charge. | Breeding Only |
+| Spine Vine | Grass | 25 | 95 | Generates spiny thorns that chase an enemy along the ground, piercing them from below. | Grass Skill Fruit: Spine Vine |
+| Spinning Lance | Grass | 9 | 70 | Elizabee's exclusive skill. Channels power into its staff, and unleashes it in a whirl. | Breeding Only |
+| Spinning Roundhouse | Ground | 21 | 100 | Anubis's special skill. Performs a spin kick with its strong legs, cutting down enemies over a wide area. | Breeding Only |
+| Spinning Staff | Grass | 9 | 70 | Elizabee's exclusive skill. Channels power into its staff, and unleashes it in a whirl. | Breeding Only |
+| Spirit Dash | Dark | 15 | 90 | Maraith's exclusive skill. While running slowly, it continuously launches flickering fireballs toward the enemy. | Breeding Only |
+| Spirit Fire | Fire | 7 | 45 | Shoots fireballs towards an enemy. The fireballs explode after a short distance, generating smaller fireballs that spread forward. | Fire Skill Fruit: Spirit Fire |
+| Spirit Flame | Dark | 16 | 75 | Fires three balls of malice that relentlessly pursue an enemy. | Dark Skill Fruit: Spirit Flame |
+| Splash | Water | 22 | 90 | Generates a column of water that travels in a straight line. | Water Skill Fruit: Splash |
+| Star Mine | Neutral | 55 | 110 | Generates stars around the enemy that explode on contact. Stars also explode after some time. | Breeding Only |
+| Stone Beat | Ground | 60 | 170 | Shakes the ground and lifts a massive boulder into the air. | Ground Skill Fruit: Stone Beat |
+| Stone Blast | Ground | 10 | 55 | Fires a barrage of stones forward. | Ground Skill Fruit: Stone Blast |
+| Stone Cannon | Ground | 15 | 70 | Digs up a boulder and hurls it at an enemy. | Ground Skill Fruit: Stone Cannon |
+| Stone Claw | Ground | 17 | 95 | Cryolinx Terra's exclusive skill. First, it strikes with its claws, followed by a second slash, and culminates with a powerful slash using its entire body. When swinging the claws, rocks are launched forward in a fan shape. | Breeding Only |
+| Surfing Slam | Water | 120 | 100 | Breeding Only |
+| Sword Charge | Neutral | 2 | 80 | Enchanted Sword's exclusive skill. Lunges forward to deliver a sharp thrust. | Breeding Only |
+| Tempest Blizzard | Ice | 15 | 90 | Vanwyrm Cryst's exclusive skill. Advances while exhaling cold air from its mouth. | Breeding Only |
+| Thalassonic Laser | Water | 60 | 200 | Neptilius's exclusive skill. Rising slightly, it gathers water at its mouth, then sweeps a high-pressure stream vertically and horizontally three times. Fissures form at the swept locations, erupting with water. | Breeding Only |
+| Thunder Rain | Electric | 45 | 135 | Calls lightning that strikes an enemy after a set amount of time has passed. | Electric Skill Fruit: Thunder Rain |
+| Thunder Spear | Electric | 2 | 30 | Fires a high-speed lightning spear straight ahead towards the enemy. | File:Electric Skill Fruit: Thunder Spear icon.png Electric Skill Fruit: Thunder Spear |
+| Thunder Tempest | Electric | 15 | 90 | Charges forward while manipulating the atmosphere and enveloping itself in thunderclouds. | Breeding Only |
+| Thunderslide | Electric | 35 | 145 | Penking Lux's exclusive skill. Lies on its belly while generating electric charge all around it before sliding at enemies at high speed. | Breeding Only |
+| Thunderstorm | Electric | 60 | 160 | Generates a huge tornado of lightning that moves slowly towards the enemy. | Electric Skill Fruit: Thunderstorm |
+| Tornado Attack | Neutral | 13 | 65 | Nitewing's exclusive skill. Generates a tornado before soaring towards its target. | Breeding Only |
+| Torrential Blast | Water | 35 | 110 | Fires a high-pressure stream of water forward. After a short delay, the stream branches off to the left and right. | Breeding Only |
+| Tri-Lightning | Electric | 22 | 90 | Generates lightning that strikes an enemy three times from above. | Electric Skill Fruit: Tri-Lightning |
+| Trigger Happy | Water | 24 | 115 | Finsider's exclusive skill. Draws twin water blasters from its mouth, firing six shots alternately left and right, then finishes by combining both blasters to unleash one powerful shot. | Breeding Only |
+| TriSpark | Electric | 35 | 110 | A high-speed lightning ball that flies in a straight line. Simultaneously fires slow lightning balls that track the enemy. | Electric Skill Fruit: TriSpark |
+| Twin Spears | Dark | 40 | 120 | Necromus' exclusive skill. Clads its twin spears with vicious whirlwinds and charges forward, thrusting them one after the other. | Breeding Only |
+| Umbral Surge | Dark | 2 | 40 | Fires a high speed ball of dark energy that spreads forward in a radial shape. | Dark Skill Fruit: Umbral Surge |
+| Upper Smash | Dark | 24 | 110 | Prixter's exclusive skill. Closes the distance to the enemy at high speed, then attacks decisively with its pincers. | Breeding Only |
+| Use Weapon | Neutral | 5 | 50 | Attack with held weapon. | Breeding Only |
+| Volcanic Burst | Fire | 45 | 100 | Reptyro's exclusive skill. Raises its front legs before slamming them into the ground, causing volcanic eruptions under its enemies. It simultaneously bombards them with volcanic bombs from above. | Breeding Only |
+| Volcanic Fang | Fire | 30 | 125 | Blazehowl's exclusive skill. With momentum, it pounces mercilessly on the enemy and causes an explosion of fire at the point of impact. | Breeding Only |
+| Volcanic Rain | Fire | 45 | 130 | Fires countless volcanic bombs into the sky. After a while, the bombs rain down around their originator. | Fire Skill Fruit: Volcanic Rain |
+| Webstrike Impact | Dark | 14 | 85 | Tarantriss's exclusive skill. Spits out a ball of thread, entangling the target it hits. Then, rushes at full speed to the trapped target and delivers three slashing strikes to finish it off. | Breeding Only |
+| Wholehearted Stance | Neutral | 30 | 170 | Dogen's exclusive skill. Adopts an aiki stance. While in stance, any attack is nullified, then instantly countered with a full-force palm strike. | Breeding Only |
+| Wind Barrier | Grass | 60 | 60 | A skill exclusive to the Lilikin species. Surround yourself with a wind barrier, Returns the blade of wind to the attacking opponent. | Breeding Only |
+| Wind Cutter | Grass | 2 | 30 | Fires a high speed blade of wind that flies straight at an enemy. | Grass Skill Fruit: Wind Cutter |
+| Winged Assault | Neutral | 2 | 70 | Cave Bat's exclusive skill. Using its whole body, it lunges at the enemy, bouncing off the ground or walls on impact. | Breeding Only |
+
+Retrieved from " https://palworld.wiki.gg/wiki/Active_Skills/List?oldid=27370"
+
+Cookies help us deliver our services. By using our services, you agree to our use of cookies.

@@ -1,0 +1,1311 @@
+[
+  {
+    "nameEn": "Lamball",
+    "index": "001",
+    "combiRank": 1470,
+    "formulaEligible": true,
+    "sortOrder": 252
+  },
+  {
+    "nameEn": "Cattiva",
+    "index": "002",
+    "combiRank": 1460,
+    "formulaEligible": true,
+    "sortOrder": 271
+  },
+  {
+    "nameEn": "Chikipi",
+    "index": "003",
+    "combiRank": 1500,
+    "formulaEligible": true,
+    "sortOrder": 288
+  },
+  {
+    "nameEn": "Lifmunk",
+    "index": "004",
+    "combiRank": 1430,
+    "formulaEligible": true,
+    "sortOrder": 231
+  },
+  {
+    "nameEn": "Foxparks",
+    "index": "005",
+    "combiRank": 1400,
+    "formulaEligible": true,
+    "sortOrder": 245
+  },
+  {
+    "nameEn": "Foxparks Cryst",
+    "index": "005B",
+    "combiRank": 1305,
+    "formulaEligible": false,
+    "sortOrder": 462
+  },
+  {
+    "nameEn": "Fuack",
+    "index": "006",
+    "combiRank": 1330,
+    "formulaEligible": true,
+    "sortOrder": 284
+  },
+  {
+    "nameEn": "Sparkit",
+    "index": "007",
+    "combiRank": 1410,
+    "formulaEligible": true,
+    "sortOrder": 291
+  },
+  {
+    "nameEn": "Tanzee",
+    "index": "008",
+    "combiRank": 1250,
+    "formulaEligible": true,
+    "sortOrder": 335
+  },
+  {
+    "nameEn": "Rooby",
+    "index": "009",
+    "combiRank": 1155,
+    "formulaEligible": true,
+    "sortOrder": 374
+  },
+  {
+    "nameEn": "Pengullet",
+    "index": "010",
+    "combiRank": 1350,
+    "formulaEligible": true,
+    "sortOrder": 248
+  },
+  {
+    "nameEn": "Penking",
+    "index": "011",
+    "combiRank": 520,
+    "formulaEligible": true,
+    "sortOrder": 353
+  },
+  {
+    "nameEn": "Jolthog",
+    "index": "012",
+    "combiRank": 1370,
+    "formulaEligible": true,
+    "sortOrder": 242
+  },
+  {
+    "nameEn": "Jolthog Cryst",
+    "index": "012B",
+    "combiRank": 1360,
+    "formulaEligible": false,
+    "sortOrder": 243
+  },
+  {
+    "nameEn": "Gumoss",
+    "index": "013",
+    "combiRank": 1240,
+    "formulaEligible": true,
+    "sortOrder": 340
+  },
+  {
+    "nameEn": "Vixy",
+    "index": "014",
+    "combiRank": 1450,
+    "formulaEligible": true,
+    "sortOrder": 306
+  },
+  {
+    "nameEn": "Hoocrates",
+    "index": "015",
+    "combiRank": 1390,
+    "formulaEligible": true,
+    "sortOrder": 610
+  },
+  {
+    "nameEn": "Teafant",
+    "index": "016",
+    "combiRank": 1490,
+    "formulaEligible": true,
+    "sortOrder": 238
+  },
+  {
+    "nameEn": "Depresso",
+    "index": "017",
+    "combiRank": 1380,
+    "formulaEligible": true,
+    "sortOrder": 272
+  },
+  {
+    "nameEn": "Cremis",
+    "index": "018",
+    "combiRank": 1455,
+    "formulaEligible": true,
+    "sortOrder": 371
+  },
+  {
+    "nameEn": "Daedream",
+    "index": "019",
+    "combiRank": 1230,
+    "formulaEligible": true,
+    "sortOrder": 334
+  },
+  {
+    "nameEn": "Rushoar",
+    "index": "020",
+    "combiRank": 1130,
+    "formulaEligible": true,
+    "sortOrder": 230
+  },
+  {
+    "nameEn": "Nox",
+    "index": "021",
+    "combiRank": 1180,
+    "formulaEligible": true,
+    "sortOrder": 352
+  },
+  {
+    "nameEn": "Fuddler",
+    "index": "022",
+    "combiRank": 1220,
+    "formulaEligible": true,
+    "sortOrder": 329
+  },
+  {
+    "nameEn": "Killamari",
+    "index": "023",
+    "combiRank": 1290,
+    "formulaEligible": true,
+    "sortOrder": 313
+  },
+  {
+    "nameEn": "Mau",
+    "index": "024",
+    "combiRank": 1480,
+    "formulaEligible": true,
+    "sortOrder": 228
+  },
+  {
+    "nameEn": "Mau Cryst",
+    "index": "024B",
+    "combiRank": 1440,
+    "formulaEligible": false,
+    "sortOrder": 229
+  },
+  {
+    "nameEn": "Celaray",
+    "index": "025",
+    "combiRank": 870,
+    "formulaEligible": true,
+    "sortOrder": 363
+  },
+  {
+    "nameEn": "Direhowl",
+    "index": "026",
+    "combiRank": 1060,
+    "formulaEligible": true,
+    "sortOrder": 239
+  },
+  {
+    "nameEn": "Tocotoco",
+    "index": "027",
+    "combiRank": 1340,
+    "formulaEligible": true,
+    "sortOrder": 232
+  },
+  {
+    "nameEn": "Flopie",
+    "index": "028",
+    "combiRank": 1280,
+    "formulaEligible": true,
+    "sortOrder": 319
+  },
+  {
+    "nameEn": "Mozzarina",
+    "index": "029",
+    "combiRank": 910,
+    "formulaEligible": true,
+    "sortOrder": 314
+  },
+  {
+    "nameEn": "Bristla",
+    "index": "030",
+    "combiRank": 1320,
+    "formulaEligible": true,
+    "sortOrder": 246
+  },
+  {
+    "nameEn": "Gobfin",
+    "index": "031",
+    "combiRank": 1090,
+    "formulaEligible": true,
+    "sortOrder": 250
+  },
+  {
+    "nameEn": "Gobfin Ignis",
+    "index": "031B",
+    "combiRank": 1100,
+    "formulaEligible": false,
+    "sortOrder": 251
+  },
+  {
+    "nameEn": "Hangyu",
+    "index": "032",
+    "combiRank": 1420,
+    "formulaEligible": true,
+    "sortOrder": 256
+  },
+  {
+    "nameEn": "Hangyu Cryst",
+    "index": "032B",
+    "combiRank": 1422,
+    "formulaEligible": false,
+    "sortOrder": 257
+  },
+  {
+    "nameEn": "Mossanda",
+    "index": "033",
+    "combiRank": 430,
+    "formulaEligible": true,
+    "sortOrder": 325
+  },
+  {
+    "nameEn": "Mossanda Lux",
+    "index": "033B",
+    "combiRank": 390,
+    "formulaEligible": false,
+    "sortOrder": 326
+  },
+  {
+    "nameEn": "Woolipop",
+    "index": "034",
+    "combiRank": 1190,
+    "formulaEligible": true,
+    "sortOrder": 264
+  },
+  {
+    "nameEn": "Caprity",
+    "index": "035",
+    "combiRank": 930,
+    "formulaEligible": true,
+    "sortOrder": 302
+  },
+  {
+    "nameEn": "Caprity Noct",
+    "index": "035B",
+    "combiRank": 855,
+    "formulaEligible": false,
+    "sortOrder": 463
+  },
+  {
+    "nameEn": "Melpaca",
+    "index": "036",
+    "combiRank": 890,
+    "formulaEligible": true,
+    "sortOrder": 266
+  },
+  {
+    "nameEn": "Eikthyrdeer",
+    "index": "037",
+    "combiRank": 920,
+    "formulaEligible": true,
+    "sortOrder": 233
+  },
+  {
+    "nameEn": "Eikthyrdeer Terra",
+    "index": "037B",
+    "combiRank": 900,
+    "formulaEligible": false,
+    "sortOrder": 234
+  },
+  {
+    "nameEn": "Nitewing",
+    "index": "038",
+    "combiRank": 420,
+    "formulaEligible": true,
+    "sortOrder": 318
+  },
+  {
+    "nameEn": "Ribbuny",
+    "index": "039",
+    "combiRank": 1310,
+    "formulaEligible": true,
+    "sortOrder": 347
+  },
+  {
+    "nameEn": "Ribbuny Botan",
+    "index": "039B",
+    "combiRank": 1205,
+    "formulaEligible": false,
+    "sortOrder": 464
+  },
+  {
+    "nameEn": "Incineram",
+    "index": "040",
+    "combiRank": 590,
+    "formulaEligible": true,
+    "sortOrder": 226
+  },
+  {
+    "nameEn": "Incineram Noct",
+    "index": "040B",
+    "combiRank": 580,
+    "formulaEligible": false,
+    "sortOrder": 227
+  },
+  {
+    "nameEn": "Cinnamoth",
+    "index": "041",
+    "combiRank": 490,
+    "formulaEligible": true,
+    "sortOrder": 367
+  },
+  {
+    "nameEn": "Arsox",
+    "index": "042",
+    "combiRank": 790,
+    "formulaEligible": true,
+    "sortOrder": 327
+  },
+  {
+    "nameEn": "Dumud",
+    "index": "043",
+    "combiRank": 895,
+    "formulaEligible": true,
+    "sortOrder": 372
+  },
+  {
+    "nameEn": "Cawgnito",
+    "index": "044",
+    "combiRank": 1080,
+    "formulaEligible": true,
+    "sortOrder": 269
+  },
+  {
+    "nameEn": "Leezpunk",
+    "index": "045",
+    "combiRank": 1120,
+    "formulaEligible": true,
+    "sortOrder": 282
+  },
+  {
+    "nameEn": "Leezpunk Ignis",
+    "index": "045B",
+    "combiRank": 1140,
+    "formulaEligible": false,
+    "sortOrder": 283
+  },
+  {
+    "nameEn": "Loupmoon",
+    "index": "046",
+    "combiRank": 950,
+    "formulaEligible": true,
+    "sortOrder": 255
+  },
+  {
+    "nameEn": "Loupmoon Cryst",
+    "index": "046B",
+    "combiRank": 805,
+    "formulaEligible": false,
+    "sortOrder": 465
+  },
+  {
+    "nameEn": "Galeclaw",
+    "index": "047",
+    "combiRank": 1030,
+    "formulaEligible": true,
+    "sortOrder": 236
+  },
+  {
+    "nameEn": "Robinquill",
+    "index": "048",
+    "combiRank": 1020,
+    "formulaEligible": true,
+    "sortOrder": 277
+  },
+  {
+    "nameEn": "Robinquill Terra",
+    "index": "048B",
+    "combiRank": 1000,
+    "formulaEligible": false,
+    "sortOrder": 278
+  },
+  {
+    "nameEn": "Gorirat",
+    "index": "049",
+    "combiRank": 1040,
+    "formulaEligible": true,
+    "sortOrder": 240
+  },
+  {
+    "nameEn": "Gorirat Terra",
+    "index": "049B",
+    "combiRank": 1030,
+    "formulaEligible": false,
+    "sortOrder": 241
+  },
+  {
+    "nameEn": "Beegarde",
+    "index": "050",
+    "combiRank": 1070,
+    "formulaEligible": true,
+    "sortOrder": 323
+  },
+  {
+    "nameEn": "Elizabee",
+    "index": "051",
+    "combiRank": 330,
+    "formulaEligible": true,
+    "sortOrder": 322
+  },
+  {
+    "nameEn": "Grintale",
+    "index": "052",
+    "combiRank": 510,
+    "formulaEligible": true,
+    "sortOrder": 366
+  },
+  {
+    "nameEn": "Swee",
+    "index": "053",
+    "combiRank": 1300,
+    "formulaEligible": true,
+    "sortOrder": 343
+  },
+  {
+    "nameEn": "Sweepa",
+    "index": "054",
+    "combiRank": 410,
+    "formulaEligible": true,
+    "sortOrder": 344
+  },
+  {
+    "nameEn": "Chillet",
+    "index": "055",
+    "combiRank": 800,
+    "formulaEligible": true,
+    "sortOrder": 354
+  },
+  {
+    "nameEn": "Chillet Ignis",
+    "index": "055B",
+    "combiRank": 790,
+    "formulaEligible": false,
+    "sortOrder": 355
+  },
+  {
+    "nameEn": "Univolt",
+    "index": "056",
+    "combiRank": 680,
+    "formulaEligible": true,
+    "sortOrder": 244
+  },
+  {
+    "nameEn": "Foxcicle",
+    "index": "057",
+    "combiRank": 760,
+    "formulaEligible": true,
+    "sortOrder": 332
+  },
+  {
+    "nameEn": "Pyrin",
+    "index": "058",
+    "combiRank": 360,
+    "formulaEligible": true,
+    "sortOrder": 260
+  },
+  {
+    "nameEn": "Pyrin Noct",
+    "index": "058B",
+    "combiRank": 240,
+    "formulaEligible": false,
+    "sortOrder": 261
+  },
+  {
+    "nameEn": "Reindrix",
+    "index": "059",
+    "combiRank": 880,
+    "formulaEligible": true,
+    "sortOrder": 303
+  },
+  {
+    "nameEn": "Rayhound",
+    "index": "060",
+    "combiRank": 740,
+    "formulaEligible": true,
+    "sortOrder": 328
+  },
+  {
+    "nameEn": "Kitsun",
+    "index": "061",
+    "combiRank": 830,
+    "formulaEligible": true,
+    "sortOrder": 281
+  },
+  {
+    "nameEn": "Kitsun Noct",
+    "index": "061B",
+    "combiRank": 735,
+    "formulaEligible": false,
+    "sortOrder": 466
+  },
+  {
+    "nameEn": "Dazzi",
+    "index": "062",
+    "combiRank": 1210,
+    "formulaEligible": true,
+    "sortOrder": 249
+  },
+  {
+    "nameEn": "Dazzi Noct",
+    "index": "062B",
+    "combiRank": 1115,
+    "formulaEligible": false,
+    "sortOrder": 467
+  },
+  {
+    "nameEn": "Lunaris",
+    "index": "063",
+    "combiRank": 1110,
+    "formulaEligible": true,
+    "sortOrder": 247
+  },
+  {
+    "nameEn": "Dinossom",
+    "index": "064",
+    "combiRank": 820,
+    "formulaEligible": true,
+    "sortOrder": 289
+  },
+  {
+    "nameEn": "Dinossom Lux",
+    "index": "064B",
+    "combiRank": 810,
+    "formulaEligible": false,
+    "sortOrder": 290
+  },
+  {
+    "nameEn": "Surfent",
+    "index": "065",
+    "combiRank": 560,
+    "formulaEligible": true,
+    "sortOrder": 267
+  },
+  {
+    "nameEn": "Surfent Terra",
+    "index": "065B",
+    "combiRank": 550,
+    "formulaEligible": false,
+    "sortOrder": 288
+  },
+  {
+    "nameEn": "Maraith",
+    "index": "066",
+    "combiRank": 1150,
+    "formulaEligible": true,
+    "sortOrder": 276
+  },
+  {
+    "nameEn": "Digtoise",
+    "index": "067",
+    "combiRank": 850,
+    "formulaEligible": true,
+    "sortOrder": 235
+  },
+  {
+    "nameEn": "Tombat",
+    "index": "068",
+    "combiRank": 750,
+    "formulaEligible": true,
+    "sortOrder": 324
+  },
+  {
+    "nameEn": "Lovander",
+    "index": "069",
+    "combiRank": 940,
+    "formulaEligible": true,
+    "sortOrder": 309
+  },
+  {
+    "nameEn": "Flambelle",
+    "index": "070",
+    "combiRank": 1405,
+    "formulaEligible": true,
+    "sortOrder": 373
+  },
+  {
+    "nameEn": "Vanwyrm",
+    "index": "071",
+    "combiRank": 660,
+    "formulaEligible": true,
+    "sortOrder": 286
+  },
+  {
+    "nameEn": "Vanwyrm Cryst",
+    "index": "071B",
+    "combiRank": 620,
+    "formulaEligible": false,
+    "sortOrder": 287
+  },
+  {
+    "nameEn": "Bushi",
+    "index": "072",
+    "combiRank": 640,
+    "formulaEligible": true,
+    "sortOrder": 361
+  },
+  {
+    "nameEn": "Bushi Noct",
+    "index": "072B",
+    "combiRank": 650,
+    "formulaEligible": false,
+    "sortOrder": 362
+  },
+  {
+    "nameEn": "Beakon",
+    "index": "073",
+    "combiRank": 220,
+    "formulaEligible": true,
+    "sortOrder": 348
+  },
+  {
+    "nameEn": "Ragnahawk",
+    "index": "074",
+    "combiRank": 380,
+    "formulaEligible": true,
+    "sortOrder": 360
+  },
+  {
+    "nameEn": "Katress",
+    "index": "075",
+    "combiRank": 700,
+    "formulaEligible": true,
+    "sortOrder": 345
+  },
+  {
+    "nameEn": "Katress Ignis",
+    "index": "075B",
+    "combiRank": 690,
+    "formulaEligible": false,
+    "sortOrder": 346
+  },
+  {
+    "nameEn": "Wixen",
+    "index": "076",
+    "combiRank": 1160,
+    "formulaEligible": true,
+    "sortOrder": 307
+  },
+  {
+    "nameEn": "Wixen Noct",
+    "index": "076B",
+    "combiRank": 1150,
+    "formulaEligible": false,
+    "sortOrder": 308
+  },
+  {
+    "nameEn": "Verdash",
+    "index": "077",
+    "combiRank": 990,
+    "formulaEligible": true,
+    "sortOrder": 331
+  },
+  {
+    "nameEn": "Vaelet",
+    "index": "078",
+    "combiRank": 1050,
+    "formulaEligible": true,
+    "sortOrder": 317
+  },
+  {
+    "nameEn": "Sibelyx",
+    "index": "079",
+    "combiRank": 450,
+    "formulaEligible": true,
+    "sortOrder": 305
+  },
+  {
+    "nameEn": "Elphidran",
+    "index": "080",
+    "combiRank": 540,
+    "formulaEligible": true,
+    "sortOrder": 262
+  },
+  {
+    "nameEn": "Elphidran Aqua",
+    "index": "080B",
+    "combiRank": 530,
+    "formulaEligible": false,
+    "sortOrder": 263
+  },
+  {
+    "nameEn": "Kelpsea",
+    "index": "081",
+    "combiRank": 1260,
+    "formulaEligible": true,
+    "sortOrder": 311
+  },
+  {
+    "nameEn": "Kelpsea Ignis",
+    "index": "081B",
+    "combiRank": 1270,
+    "formulaEligible": true,
+    "sortOrder": 312
+  },
+  {
+    "nameEn": "Azurobe",
+    "index": "082",
+    "combiRank": 500,
+    "formulaEligible": true,
+    "sortOrder": 270
+  },
+  {
+    "nameEn": "Cryolinx",
+    "index": "083",
+    "combiRank": 130,
+    "formulaEligible": true,
+    "sortOrder": 265
+  },
+  {
+    "nameEn": "Cryolinx Terra",
+    "index": "083B",
+    "combiRank": 160,
+    "formulaEligible": true,
+    "sortOrder": 468
+  },
+  {
+    "nameEn": "Blazehowl",
+    "index": "084",
+    "combiRank": 710,
+    "formulaEligible": true,
+    "sortOrder": 336
+  },
+  {
+    "nameEn": "Blazehowl Noct",
+    "index": "084B",
+    "combiRank": 670,
+    "formulaEligible": false,
+    "sortOrder": 337
+  },
+  {
+    "nameEn": "Relaxaurus",
+    "index": "085",
+    "combiRank": 280,
+    "formulaEligible": true,
+    "sortOrder": 279
+  },
+  {
+    "nameEn": "Relaxaurus Lux",
+    "index": "085B",
+    "combiRank": 270,
+    "formulaEligible": false,
+    "sortOrder": 280
+  },
+  {
+    "nameEn": "Broncherry",
+    "index": "086",
+    "combiRank": 860,
+    "formulaEligible": true,
+    "sortOrder": 297
+  },
+  {
+    "nameEn": "Broncherry Aqua",
+    "index": "086B",
+    "combiRank": 840,
+    "formulaEligible": false,
+    "sortOrder": 298
+  },
+  {
+    "nameEn": "Petallia",
+    "index": "087",
+    "combiRank": 780,
+    "formulaEligible": true,
+    "sortOrder": 365
+  },
+  {
+    "nameEn": "Reptyro",
+    "index": "088",
+    "combiRank": 320,
+    "formulaEligible": true,
+    "sortOrder": 274
+  },
+  {
+    "nameEn": "Reptyro Cryst",
+    "index": "088B",
+    "combiRank": 230,
+    "formulaEligible": false,
+    "sortOrder": 275
+  },
+  {
+    "nameEn": "Kingpaca",
+    "index": "089",
+    "combiRank": 470,
+    "formulaEligible": true,
+    "sortOrder": 338
+  },
+  {
+    "nameEn": "Kingpaca Cryst",
+    "index": "089B",
+    "combiRank": 440,
+    "formulaEligible": false,
+    "sortOrder": 339
+  },
+  {
+    "nameEn": "Mammorest",
+    "index": "090",
+    "combiRank": 300,
+    "formulaEligible": true,
+    "sortOrder": 294
+  },
+  {
+    "nameEn": "Mammorest Cryst",
+    "index": "090B",
+    "combiRank": 290,
+    "formulaEligible": false,
+    "sortOrder": 295
+  },
+  {
+    "nameEn": "Wumpo",
+    "index": "091",
+    "combiRank": 460,
+    "formulaEligible": true,
+    "sortOrder": 315
+  },
+  {
+    "nameEn": "Wumpo Botan",
+    "index": "091B",
+    "combiRank": 480,
+    "formulaEligible": true,
+    "sortOrder": 316
+  },
+  {
+    "nameEn": "Warsect",
+    "index": "092",
+    "combiRank": 340,
+    "formulaEligible": true,
+    "sortOrder": 349
+  },
+  {
+    "nameEn": "Warsect Terra",
+    "index": "092B",
+    "combiRank": 350,
+    "formulaEligible": false,
+    "sortOrder": 350
+  },
+  {
+    "nameEn": "Fenglope",
+    "index": "093",
+    "combiRank": 980,
+    "formulaEligible": true,
+    "sortOrder": 273
+  },
+  {
+    "nameEn": "Fenglope Lux",
+    "index": "093B",
+    "combiRank": 835,
+    "formulaEligible": false,
+    "sortOrder": 469
+  },
+  {
+    "nameEn": "Felbat",
+    "index": "094",
+    "combiRank": 1010,
+    "formulaEligible": true,
+    "sortOrder": 296
+  },
+  {
+    "nameEn": "Quivern",
+    "index": "095",
+    "combiRank": 350,
+    "formulaEligible": true,
+    "sortOrder": 356
+  },
+  {
+    "nameEn": "Quivern Botan",
+    "index": "095B",
+    "combiRank": 340,
+    "formulaEligible": true,
+    "sortOrder": 357
+  },
+  {
+    "nameEn": "Blazamut",
+    "index": "096",
+    "combiRank": 10,
+    "formulaEligible": true,
+    "sortOrder": 300
+  },
+  {
+    "nameEn": "Blazamut Ryu",
+    "index": "096B",
+    "combiRank": 9,
+    "formulaEligible": false,
+    "sortOrder": 301
+  },
+  {
+    "nameEn": "Helzephyr",
+    "index": "097",
+    "combiRank": 190,
+    "formulaEligible": true,
+    "sortOrder": 358
+  },
+  {
+    "nameEn": "Helzephyr Lux",
+    "index": "097B",
+    "combiRank": 180,
+    "formulaEligible": false,
+    "sortOrder": 359
+  },
+  {
+    "nameEn": "Astegon",
+    "index": "098",
+    "combiRank": 150,
+    "formulaEligible": true,
+    "sortOrder": 330
+  },
+  {
+    "nameEn": "Menasting",
+    "index": "099",
+    "combiRank": 260,
+    "formulaEligible": true,
+    "sortOrder": 368
+  },
+  {
+    "nameEn": "Menasting Terra",
+    "index": "099B",
+    "combiRank": 250,
+    "formulaEligible": false,
+    "sortOrder": 369
+  },
+  {
+    "nameEn": "Anubis",
+    "index": "100",
+    "combiRank": 570,
+    "formulaEligible": true,
+    "sortOrder": 225
+  },
+  {
+    "nameEn": "Jormuntide",
+    "index": "101",
+    "combiRank": 310,
+    "formulaEligible": true,
+    "sortOrder": 253
+  },
+  {
+    "nameEn": "Jormuntide Ignis",
+    "index": "101B",
+    "combiRank": 315,
+    "formulaEligible": false,
+    "sortOrder": 254
+  },
+  {
+    "nameEn": "Suzaku",
+    "index": "102",
+    "combiRank": 50,
+    "formulaEligible": true,
+    "sortOrder": 258
+  },
+  {
+    "nameEn": "Suzaku Aqua",
+    "index": "102B",
+    "combiRank": 30,
+    "formulaEligible": false,
+    "sortOrder": 259
+  },
+  {
+    "nameEn": "Grizzbolt",
+    "index": "103",
+    "combiRank": 200,
+    "formulaEligible": false,
+    "sortOrder": 237
+  },
+  {
+    "nameEn": "Lyleen",
+    "index": "104",
+    "combiRank": 250,
+    "formulaEligible": false,
+    "sortOrder": 320
+  },
+  {
+    "nameEn": "Lyleen Noct",
+    "index": "104B",
+    "combiRank": 210,
+    "formulaEligible": false,
+    "sortOrder": 321
+  },
+  {
+    "nameEn": "Faleris",
+    "index": "105",
+    "combiRank": 370,
+    "formulaEligible": false,
+    "sortOrder": 299
+  },
+  {
+    "nameEn": "Faleris Aqua",
+    "index": "105",
+    "combiRank": 245,
+    "formulaEligible": false,
+    "sortOrder": 470
+  },
+  {
+    "nameEn": "Orserk",
+    "index": "106",
+    "combiRank": 140,
+    "formulaEligible": false,
+    "sortOrder": 370
+  },
+  {
+    "nameEn": "Shadowbeak",
+    "index": "107",
+    "combiRank": 60,
+    "formulaEligible": false,
+    "sortOrder": 304
+  },
+  {
+    "nameEn": "Paladius",
+    "index": "108",
+    "combiRank": 80,
+    "formulaEligible": false,
+    "sortOrder": 351
+  },
+  {
+    "nameEn": "Necromus",
+    "index": "109",
+    "combiRank": 70,
+    "formulaEligible": false,
+    "sortOrder": 364
+  },
+  {
+    "nameEn": "Frostallion",
+    "index": "110",
+    "combiRank": 120,
+    "formulaEligible": false,
+    "sortOrder": 292
+  },
+  {
+    "nameEn": "Frostallion Noct",
+    "index": "110B",
+    "combiRank": 100,
+    "formulaEligible": false,
+    "sortOrder": 293
+  },
+  {
+    "nameEn": "Jetragon",
+    "index": "111",
+    "combiRank": 90,
+    "formulaEligible": false,
+    "sortOrder": 333
+  },
+  {
+    "nameEn": "Bellanoir",
+    "index": "112",
+    "combiRank": 1,
+    "formulaEligible": false,
+    "sortOrder": 375
+  },
+  {
+    "nameEn": "Bellanoir Libero",
+    "index": "112B",
+    "combiRank": 1,
+    "formulaEligible": false,
+    "sortOrder": 376
+  },
+  {
+    "nameEn": "Selyne",
+    "index": "113",
+    "combiRank": 345,
+    "formulaEligible": false,
+    "sortOrder": 377
+  },
+  {
+    "nameEn": "Croajiro",
+    "index": "114",
+    "combiRank": 795,
+    "formulaEligible": true,
+    "sortOrder": 378
+  },
+  {
+    "nameEn": "Lullu",
+    "index": "115",
+    "combiRank": 905,
+    "formulaEligible": true,
+    "sortOrder": 379
+  },
+  {
+    "nameEn": "Shroomer",
+    "index": "116",
+    "combiRank": 720,
+    "formulaEligible": true,
+    "sortOrder": 380
+  },
+  {
+    "nameEn": "Shroomer Noct",
+    "index": "116B",
+    "combiRank": 730,
+    "formulaEligible": true,
+    "sortOrder": 381
+  },
+  {
+    "nameEn": "Kikit",
+    "index": "117",
+    "combiRank": 1125,
+    "formulaEligible": false,
+    "sortOrder": 382
+  },
+  {
+    "nameEn": "Sootseer",
+    "index": "118",
+    "combiRank": 545,
+    "formulaEligible": false,
+    "sortOrder": 383
+  },
+  {
+    "nameEn": "Prixter",
+    "index": "119",
+    "combiRank": 355,
+    "formulaEligible": false,
+    "sortOrder": 384
+  },
+  {
+    "nameEn": "Knocklem",
+    "index": "120",
+    "combiRank": 265,
+    "formulaEligible": false,
+    "sortOrder": 385
+  },
+  {
+    "nameEn": "Yakumo",
+    "index": "121",
+    "combiRank": 945,
+    "formulaEligible": false,
+    "sortOrder": 386
+  },
+  {
+    "nameEn": "Dogen",
+    "index": "122",
+    "combiRank": 665,
+    "formulaEligible": false,
+    "sortOrder": 387
+  },
+  {
+    "nameEn": "Dazemu",
+    "index": "123",
+    "combiRank": 675,
+    "formulaEligible": false,
+    "sortOrder": 388
+  },
+  {
+    "nameEn": "Mimog",
+    "index": "124",
+    "combiRank": 1200,
+    "formulaEligible": false,
+    "sortOrder": 389
+  },
+  {
+    "nameEn": "Xenovader",
+    "index": "125",
+    "combiRank": 465,
+    "formulaEligible": false,
+    "sortOrder": 390
+  },
+  {
+    "nameEn": "Xenogard",
+    "index": "126",
+    "combiRank": 435,
+    "formulaEligible": false,
+    "sortOrder": 391
+  },
+  {
+    "nameEn": "Xenolord",
+    "index": "127",
+    "combiRank": 265,
+    "formulaEligible": false,
+    "sortOrder": 393
+  },
+  {
+    "nameEn": "Nitemary",
+    "index": "128",
+    "combiRank": 705,
+    "formulaEligible": true,
+    "sortOrder": 394
+  },
+  {
+    "nameEn": "Starryon",
+    "index": "129",
+    "combiRank": 365,
+    "formulaEligible": true,
+    "sortOrder": 395
+  },
+  {
+    "nameEn": "Silvegis",
+    "index": "130",
+    "combiRank": 215,
+    "formulaEligible": true,
+    "sortOrder": 396
+  },
+  {
+    "nameEn": "Smokie",
+    "index": "131",
+    "combiRank": 1245,
+    "formulaEligible": true,
+    "sortOrder": 397
+  },
+  {
+    "nameEn": "Celesdir",
+    "index": "132",
+    "combiRank": 815,
+    "formulaEligible": false,
+    "sortOrder": 398
+  },
+  {
+    "nameEn": "Omascul",
+    "index": "133",
+    "combiRank": 630,
+    "formulaEligible": true,
+    "sortOrder": 400
+  },
+  {
+    "nameEn": "Splatterina",
+    "index": "134",
+    "combiRank": 725,
+    "formulaEligible": true,
+    "sortOrder": 404
+  },
+  {
+    "nameEn": "Tarantriss",
+    "index": "135",
+    "combiRank": 825,
+    "formulaEligible": true,
+    "sortOrder": 405
+  },
+  {
+    "nameEn": "Azurmane",
+    "index": "136",
+    "combiRank": 400,
+    "formulaEligible": true,
+    "sortOrder": 406
+  },
+  {
+    "nameEn": "Bastigor",
+    "index": "137",
+    "combiRank": 170,
+    "formulaEligible": false,
+    "sortOrder": 472
+  },
+  {
+    "nameEn": "Prunelia",
+    "index": "138",
+    "combiRank": 755,
+    "formulaEligible": true,
+    "sortOrder": 20
+  },
+  {
+    "nameEn": "Nyafia",
+    "index": "139",
+    "combiRank": 645,
+    "formulaEligible": true,
+    "sortOrder": 19
+  },
+  {
+    "nameEn": "Gildane",
+    "index": "140",
+    "combiRank": 505,
+    "formulaEligible": true,
+    "sortOrder": 219
+  }
+]

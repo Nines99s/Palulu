@@ -8,8 +8,11 @@ export interface Pal {
   elements: string[];
   combiRank: number | null;
   sortOrder: number;
-  /** 是否可通过标准公式成为子代（paldb Breed Combi 表 Yes 列） */
+  /** 是否可通过标准公式成为子代（已核对的常规公式池） */
   formulaEligible: boolean;
+  mutation: boolean;
+  canParent: boolean;
+  workStatus: 'listed' | 'unknown';
   /** 是否出现在配种查询可选列表中 */
   canBeChild: boolean;
   iconUrl: string;
@@ -41,7 +44,15 @@ export interface BossPalDrop extends PalDrop {
 
 export type UniqueBreedType = 'unique' | 'same_species';
 
-export interface UniqueBreed {
+export type Sex = 'Male' | 'Female';
+
+export interface ParentConditions {
+  sexA?: Sex;
+  sexB?: Sex;
+  ruleId?: string;
+}
+
+export interface UniqueBreed extends ParentConditions {
   type: UniqueBreedType;
   parentA: string;
   parentB: string;
@@ -57,9 +68,9 @@ export interface BreedingData {
     palCount: number;
     breedableCount: number;
     uniqueBreedCount: number;
-    paldbOnlyNames: string[];
-    missingZhNames: { devName: string; nameEn: string }[];
-    missingIndexNames: { devName: string; nameEn: string; nameZh: string }[];
+    dataVersion: string;
+    formulaEligibleCount: number;
+    sameSpeciesCount: number;
   };
   pals: Pal[];
   uniqueBreeds: UniqueBreed[];
@@ -74,25 +85,25 @@ export type UnifiedQueryKind =
 
 export interface UnifiedQueryResult {
   kind: UnifiedQueryKind;
-  forward?: BreedingResult | null;
+  outcomes?: BreedingResult[];
   pairs?: BreedingPair[];
   /** A、B、C 均已指定，但 A+B 的实际结果与 C 不一致 */
   mismatch?: boolean;
 }
 
-export interface BreedingPair {
+export interface BreedingPair extends ParentConditions {
   parentA: Pal;
   parentB: Pal;
   isUnique: boolean;
 }
 
-export interface BreedingResult {
+export interface BreedingResult extends ParentConditions {
   child: Pal;
   method: 'unique' | 'same_species' | 'formula';
   childRank?: number;
 }
 
-export interface BreedingStep {
+export interface BreedingStep extends ParentConditions {
   lineage: Pal;
   mate: Pal;
   child: Pal;

@@ -45,7 +45,7 @@ export function AppHeader({
   const palByDev = new Map(pals.map((p) => [p.devName, p]));
   const resolvedSubtitle =
     subtitle ??
-    `Palworld 1.0 · ${breedableCount} 只可配种 · ${uniqueBreedCount} 条特殊组合`;
+    `Palworld 1.0 · ${breedableCount} 只可配种 · ${uniqueBreedCount} 条跨物种规则`;
 
   return (
     <header className="header">

@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState, useTransition } from 'react';
-import type { AppMode, BreedingData } from '../types/breeding';
-import { createBreedingContext } from '../lib/breeding';
+import type { Favorite } from '../types/favorites';
+import { useEffect, useState, useTransition } from 'react';
+import type { AppMode, Sex } from '../types/breeding';
+import type { BreedingContext } from '../lib/breeding';
 import { useFavoritesContext } from '../context/FavoritesContext';
 import { useAppNavigation } from '../context/AppNavigationContext';
 import { UnifiedQuery } from './BreedingQuery';
@@ -11,13 +12,13 @@ import { FavoritesSidebarButton } from './FavoritesSidebarButton';
 import { AppHeader } from './AppHeader';
 
 interface BreedingSectionProps {
-  data: BreedingData;
+  ctx: BreedingContext;
   onBackHome: () => void;
 }
 
-export function BreedingSection({ data, onBackHome }: BreedingSectionProps) {
-  const ctx = useMemo(() => createBreedingContext(data), [data]);
-  const { favorites } = useFavoritesContext();
+export function BreedingSection({ ctx, onBackHome }: BreedingSectionProps) {
+  const { data } = ctx;
+  const { favorites, error } = useFavoritesContext();
   const { consumeBreedingIntent } = useAppNavigation();
   const [, startTabTransition] = useTransition();
 
@@ -45,6 +46,27 @@ export function BreedingSection({ data, onBackHome }: BreedingSectionProps) {
     }
   }, [consumeBreedingIntent]);
 
+  const [initialChoice, setInitialChoice] = useState<{ pair: string; sex: Sex }>();
+  const [revision, setRevision] = useState(0);
+  function restore(f: Favorite) {
+    const available = (id: string) => ctx.palByDev.get(id)?.canParent ? id : '';
+    if (f.kind === 'single_pair') {
+      const a = ctx.palByDev.get(f.parentADevName), b = ctx.palByDev.get(f.parentBDevName);
+      setParentAId(available(f.parentADevName));
+      setParentBId(available(f.parentBDevName));
+      const matches = a && b && ctx.breedAll(a, b).find((r) => r.child.devName === f.resultDevName);
+      setInitialChoice(matches?.sexA ? { pair: f.parentADevName + '+' + f.parentBDevName, sex: matches.sexA } : undefined);
+      setChildId(matches ? f.resultDevName : '');
+      setMode('single');
+    } else {
+      setChainStartId(available(f.startDevName));
+      setChainGoalId(available(f.goalDevName));
+      setMode('chain');
+    }
+    setRevision((n) => n + 1);
+    setDrawerOpen(false);
+  }
+
   function switchMode(next: AppMode) {
     startTabTransition(() => setMode(next));
   }
@@ -52,14 +74,15 @@ export function BreedingSection({ data, onBackHome }: BreedingSectionProps) {
   return (
     <>
       <FavoritesSidebarButton count={favorites.length} onClick={() => setDrawerOpen(true)} />
-      <FavoritesDrawer open={drawerOpen} onClose={() => setDrawerOpen(false)} ctx={ctx} />
+      {error && <div role="alert" className="profile-error">{error}</div>}
+      <FavoritesDrawer onRestore={restore} open={drawerOpen} onClose={() => setDrawerOpen(false)} ctx={ctx} />
 
       <AppHeader
         pals={ctx.breedablePals}
         breedableCount={data.meta.breedableCount}
         uniqueBreedCount={data.meta.uniqueBreedCount}
         title="配种查询"
-        subtitle={`Palworld 1.0 · ${data.meta.breedableCount} 只可配种 · ${data.meta.uniqueBreedCount} 条特殊组合`}
+        subtitle={`Palworld ${data.meta.dataVersion} · ${data.meta.breedableCount} 只可配种 · ${data.meta.uniqueBreedCount} 条跨物种规则`}
         showBack
         onBack={onBackHome}
       />
@@ -94,7 +117,7 @@ export function BreedingSection({ data, onBackHome }: BreedingSectionProps) {
 
         <section className="card">
           {mode === 'single' ? (
-            <UnifiedQuery
+            <UnifiedQuery key={revision} initialChoice={initialChoice}
               ctx={ctx}
               parentAId={parentAId}
               parentBId={parentBId}

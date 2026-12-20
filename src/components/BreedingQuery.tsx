@@ -1,16 +1,18 @@
+import { showTowerNotice } from '../lib/versionNotes';
 import { useEffect, useMemo, useState } from 'react';
 import type { BreedingContext } from '../lib/breeding';
 import { createSinglePairFavorite, favoriteFromPair } from '../lib/favorites';
-import { getDisplayName, resolveUnifiedQuery } from '../lib/breeding';
+import { conditionLabel, getDisplayName, resolveUnifiedQuery } from '../lib/breeding';
 import { filterBreedingPairsByPalSearch } from '../lib/palSearch';
 import { useDebouncedValue } from '../hooks/useDebouncedValue';
-import type { BreedingPair, Pal } from '../types/breeding';
+import type { BreedingPair, Pal, Sex } from '../types/breeding';
 import type { FavoriteInput } from '../types/favorites';
 import { FavoriteButton } from './FavoriteButton';
 import { PalIcon } from './PalIcon';
 import { PalSelect } from './PalSelect';
 
 interface UnifiedQueryProps {
+  initialChoice?: { pair: string; sex: Sex };
   ctx: BreedingContext;
   parentAId: string;
   parentBId: string;
@@ -36,6 +38,7 @@ function PairFormulaItem({
   child,
   isUnique,
   favoriteInput,
+  condition,
   showChild = true,
 }: {
   parentA: Pal;
@@ -43,6 +46,7 @@ function PairFormulaItem({
   child: Pal;
   isUnique: boolean;
   favoriteInput: FavoriteInput;
+  condition: string;
   showChild?: boolean;
 }) {
   return (
@@ -65,6 +69,7 @@ function PairFormulaItem({
         )}
       </div>
       <div className="pair-formula-meta">
+        {condition && <strong>{condition}</strong>}
         {isUnique && <span className="method-tag method-unique">特殊</span>}
         <FavoriteButton input={favoriteInput} compact />
       </div>
@@ -179,6 +184,7 @@ function PairResultsList({
               parentB={pair.parentB}
               child={child}
               isUnique={pair.isUnique}
+              condition={conditionLabel(pair.parentA, pair.parentB, pair)}
               favoriteInput={favoriteFromPair(pair, child)}
               showChild={showChild}
             />
@@ -192,6 +198,7 @@ function PairResultsList({
 }
 
 export function UnifiedQuery({
+  initialChoice,
   ctx,
   parentAId,
   parentBId,
@@ -203,7 +210,12 @@ export function UnifiedQuery({
   const parentA = parentAId ? ctx.palByDev.get(parentAId) : undefined;
   const parentB = parentBId ? ctx.palByDev.get(parentBId) : undefined;
   const child = childId ? ctx.palByDev.get(childId) : undefined;
-  const result = resolveUnifiedQuery(parentA, parentB, child, ctx);
+  const [choice, setChoice] = useState<{ pair: string; sex: Sex | '' } | undefined>(initialChoice);
+  const pairId = parentAId + '+' + parentBId;
+  const conditional = parentA && parentB && ctx.breedAll(parentA, parentB).some((r) => r.sexA);
+  const sexA = conditional && choice?.pair === pairId ? choice.sex || undefined : undefined;
+  const result = useMemo(() => resolveUnifiedQuery(parentA, parentB, child, ctx, sexA),
+    [parentA, parentB, child, ctx, sexA]);
   const [pairSearchInput, setPairSearchInput] = useState('');
   const pairSearchQuery = useDebouncedValue(pairSearchInput, 200);
 
@@ -211,7 +223,7 @@ export function UnifiedQuery({
     setPairSearchInput('');
   }, [parentAId, parentBId, childId]);
 
-  const reversePairs = result.pairs ?? [];
+  const reversePairs = useMemo(() => result.pairs ?? [], [result.pairs]);
   const filteredReversePairs = useMemo(
     () => filterBreedingPairsByPalSearch(reversePairs, ctx.palSearchIndex, pairSearchQuery),
     [reversePairs, ctx.palSearchIndex, pairSearchQuery],
@@ -220,11 +232,11 @@ export function UnifiedQuery({
   return (
     <div className="query-panel">
       <p className="query-desc">
-        选择 A、B、C 中任意两个即可查询：A + B 求结果，或 A + C / B + C 求缺失的父母
+        选两个亲本查子代，或只选子代反查亲本。需要特定性别时会列出条件。此处展示常规结果，不含随机变异和特殊头目形态。
       </p>
       <div className="select-row">
         <PalSelect
-          label="父本 A"
+          label="亲本 A"
           pals={ctx.breedablePals}
           value={parentAId}
           onChange={onParentAChange}
@@ -234,7 +246,7 @@ export function UnifiedQuery({
         />
         <span className="plus">+</span>
         <PalSelect
-          label="母本 B"
+          label="亲本 B"
           pals={ctx.breedablePals}
           value={parentBId}
           onChange={onParentBChange}
@@ -254,8 +266,14 @@ export function UnifiedQuery({
         />
       </div>
 
+      {showTowerNotice(ctx.data.meta.version, parentAId, parentBId, childId) && (
+        <p className="query-desc" role="note">
+          版本提示：这里显示 1.0 的结果。1.1 新增塔主帕鲁配方，这组查询可能有不同答案。
+        </p>
+      )}
+
       {result.kind === 'incomplete' && (
-        <div className="no-result">请至少指定两个帕鲁（A+B、A+C 或 B+C）</div>
+        <div className="no-result">请选择两个亲本，或指定目标子代</div>
       )}
 
       {result.kind === 'forward' && parentA && parentB && (
@@ -264,28 +282,33 @@ export function UnifiedQuery({
           <span className="plus">+</span>
           <PalIcon pal={parentB} size={64} showName />
           <span className="arrow">→</span>
-          {result.forward ? (
-            <div className={`result-card${result.mismatch ? ' result-mismatch' : ''}`}>
-              <PalIcon pal={result.forward.child} size={72} showName />
-              <MethodTag method={result.forward.method} childRank={result.forward.childRank} />
-              <FavoriteButton
-                input={createSinglePairFavorite(
-                  parentA,
-                  parentB,
-                  result.forward.child,
-                  result.forward.method === 'unique',
-                  result.forward.method,
-                )}
-              />
-              {result.mismatch && child && (
-                <p className="mismatch-hint">
-                  与所选 C（{getDisplayName(child)}）不一致
-                </p>
-              )}
-            </div>
-          ) : (
-            <div className="no-result">无法配种</div>
-          )}
+          <div className="breed-outcomes" aria-live="polite">
+            {conditional && (
+              <label>
+                {parentA.nameZh}的性别
+                <select value={sexA ?? ''} onChange={(event) =>
+                  setChoice({ pair: pairId, sex: event.target.value as Sex | '' })}>
+                  <option value="">不限，显示两种结果</option>
+                  <option value="Male">雄性 ♂</option>
+                  <option value="Female">雌性 ♀</option>
+                </select>
+              </label>
+            )}
+            {result.outcomes?.map((outcome) => (
+              <div key={outcome.ruleId ?? outcome.child.devName}
+                className={`result-card${result.mismatch ? ' result-mismatch' : ''}`}>
+                {outcome.sexA && <strong>{conditionLabel(parentA, parentB, outcome)}</strong>}
+                <PalIcon pal={outcome.child} size={72} showName />
+                <MethodTag method={outcome.method} childRank={outcome.childRank} />
+                <FavoriteButton input={createSinglePairFavorite(parentA, parentB, outcome.child,
+                  outcome.method === 'unique', outcome.method, outcome)} />
+              </div>
+            ))}
+            {!result.outcomes?.length && <div className="no-result">当前条件下没有已收录配方</div>}
+            {result.mismatch && child && (
+              <p className="mismatch-hint">当前条件下无法得到所选 C（{getDisplayName(child)}）</p>
+            )}
+          </div>
         </div>
       )}
 

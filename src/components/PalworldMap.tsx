@@ -182,10 +182,11 @@ function zoomTowardPoint(
 
 interface MapTileImageProps {
   tile: MapTileCoord;
+  onUnavailable: () => void;
   preferLocal: boolean;
 }
 
-function MapTileImage({ tile, preferLocal }: MapTileImageProps) {
+function MapTileImage({ tile, preferLocal, onUnavailable }: MapTileImageProps) {
   const [src, setSrc] = useState(() =>
     preferLocal ? localTileUrl(tile.z, tile.x, tile.y) : remoteTileUrl(tile.z, tile.x, tile.y),
   );
@@ -204,9 +205,12 @@ function MapTileImage({ tile, preferLocal }: MapTileImageProps) {
         width: MAP_TILE_SIZE,
         height: MAP_TILE_SIZE,
       }}
-      onError={() => {
-        if (preferLocal) {
+      onError={(event) => {
+        if (preferLocal && src === localTileUrl(tile.z, tile.x, tile.y)) {
           setSrc(remoteTileUrl(tile.z, tile.x, tile.y));
+        } else {
+          event.currentTarget.hidden = true;
+          onUnavailable();
         }
       }}
     />
@@ -221,6 +225,7 @@ export interface PalworldMapProps {
   /** fit 时排除的区域（如侧边栏遮挡） */
   fitInset?: MapFitInset;
   markers?: MapPoiMarker[];
+  target?: { x: number; y: number; label: string };
   /** 已获取的标点 id 集合 */
   collectedMarkerIds?: ReadonlySet<string>;
   onToggleMarkerCollected?: (markerId: string) => void;
@@ -236,6 +241,7 @@ export function PalworldMap({
   fitMode = 'contain',
   fitInset,
   markers = [],
+  target,
   collectedMarkerIds,
   onToggleMarkerCollected,
   sidebarPanel,
@@ -250,6 +256,8 @@ export function PalworldMap({
   const [viewport, setViewport] = useState<ViewportSize>({ width: 640, height: 420 });
   const [zoom, setZoom] = useState(0);
   const [pan, setPan] = useState<Pan>({ x: 0, y: 0 });
+  const [offline, setOffline] = useState(false);
+  const [retry, setRetry] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [hoveredMarker, setHoveredMarker] = useState<{
     marker: MapPoiMarker;
@@ -290,7 +298,7 @@ export function PalworldMap({
     const fit = computeFitView(viewport, fitMode, fitInset);
     setZoom(fit.zoom);
     setPan(fit.pan);
-  }, [viewport.width, viewport.height, fitMode, fitInset, insetKey]);
+  }, [viewport, fitMode, fitInset, insetKey]);
 
   const tileZ = tileZoomLevel(zoom);
   const renderScale = tileRenderScale(zoom);
@@ -396,6 +404,16 @@ export function PalworldMap({
     setPan(next.pan);
   }, [zoom, pan, viewport]);
 
+  const left = fitInset?.left ?? 0;
+  useEffect(() => {
+    if (!target) return;
+    const center = worldToScreen(target.x, target.y, 5, { x: 0, y: 0 });
+    setZoom(5);
+    setPan({ x: (left + viewport.width) / 2 - center.x, y: viewport.height / 2 - center.y });
+    setHoveredMarker(null);
+  }, [target, left, viewport]);
+
+  const pin = target && worldToScreen(target.x, target.y, zoom, pan);
   const zoomPercent = Math.round((zoom / MAP_MAX_ZOOM) * 100);
 
   const markerScreens = useMemo(
@@ -421,6 +439,10 @@ export function PalworldMap({
 
       <div className="palworld-map-toolbar">
         <span className="palworld-map-title">帕鲁戈斯岛 · 互动地图</span>
+        {offline && <button className="tile-retry" onClick={() => {
+          setOffline(false);
+          setRetry((n) => n + 1);
+        }}>底图未完整加载 · 重试</button>}
         <div className="palworld-map-controls">
           <button type="button" className="palworld-map-btn" onClick={zoomOut} aria-label="缩小">
             −
@@ -462,15 +484,17 @@ export function PalworldMap({
         >
           {visibleTiles.map((tile) => (
             <MapTileImage
-              key={`${tile.z}-${tile.x}-${tile.y}`}
+              onUnavailable={() => setOffline(true)}
+              key={`${retry}-${tile.z}-${tile.x}-${tile.y}`}
               tile={tile}
               preferLocal={preferLocalTiles}
             />
           ))}
         </div>
 
-        {markerScreens.length > 0 && (
+        {(markerScreens.length > 0 || pin) && (
           <div className="palworld-map-markers">
+            {pin && <span className="map-pin" style={{ left: pin.x, top: pin.y }}>{target?.label}</span>}
             {markerScreens.map(({ marker, screen }) => {
               const isCollected = collectedMarkerIds?.has(marker.id) ?? false;
               return (

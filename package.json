@@ -1,7 +1,7 @@
 {
   "name": "palu",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.5",
   "description": "Palulu — 幻兽帕鲁配种查询与百科",
   "author": "Nines99",
   "type": "module",
@@ -12,12 +12,21 @@
     "mirror-icons": "node scripts/mirror-icons.mjs",
     "generate-map-pois": "node scripts/generate-map-pois.mjs",
     "dev": "vite",
-    "build": "npm run generate-data && tsc -b && vite build",
-    "build:app": "npm run generate-data && npm run generate-map-pois && npm run mirror-icons && tsc -b && vite build",
+    "build": "npm run validate-breeding && npm test && tsc -b && vite build",
+    "build:app": "npm run build",
     "lint": "oxlint",
     "preview": "vite preview",
     "electron:dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
-    "electron:build": "npm run build:app && node scripts/electron-build.mjs"
+    "electron:build": "npm run build:app && node scripts/electron-build.mjs",
+    "data:fetch": "node scripts/fetch-work-suitability.mjs",
+    "data:audit": "node scripts/data-release.mjs audit",
+    "data:diff": "node scripts/data-release.mjs diff",
+    "data:validate": "node scripts/data-release.mjs validate",
+    "data:approve": "node scripts/data-release.mjs approve",
+    "data:publish": "node scripts/data-release.mjs publish",
+    "data:rollback": "node scripts/data-release.mjs rollback",
+    "test": "node --test tests/breeding.test.mjs tests/release.test.mjs tests/personal.test.mjs",
+    "test:desktop": "electron tests/desktop-smoke.cjs"
   },
   "dependencies": {
     "pinyin-pro": "^3.28.1",
@@ -33,6 +42,7 @@
     "electron": "^35.7.5",
     "electron-builder": "^26.15.3",
     "oxlint": "^1.71.0",
+    "parse5": "7.3.0",
     "typescript": "~6.0.2",
     "vite": "^8.1.1",
     "wait-on": "^8.0.5"

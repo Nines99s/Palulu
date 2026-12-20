@@ -1,0 +1,2467 @@
+{
+  "YakushimaMonster001": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 0,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "YakushimaMonster001_Blue": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 1,
+    "elements": [
+      "Water"
+    ]
+  },
+  "YakushimaMonster001_Red": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 2,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "YakushimaMonster001_Purple": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 3,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "YakushimaMonster001_Pink": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 4,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "YakushimaMonster001_Rainbow": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 5,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "YakushimaMonster002": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 6,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "YakushimaMonster003": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 7,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "YakushimaMonster003_Purple": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 8,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "YakushimaBoss001": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 9,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "YakushimaBoss001_Small": {
+    "index": "00-1",
+    "indexOrder": 0,
+    "sortOrder": 10,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "SheepBall": {
+    "index": "1",
+    "indexOrder": 10,
+    "sortOrder": 14,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "PinkCat": {
+    "index": "2",
+    "indexOrder": 20,
+    "sortOrder": 43,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "ChickenPal": {
+    "index": "3",
+    "indexOrder": 30,
+    "sortOrder": 11,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "Carbunclo": {
+    "index": "4",
+    "indexOrder": 40,
+    "sortOrder": 17,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "BluePlatypus": {
+    "index": "5",
+    "indexOrder": 50,
+    "sortOrder": 21,
+    "elements": [
+      "Water"
+    ]
+  },
+  "BluePlatypus_Fire": {
+    "index": "5B",
+    "indexOrder": 51,
+    "sortOrder": 89,
+    "elements": [
+      "Water",
+      "Fire"
+    ]
+  },
+  "CuteFox": {
+    "index": "6",
+    "indexOrder": 60,
+    "sortOrder": 13,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "FlyingManta": {
+    "index": "7",
+    "indexOrder": 70,
+    "sortOrder": 45,
+    "elements": [
+      "Water"
+    ]
+  },
+  "FlyingManta_Thunder": {
+    "index": "7B",
+    "indexOrder": 71,
+    "sortOrder": 81,
+    "elements": [
+      "Water"
+    ]
+  },
+  "WoolFox": {
+    "index": "8",
+    "indexOrder": 80,
+    "sortOrder": 30,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "KendoFrog": {
+    "index": "9",
+    "indexOrder": 90,
+    "sortOrder": 59,
+    "elements": [
+      "Water"
+    ]
+  },
+  "KendoFrog_Dark": {
+    "index": "9B",
+    "indexOrder": 91,
+    "sortOrder": 128,
+    "elements": [
+      "Water",
+      "Dark"
+    ]
+  },
+  "LeafMomonga": {
+    "index": "10",
+    "indexOrder": 100,
+    "sortOrder": 56,
+    "elements": [
+      "Grass",
+      "Neutral"
+    ]
+  },
+  "Ganesha": {
+    "index": "11",
+    "indexOrder": 110,
+    "sortOrder": 12,
+    "elements": [
+      "Water"
+    ]
+  },
+  "PlantSlime": {
+    "index": "12",
+    "indexOrder": 120,
+    "sortOrder": 24,
+    "elements": [
+      "Grass",
+      "Ground"
+    ]
+  },
+  "SamuraiDog": {
+    "index": "13",
+    "indexOrder": 130,
+    "sortOrder": 26,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "CloverFairy": {
+    "index": "14",
+    "indexOrder": 140,
+    "sortOrder": 22,
+    "elements": [
+      "Grass",
+      "Neutral"
+    ]
+  },
+  "Hedgehog": {
+    "index": "15",
+    "indexOrder": 150,
+    "sortOrder": 16,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "Hedgehog_Ice": {
+    "index": "15B",
+    "indexOrder": 151,
+    "sortOrder": 34,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "NegativeKoala": {
+    "index": "16",
+    "indexOrder": 160,
+    "sortOrder": 19,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "Penguin": {
+    "index": "17",
+    "indexOrder": 170,
+    "sortOrder": 23,
+    "elements": [
+      "Water",
+      "Ice"
+    ]
+  },
+  "Penguin_Electric": {
+    "index": "17B",
+    "indexOrder": 171,
+    "sortOrder": 70,
+    "elements": [
+      "Water"
+    ]
+  },
+  "CaptainPenguin": {
+    "index": "18",
+    "indexOrder": 180,
+    "sortOrder": 107,
+    "elements": [
+      "Water",
+      "Ice"
+    ]
+  },
+  "CaptainPenguin_Black": {
+    "index": "18B",
+    "indexOrder": 181,
+    "sortOrder": 129,
+    "elements": [
+      "Water"
+    ]
+  },
+  "WizardOwl": {
+    "index": "19",
+    "indexOrder": 190,
+    "sortOrder": 25,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "Alpaca": {
+    "index": "20",
+    "indexOrder": 200,
+    "sortOrder": 47,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "KingAlpaca": {
+    "index": "21",
+    "indexOrder": 210,
+    "sortOrder": 97,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "KingAlpaca_Ice": {
+    "index": "21B",
+    "indexOrder": 211,
+    "sortOrder": 161,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "DreamDemon": {
+    "index": "22",
+    "indexOrder": 220,
+    "sortOrder": 28,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "Monkey": {
+    "index": "23",
+    "indexOrder": 230,
+    "sortOrder": 29,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "Monkey_Fire": {
+    "index": "23B",
+    "indexOrder": 231,
+    "sortOrder": 36,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "NightFox": {
+    "index": "24",
+    "indexOrder": 240,
+    "sortOrder": 27,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "LavaGirl": {
+    "index": "25",
+    "indexOrder": 250,
+    "sortOrder": 49,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "FlameBambi": {
+    "index": "26",
+    "indexOrder": 260,
+    "sortOrder": 32,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Bastet": {
+    "index": "27",
+    "indexOrder": 270,
+    "sortOrder": 15,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "Bastet_Ice": {
+    "index": "27B",
+    "indexOrder": 271,
+    "sortOrder": 44,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "Boar": {
+    "index": "28",
+    "indexOrder": 280,
+    "sortOrder": 31,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "Kitsunebi": {
+    "index": "29",
+    "indexOrder": 290,
+    "sortOrder": 20,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Kitsunebi_Ice": {
+    "index": "29B",
+    "indexOrder": 291,
+    "sortOrder": 69,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "NegativeOctopus": {
+    "index": "30",
+    "indexOrder": 300,
+    "sortOrder": 42,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "NegativeOctopus_Neutral": {
+    "index": "30B",
+    "indexOrder": 301,
+    "sortOrder": 65,
+    "elements": [
+      "Neutral",
+      "Water"
+    ]
+  },
+  "CuteMole": {
+    "index": "31",
+    "indexOrder": 310,
+    "sortOrder": 40,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "Deer": {
+    "index": "32",
+    "indexOrder": 320,
+    "sortOrder": 48,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "Deer_Ground": {
+    "index": "32B",
+    "indexOrder": 321,
+    "sortOrder": 61,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "Garm": {
+    "index": "33",
+    "indexOrder": 330,
+    "sortOrder": 51,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "BerryGoat": {
+    "index": "34",
+    "indexOrder": 340,
+    "sortOrder": 58,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "BerryGoat_Dark": {
+    "index": "34B",
+    "indexOrder": 341,
+    "sortOrder": 120,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "MopBaby": {
+    "index": "35",
+    "indexOrder": 350,
+    "sortOrder": 35,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "MopKing": {
+    "index": "36",
+    "indexOrder": 360,
+    "sortOrder": 99,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "TentacleTurtle": {
+    "index": "37",
+    "indexOrder": 370,
+    "sortOrder": 78,
+    "elements": [
+      "Water"
+    ]
+  },
+  "TentacleTurtle_Ground": {
+    "index": "37B",
+    "indexOrder": 371,
+    "sortOrder": 181,
+    "elements": [
+      "Water",
+      "Ground"
+    ]
+  },
+  "WindChimes": {
+    "index": "38",
+    "indexOrder": 380,
+    "sortOrder": 41,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "WindChimes_Ice": {
+    "index": "38B",
+    "indexOrder": 381,
+    "sortOrder": 68,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "SweetsSheep": {
+    "index": "39",
+    "indexOrder": 390,
+    "sortOrder": 37,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "SweetsSheep_Ground": {
+    "index": "39B",
+    "indexOrder": 391,
+    "sortOrder": 111,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "CowPal": {
+    "index": "40",
+    "indexOrder": 400,
+    "sortOrder": 39,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "BlueDragon": {
+    "index": "41",
+    "indexOrder": 410,
+    "sortOrder": 131,
+    "elements": [
+      "Water",
+      "Dragon"
+    ]
+  },
+  "BlueDragon_Ice": {
+    "index": "41B",
+    "indexOrder": 411,
+    "sortOrder": 192,
+    "elements": [
+      "Ice",
+      "Dragon"
+    ]
+  },
+  "ElecCat": {
+    "index": "42",
+    "indexOrder": 420,
+    "sortOrder": 18,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "Kelpie": {
+    "index": "43",
+    "indexOrder": 430,
+    "sortOrder": 38,
+    "elements": [
+      "Water"
+    ]
+  },
+  "Kelpie_Fire": {
+    "index": "43B",
+    "indexOrder": 431,
+    "sortOrder": 72,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "PinkRabbit": {
+    "index": "44",
+    "indexOrder": 440,
+    "sortOrder": 33,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "PinkRabbit_Grass": {
+    "index": "44B",
+    "indexOrder": 441,
+    "sortOrder": 73,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "JellyfishFairy": {
+    "index": "45",
+    "indexOrder": 450,
+    "sortOrder": 54,
+    "elements": [
+      "Water"
+    ]
+  },
+  "JellyfishGhost": {
+    "index": "46",
+    "indexOrder": 460,
+    "sortOrder": 60,
+    "elements": [
+      "Water",
+      "Dark"
+    ]
+  },
+  "ClioneTwins": {
+    "index": "47",
+    "indexOrder": 470,
+    "sortOrder": 67,
+    "elements": [
+      "Water"
+    ]
+  },
+  "OctopusGirl": {
+    "index": "48",
+    "indexOrder": 480,
+    "sortOrder": 66,
+    "elements": [
+      "Water",
+      "Dark"
+    ]
+  },
+  "OctopusGirl_Neutral": {
+    "index": "48B",
+    "indexOrder": 481,
+    "sortOrder": 151,
+    "elements": [
+      "Water",
+      "Neutral"
+    ]
+  },
+  "Eagle": {
+    "index": "49",
+    "indexOrder": 490,
+    "sortOrder": 62,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "GhostBlackCat": {
+    "index": "50",
+    "indexOrder": 500,
+    "sortOrder": 94,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "HawkBird": {
+    "index": "51",
+    "indexOrder": 510,
+    "sortOrder": 63,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "CatBat": {
+    "index": "52",
+    "indexOrder": 520,
+    "sortOrder": 85,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "ColorfulBird": {
+    "index": "53",
+    "indexOrder": 530,
+    "sortOrder": 46,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "Kirin": {
+    "index": "54",
+    "indexOrder": 540,
+    "sortOrder": 92,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "Kirin_Ice": {
+    "index": "54B",
+    "indexOrder": 541,
+    "sortOrder": 250,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "SharkKid": {
+    "index": "55",
+    "indexOrder": 550,
+    "sortOrder": 64,
+    "elements": [
+      "Water"
+    ]
+  },
+  "SharkKid_Fire": {
+    "index": "55B",
+    "indexOrder": 551,
+    "sortOrder": 76,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Werewolf": {
+    "index": "56",
+    "indexOrder": 560,
+    "sortOrder": 103,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "Werewolf_Ice": {
+    "index": "56B",
+    "indexOrder": 561,
+    "sortOrder": 185,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "DarkCrow": {
+    "index": "57",
+    "indexOrder": 570,
+    "sortOrder": 82,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "FlameBuffalo": {
+    "index": "58",
+    "indexOrder": 580,
+    "sortOrder": 87,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "FluffyBird": {
+    "index": "59",
+    "indexOrder": 590,
+    "sortOrder": 71,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "LittleBriarRose": {
+    "index": "60",
+    "indexOrder": 600,
+    "sortOrder": 50,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "CuteButterfly": {
+    "index": "61",
+    "indexOrder": 610,
+    "sortOrder": 57,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "ElecPomeranian": {
+    "index": "62",
+    "indexOrder": 620,
+    "sortOrder": 83,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "FairyDragon": {
+    "index": "63",
+    "indexOrder": 630,
+    "sortOrder": 91,
+    "elements": [
+      "Dragon"
+    ]
+  },
+  "FairyDragon_Water": {
+    "index": "63B",
+    "indexOrder": 631,
+    "sortOrder": 150,
+    "elements": [
+      "Dragon",
+      "Water"
+    ]
+  },
+  "BirdDragon": {
+    "index": "64",
+    "indexOrder": 640,
+    "sortOrder": 149,
+    "elements": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  "BirdDragon_Ice": {
+    "index": "64B",
+    "indexOrder": 641,
+    "sortOrder": 171,
+    "elements": [
+      "Ice",
+      "Dark"
+    ]
+  },
+  "CatVampire": {
+    "index": "65",
+    "indexOrder": 650,
+    "sortOrder": 157,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "VioletFairy": {
+    "index": "66",
+    "indexOrder": 660,
+    "sortOrder": 166,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "SoldierBee": {
+    "index": "67",
+    "indexOrder": 670,
+    "sortOrder": 84,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "QueenBee": {
+    "index": "68",
+    "indexOrder": 680,
+    "sortOrder": 135,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "PinkLizard": {
+    "index": "69",
+    "indexOrder": 690,
+    "sortOrder": 105,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "NaughtyCat": {
+    "index": "70",
+    "indexOrder": 700,
+    "sortOrder": 102,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "PurpleSpider": {
+    "index": "71",
+    "indexOrder": 710,
+    "sortOrder": 141,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "IceSeal": {
+    "index": "72",
+    "indexOrder": 720,
+    "sortOrder": 148,
+    "elements": [
+      "Ice",
+      "Water"
+    ]
+  },
+  "IceSeal_Ground": {
+    "index": "72B",
+    "indexOrder": 721,
+    "sortOrder": 204,
+    "elements": [
+      "Ice",
+      "Ground"
+    ]
+  },
+  "LizardMan": {
+    "index": "73",
+    "indexOrder": 730,
+    "sortOrder": 52,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "LizardMan_Fire": {
+    "index": "73B",
+    "indexOrder": 731,
+    "sortOrder": 55,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Gorilla": {
+    "index": "74",
+    "indexOrder": 740,
+    "sortOrder": 100,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "Gorilla_Ground": {
+    "index": "74B",
+    "indexOrder": 741,
+    "sortOrder": 126,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "Serpent": {
+    "index": "75",
+    "indexOrder": 750,
+    "sortOrder": 75,
+    "elements": [
+      "Water"
+    ]
+  },
+  "Serpent_Ground": {
+    "index": "75B",
+    "indexOrder": 751,
+    "sortOrder": 130,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "RobinHood": {
+    "index": "76",
+    "indexOrder": 760,
+    "sortOrder": 93,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "RobinHood_Ground": {
+    "index": "76B",
+    "indexOrder": 761,
+    "sortOrder": 109,
+    "elements": [
+      "Grass",
+      "Ground"
+    ]
+  },
+  "FlowerRabbit": {
+    "index": "77",
+    "indexOrder": 770,
+    "sortOrder": 53,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "FoxMage": {
+    "index": "78",
+    "indexOrder": 780,
+    "sortOrder": 106,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "FoxMage_Dark": {
+    "index": "78B",
+    "indexOrder": 781,
+    "sortOrder": 165,
+    "elements": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  "CatMage": {
+    "index": "79",
+    "indexOrder": 790,
+    "sortOrder": 110,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "CatMage_Fire": {
+    "index": "79B",
+    "indexOrder": 791,
+    "sortOrder": 134,
+    "elements": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  "HadesBird": {
+    "index": "80",
+    "indexOrder": 800,
+    "sortOrder": 201,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "HadesBird_Electric": {
+    "index": "80B",
+    "indexOrder": 801,
+    "sortOrder": 218,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "GrassMinotaur": {
+    "index": "81",
+    "indexOrder": 810,
+    "sortOrder": 112,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "GrassMinotaur_Ice": {
+    "index": "81B",
+    "indexOrder": 811,
+    "sortOrder": 260,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "Mutant": {
+    "index": "82",
+    "indexOrder": 820,
+    "sortOrder": 113,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "FengyunDeeper": {
+    "index": "83",
+    "indexOrder": 830,
+    "sortOrder": 118,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "FengyunDeeper_Electric": {
+    "index": "83B",
+    "indexOrder": 831,
+    "sortOrder": 219,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "FlowerDinosaur": {
+    "index": "84",
+    "indexOrder": 840,
+    "sortOrder": 104,
+    "elements": [
+      "Grass",
+      "Dragon"
+    ]
+  },
+  "FlowerDinosaur_Electric": {
+    "index": "84B",
+    "indexOrder": 841,
+    "sortOrder": 125,
+    "elements": [
+      "Electric",
+      "Dragon"
+    ]
+  },
+  "Ronin": {
+    "index": "85",
+    "indexOrder": 850,
+    "sortOrder": 158,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Ronin_Dark": {
+    "index": "85B",
+    "indexOrder": 851,
+    "sortOrder": 225,
+    "elements": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  "IceCrocodile": {
+    "index": "86",
+    "indexOrder": 860,
+    "sortOrder": 101,
+    "elements": [
+      "Ice",
+      "Water"
+    ]
+  },
+  "GrassMammoth": {
+    "index": "87",
+    "indexOrder": 870,
+    "sortOrder": 180,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "GrassMammoth_Ice": {
+    "index": "87B",
+    "indexOrder": 871,
+    "sortOrder": 207,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "StuffedShark": {
+    "index": "88",
+    "indexOrder": 880,
+    "sortOrder": 74,
+    "elements": [
+      "Water"
+    ]
+  },
+  "StuffedShark_Fire": {
+    "index": "88B",
+    "indexOrder": 881,
+    "sortOrder": 95,
+    "elements": [
+      "Water",
+      "Fire"
+    ]
+  },
+  "FlowerDoll": {
+    "index": "89",
+    "indexOrder": 890,
+    "sortOrder": 142,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "FlowerDoll_Fire": {
+    "index": "89B",
+    "indexOrder": 891,
+    "sortOrder": 227,
+    "elements": [
+      "Grass",
+      "Fire"
+    ]
+  },
+  "PandaGirl": {
+    "index": "90",
+    "indexOrder": 900,
+    "sortOrder": 173,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "Baphomet": {
+    "index": "91",
+    "indexOrder": 910,
+    "sortOrder": 167,
+    "elements": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  "Baphomet_Dark": {
+    "index": "91B",
+    "indexOrder": 911,
+    "sortOrder": 183,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "RaijinDaughter": {
+    "index": "92",
+    "indexOrder": 920,
+    "sortOrder": 79,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "RaijinDaughter_Water": {
+    "index": "92B",
+    "indexOrder": 921,
+    "sortOrder": 123,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "FireKirin": {
+    "index": "93",
+    "indexOrder": 930,
+    "sortOrder": 116,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "FireKirin_Dark": {
+    "index": "93B",
+    "indexOrder": 931,
+    "sortOrder": 127,
+    "elements": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  "LazyDragon": {
+    "index": "94",
+    "indexOrder": 940,
+    "sortOrder": 205,
+    "elements": [
+      "Dragon",
+      "Water"
+    ]
+  },
+  "LazyDragon_Electric": {
+    "index": "94B",
+    "indexOrder": 941,
+    "sortOrder": 232,
+    "elements": [
+      "Dragon",
+      "Electric"
+    ]
+  },
+  "IceFox": {
+    "index": "95",
+    "indexOrder": 950,
+    "sortOrder": 117,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "ThunderBird": {
+    "index": "96",
+    "indexOrder": 960,
+    "sortOrder": 145,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "ThunderBird_Ice": {
+    "index": "96B",
+    "indexOrder": 961,
+    "sortOrder": 246,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "GhostAnglerfish": {
+    "index": "97",
+    "indexOrder": 970,
+    "sortOrder": 221,
+    "elements": [
+      "Dark",
+      "Water"
+    ]
+  },
+  "GhostAnglerfish_Fire": {
+    "index": "97B",
+    "indexOrder": 971,
+    "sortOrder": 237,
+    "elements": [
+      "Fire",
+      "Water"
+    ]
+  },
+  "ThunderDog": {
+    "index": "98",
+    "indexOrder": 980,
+    "sortOrder": 122,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "ThunderDog_Ice": {
+    "index": "98B",
+    "indexOrder": 981,
+    "sortOrder": 154,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "DarkScorpion": {
+    "index": "99",
+    "indexOrder": 990,
+    "sortOrder": 202,
+    "elements": [
+      "Dark",
+      "Ground"
+    ]
+  },
+  "DarkScorpion_Ground": {
+    "index": "99B",
+    "indexOrder": 991,
+    "sortOrder": 240,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "CactusDoll": {
+    "index": "100",
+    "indexOrder": 1000,
+    "sortOrder": 77,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "CactusDoll_Dark": {
+    "index": "100B",
+    "indexOrder": 1001,
+    "sortOrder": 156,
+    "elements": [
+      "Dark",
+      "Grass"
+    ]
+  },
+  "IceDeer": {
+    "index": "101",
+    "indexOrder": 1010,
+    "sortOrder": 121,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "GrassPanda": {
+    "index": "102",
+    "indexOrder": 1020,
+    "sortOrder": 108,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "GrassPanda_Electric": {
+    "index": "102B",
+    "indexOrder": 1021,
+    "sortOrder": 170,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "WeaselDragon": {
+    "index": "103",
+    "indexOrder": 1030,
+    "sortOrder": 86,
+    "elements": [
+      "Ice",
+      "Dragon"
+    ]
+  },
+  "WeaselDragon_Fire": {
+    "index": "103B",
+    "indexOrder": 1031,
+    "sortOrder": 119,
+    "elements": [
+      "Fire",
+      "Dragon"
+    ]
+  },
+  "RedArmorBird": {
+    "index": "104",
+    "indexOrder": 1040,
+    "sortOrder": 209,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "VolcanoDragon": {
+    "index": "105",
+    "indexOrder": 1050,
+    "sortOrder": 234,
+    "elements": [
+      "Fire",
+      "Ground"
+    ]
+  },
+  "VolcanoDragon_Ice": {
+    "index": "105B",
+    "indexOrder": 1051,
+    "sortOrder": 266,
+    "elements": [
+      "Ice",
+      "Ground"
+    ]
+  },
+  "TropicalOstrich": {
+    "index": "106",
+    "indexOrder": 1060,
+    "sortOrder": 190,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "DrillGame": {
+    "index": "107",
+    "indexOrder": 1070,
+    "sortOrder": 159,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "SakuraSaurus": {
+    "index": "108",
+    "indexOrder": 1080,
+    "sortOrder": 176,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "SakuraSaurus_Water": {
+    "index": "108B",
+    "indexOrder": 1081,
+    "sortOrder": 206,
+    "elements": [
+      "Grass",
+      "Water"
+    ]
+  },
+  "LazyCatfish": {
+    "index": "109",
+    "indexOrder": 1090,
+    "sortOrder": 90,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "LazyCatfish_Gold": {
+    "index": "109B",
+    "indexOrder": 1091,
+    "sortOrder": 152,
+    "elements": [
+      "Ground",
+      "Water"
+    ]
+  },
+  "Plesiosaur": {
+    "index": "110",
+    "indexOrder": 1100,
+    "sortOrder": 211,
+    "elements": [
+      "Grass",
+      "Ground"
+    ]
+  },
+  "AmaterasuWolf": {
+    "index": "111",
+    "indexOrder": 1110,
+    "sortOrder": 147,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "AmaterasuWolf_Dark": {
+    "index": "111B",
+    "indexOrder": 1111,
+    "sortOrder": 229,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "Manticore": {
+    "index": "112",
+    "indexOrder": 1120,
+    "sortOrder": 178,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Manticore_Dark": {
+    "index": "112B",
+    "indexOrder": 1121,
+    "sortOrder": 187,
+    "elements": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  "HerculesBeetle": {
+    "index": "113",
+    "indexOrder": 1130,
+    "sortOrder": 186,
+    "elements": [
+      "Ground",
+      "Grass"
+    ]
+  },
+  "HerculesBeetle_Ground": {
+    "index": "113B",
+    "indexOrder": 1131,
+    "sortOrder": 241,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "SnowPeafowl": {
+    "index": "114",
+    "indexOrder": 1140,
+    "sortOrder": 223,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "DarkFlameFox": {
+    "index": "115",
+    "indexOrder": 1150,
+    "sortOrder": 213,
+    "elements": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  "WhiteMoth": {
+    "index": "116",
+    "indexOrder": 1160,
+    "sortOrder": 133,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "WhiteMoth_Neutral": {
+    "index": "116B",
+    "indexOrder": 1161,
+    "sortOrder": 239,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "GhostBeast": {
+    "index": "117",
+    "indexOrder": 1170,
+    "sortOrder": 143,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "MushroomDragon": {
+    "index": "118",
+    "indexOrder": 1180,
+    "sortOrder": 162,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "MushroomDragon_Dark": {
+    "index": "118B",
+    "indexOrder": 1181,
+    "sortOrder": 169,
+    "elements": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  "IceWitch": {
+    "index": "119",
+    "indexOrder": 1190,
+    "sortOrder": 188,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "MummyPal": {
+    "index": "120",
+    "indexOrder": 1200,
+    "sortOrder": 197,
+    "elements": [
+      "Dark",
+      "Ground"
+    ]
+  },
+  "Umihebi": {
+    "index": "121",
+    "indexOrder": 1210,
+    "sortOrder": 245,
+    "elements": [
+      "Dragon",
+      "Water"
+    ]
+  },
+  "Umihebi_Fire": {
+    "index": "121B",
+    "indexOrder": 1211,
+    "sortOrder": 282,
+    "elements": [
+      "Dragon",
+      "Fire"
+    ]
+  },
+  "Suzaku": {
+    "index": "122",
+    "indexOrder": 1220,
+    "sortOrder": 194,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Suzaku_Water": {
+    "index": "122B",
+    "indexOrder": 1221,
+    "sortOrder": 235,
+    "elements": [
+      "Water"
+    ]
+  },
+  "FeatherOstrich": {
+    "index": "123",
+    "indexOrder": 1230,
+    "sortOrder": 98,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "SkyDragon": {
+    "index": "124",
+    "indexOrder": 1240,
+    "sortOrder": 193,
+    "elements": [
+      "Dragon"
+    ]
+  },
+  "SkyDragon_Grass": {
+    "index": "124B",
+    "indexOrder": 1241,
+    "sortOrder": 184,
+    "elements": [
+      "Dragon",
+      "Grass"
+    ]
+  },
+  "LeafPrincess": {
+    "index": "125",
+    "indexOrder": 1250,
+    "sortOrder": 115,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "SmallArmadillo": {
+    "index": "126",
+    "indexOrder": 1260,
+    "sortOrder": 88,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "GuardianDog": {
+    "index": "127",
+    "indexOrder": 1270,
+    "sortOrder": 96,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "SwordCutlassfish": {
+    "index": "128",
+    "indexOrder": 1280,
+    "sortOrder": 172,
+    "elements": [
+      "Water"
+    ]
+  },
+  "SwordCutlassfish_Fire": {
+    "index": "128B",
+    "indexOrder": 1281,
+    "sortOrder": 155,
+    "elements": [
+      "Water",
+      "Fire"
+    ]
+  },
+  "VolcanicMonster": {
+    "index": "129",
+    "indexOrder": 1290,
+    "sortOrder": 208,
+    "elements": [
+      "Fire",
+      "Ground"
+    ]
+  },
+  "VolcanicMonster_Ice": {
+    "index": "129B",
+    "indexOrder": 1291,
+    "sortOrder": 244,
+    "elements": [
+      "Ice",
+      "Ground"
+    ]
+  },
+  "NightBlueHorse": {
+    "index": "130",
+    "indexOrder": 1300,
+    "sortOrder": 199,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "NightBlueHorse_Neutral": {
+    "index": "130B",
+    "indexOrder": 1301,
+    "sortOrder": 261,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "RockBeast": {
+    "index": "131",
+    "indexOrder": 1310,
+    "sortOrder": 203,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "RockBeast_Ice": {
+    "index": "131B",
+    "indexOrder": 1311,
+    "sortOrder": 258,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "WhiteTiger": {
+    "index": "132",
+    "indexOrder": 1320,
+    "sortOrder": 210,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "WhiteTiger_Ground": {
+    "index": "132B",
+    "indexOrder": 1321,
+    "sortOrder": 257,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "SmallYeti": {
+    "index": "133",
+    "indexOrder": 1330,
+    "sortOrder": 80,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "Yeti": {
+    "index": "134",
+    "indexOrder": 1340,
+    "sortOrder": 226,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "Yeti_Grass": {
+    "index": "134B",
+    "indexOrder": 1341,
+    "sortOrder": 243,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "CandleGhost": {
+    "index": "135",
+    "indexOrder": 1350,
+    "sortOrder": 216,
+    "elements": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  "VenusFlytrap": {
+    "index": "136",
+    "indexOrder": 1360,
+    "sortOrder": 144,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "KingBahamut": {
+    "index": "137",
+    "indexOrder": 1370,
+    "sortOrder": 263,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "KingBahamut_Dragon": {
+    "index": "137B",
+    "indexOrder": 1371,
+    "sortOrder": 289,
+    "elements": [
+      "Dragon",
+      "Fire"
+    ]
+  },
+  "GrassGolem": {
+    "index": "138",
+    "indexOrder": 1380,
+    "sortOrder": 253,
+    "elements": [
+      "Ground",
+      "Grass"
+    ]
+  },
+  "GrassGolem_Dark": {
+    "index": "138B",
+    "indexOrder": 1381,
+    "sortOrder": 274,
+    "elements": [
+      "Ground",
+      "Dark"
+    ]
+  },
+  "Anubis": {
+    "index": "139",
+    "indexOrder": 1390,
+    "sortOrder": 256,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "Sekhmet": {
+    "index": "140",
+    "indexOrder": 1400,
+    "sortOrder": 222,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "ScorpionMan": {
+    "index": "141",
+    "indexOrder": 1410,
+    "sortOrder": 163,
+    "elements": [
+      "Dark",
+      "Ground"
+    ]
+  },
+  "ScorpionMan_Electric": {
+    "index": "141B",
+    "indexOrder": 1411,
+    "sortOrder": 224,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "CubeTurtle": {
+    "index": "142",
+    "indexOrder": 1420,
+    "sortOrder": 230,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "CubeTurtle_Neutral": {
+    "index": "142B",
+    "indexOrder": 1421,
+    "sortOrder": 279,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "BadCatgirl": {
+    "index": "143",
+    "indexOrder": 1430,
+    "sortOrder": 189,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "MimicDog": {
+    "index": "144",
+    "indexOrder": 1440,
+    "sortOrder": 140,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "DarkAlien": {
+    "index": "145",
+    "indexOrder": 1450,
+    "sortOrder": 132,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "WhiteAlienDragon": {
+    "index": "146",
+    "indexOrder": 1460,
+    "sortOrder": 215,
+    "elements": [
+      "Dragon"
+    ]
+  },
+  "BlueberryFairy": {
+    "index": "147",
+    "indexOrder": 1470,
+    "sortOrder": 175,
+    "elements": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  "GhostRabbit": {
+    "index": "148",
+    "indexOrder": 1480,
+    "sortOrder": 191,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "GhostRabbit_Grass": {
+    "index": "148B",
+    "indexOrder": 1481,
+    "sortOrder": 182,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "BlackPuppy": {
+    "index": "149",
+    "indexOrder": 1490,
+    "sortOrder": 138,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "BlackPuppy_Ice": {
+    "index": "149B",
+    "indexOrder": 1491,
+    "sortOrder": 153,
+    "elements": [
+      "Dark",
+      "Ice"
+    ]
+  },
+  "MysteryMask": {
+    "index": "150",
+    "indexOrder": 1500,
+    "sortOrder": 200,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "IceNarwhal": {
+    "index": "151",
+    "indexOrder": 1510,
+    "sortOrder": 238,
+    "elements": [
+      "Ice",
+      "Water"
+    ]
+  },
+  "IceNarwhal_Fire": {
+    "index": "151B",
+    "indexOrder": 1511,
+    "sortOrder": 267,
+    "elements": [
+      "Ice",
+      "Fire"
+    ]
+  },
+  "GrassRabbitMan": {
+    "index": "152",
+    "indexOrder": 1520,
+    "sortOrder": 198,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "GrimGirl": {
+    "index": "153",
+    "indexOrder": 1530,
+    "sortOrder": 231,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "GoldenHorse": {
+    "index": "154",
+    "indexOrder": 1540,
+    "sortOrder": 236,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "SifuDog": {
+    "index": "155",
+    "indexOrder": 1550,
+    "sortOrder": 168,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "SumoDog": {
+    "index": "156",
+    "indexOrder": 1560,
+    "sortOrder": 195,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "WhiteDeer": {
+    "index": "157",
+    "indexOrder": 1570,
+    "sortOrder": 247,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "WhiteDeer_Dark": {
+    "index": "157B",
+    "indexOrder": 1571,
+    "sortOrder": 272,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "BlackMetalDragon": {
+    "index": "158",
+    "indexOrder": 1580,
+    "sortOrder": 255,
+    "elements": [
+      "Dragon",
+      "Dark"
+    ]
+  },
+  "WingGolem": {
+    "index": "159",
+    "indexOrder": 1590,
+    "sortOrder": 273,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "WingGolem_Fire": {
+    "index": "159B",
+    "indexOrder": 1591,
+    "sortOrder": 278,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "WhiteShieldDragon": {
+    "index": "160",
+    "indexOrder": 1600,
+    "sortOrder": 248,
+    "elements": [
+      "Dragon"
+    ]
+  },
+  "BlueThunderHorse": {
+    "index": "161",
+    "indexOrder": 1610,
+    "sortOrder": 262,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "LongCat": {
+    "index": "162",
+    "indexOrder": 1620,
+    "sortOrder": 124,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "ElecSnail": {
+    "index": "163",
+    "indexOrder": 1630,
+    "sortOrder": 136,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "ElecSnail_Ground": {
+    "index": "163B",
+    "indexOrder": 1631,
+    "sortOrder": 164,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "DandelionGirl": {
+    "index": "164",
+    "indexOrder": 1640,
+    "sortOrder": 114,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "BrownRabbit": {
+    "index": "165",
+    "indexOrder": 1650,
+    "sortOrder": 146,
+    "elements": [
+      "Ground"
+    ]
+  },
+  "HoodGhost": {
+    "index": "166",
+    "indexOrder": 1660,
+    "sortOrder": 137,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "ElecLizard": {
+    "index": "167",
+    "indexOrder": 1670,
+    "sortOrder": 139,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "OniGhostGirl": {
+    "index": "168",
+    "indexOrder": 1680,
+    "sortOrder": 160,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "KingSunfish": {
+    "index": "169",
+    "indexOrder": 1690,
+    "sortOrder": 177,
+    "elements": [
+      "Water"
+    ]
+  },
+  "KingSunfish_Thunder": {
+    "index": "169B",
+    "indexOrder": 1691,
+    "sortOrder": 214,
+    "elements": [
+      "Water"
+    ]
+  },
+  "SleeveRabbit": {
+    "index": "170",
+    "indexOrder": 1700,
+    "sortOrder": 228,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "GhostDragon": {
+    "index": "171",
+    "indexOrder": 1710,
+    "sortOrder": 269,
+    "elements": [
+      "Dragon",
+      "Dark"
+    ]
+  },
+  "GhostDragon_Fire": {
+    "index": "171B",
+    "indexOrder": 1711,
+    "sortOrder": 285,
+    "elements": [
+      "Dragon",
+      "Fire"
+    ]
+  },
+  "ThunderFluffyBird": {
+    "index": "172",
+    "indexOrder": 1720,
+    "sortOrder": 174,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "RedFlowerBird": {
+    "index": "173",
+    "indexOrder": 1730,
+    "sortOrder": 179,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "FoxExorcist": {
+    "index": "174",
+    "indexOrder": 1740,
+    "sortOrder": 265,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "LotusDragon": {
+    "index": "175",
+    "indexOrder": 1750,
+    "sortOrder": 276,
+    "elements": [
+      "Grass",
+      "Water"
+    ]
+  },
+  "ClownRabbit": {
+    "index": "176",
+    "indexOrder": 1760,
+    "sortOrder": 252,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "ThiefBird": {
+    "index": "177",
+    "indexOrder": 1770,
+    "sortOrder": 251,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "SnakeGirl": {
+    "index": "178",
+    "indexOrder": 1780,
+    "sortOrder": 217,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "MushroomLady": {
+    "index": "179",
+    "indexOrder": 1790,
+    "sortOrder": 233,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "LanternButler": {
+    "index": "180",
+    "indexOrder": 1800,
+    "sortOrder": 220,
+    "elements": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  "MoonChild": {
+    "index": "181",
+    "indexOrder": 1810,
+    "sortOrder": 196,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "MonochromeQueen": {
+    "index": "182",
+    "indexOrder": 1820,
+    "sortOrder": 271,
+    "elements": [
+      "Dark",
+      "Neutral"
+    ]
+  },
+  "KabukiMan": {
+    "index": "183",
+    "indexOrder": 1830,
+    "sortOrder": 270,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "DomeArmorDragon": {
+    "index": "184",
+    "indexOrder": 1840,
+    "sortOrder": 296,
+    "elements": [
+      "Dragon",
+      "Ground"
+    ]
+  },
+  "ElecPanda": {
+    "index": "185",
+    "indexOrder": 1850,
+    "sortOrder": 212,
+    "elements": [
+      "Electric"
+    ]
+  },
+  "LilyQueen": {
+    "index": "186",
+    "indexOrder": 1860,
+    "sortOrder": 275,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "LilyQueen_Dark": {
+    "index": "186B",
+    "indexOrder": 1861,
+    "sortOrder": 277,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "ThunderDragonMan": {
+    "index": "187",
+    "indexOrder": 1870,
+    "sortOrder": 287,
+    "elements": [
+      "Dragon",
+      "Electric"
+    ]
+  },
+  "Horus": {
+    "index": "188",
+    "indexOrder": 1880,
+    "sortOrder": 254,
+    "elements": [
+      "Fire"
+    ]
+  },
+  "Horus_Water": {
+    "index": "188B",
+    "indexOrder": 1881,
+    "sortOrder": 259,
+    "elements": [
+      "Water"
+    ]
+  },
+  "BlackGriffon": {
+    "index": "189",
+    "indexOrder": 1890,
+    "sortOrder": 249,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "MoonQueen": {
+    "index": "190",
+    "indexOrder": 1900,
+    "sortOrder": 268,
+    "elements": [
+      "Dark",
+      "Neutral"
+    ]
+  },
+  "SnowTigerBeastman": {
+    "index": "191",
+    "indexOrder": 1910,
+    "sortOrder": 294,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "BlueSkyDragon": {
+    "index": "192",
+    "indexOrder": 1920,
+    "sortOrder": 295,
+    "elements": [
+      "Dragon",
+      "Water"
+    ]
+  },
+  "Mothman": {
+    "index": "193",
+    "indexOrder": 1930,
+    "sortOrder": 291,
+    "elements": [
+      "Grass"
+    ]
+  },
+  "FlowerPrince": {
+    "index": "194",
+    "indexOrder": 1940,
+    "sortOrder": 293,
+    "elements": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  "NightLady": {
+    "index": "195",
+    "indexOrder": 1950,
+    "sortOrder": 242,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "NightLady_Dark": {
+    "index": "195B",
+    "indexOrder": 1951,
+    "sortOrder": 286,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "DarkMechaDragon": {
+    "index": "196",
+    "indexOrder": 1960,
+    "sortOrder": 264,
+    "elements": [
+      "Dark",
+      "Dragon"
+    ]
+  },
+  "LegendDeer": {
+    "index": "197",
+    "indexOrder": 1970,
+    "sortOrder": 290,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "SaintCentaur": {
+    "index": "198",
+    "indexOrder": 1980,
+    "sortOrder": 281,
+    "elements": [
+      "Neutral"
+    ]
+  },
+  "BlackCentaur": {
+    "index": "199",
+    "indexOrder": 1990,
+    "sortOrder": 280,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "IceHorse": {
+    "index": "200",
+    "indexOrder": 2000,
+    "sortOrder": 284,
+    "elements": [
+      "Ice"
+    ]
+  },
+  "IceHorse_Dark": {
+    "index": "200B",
+    "indexOrder": 2001,
+    "sortOrder": 288,
+    "elements": [
+      "Dark"
+    ]
+  },
+  "PoseidonOrca": {
+    "index": "201",
+    "indexOrder": 2010,
+    "sortOrder": 283,
+    "elements": [
+      "Water"
+    ]
+  },
+  "JetDragon": {
+    "index": "202",
+    "indexOrder": 2020,
+    "sortOrder": 292,
+    "elements": [
+      "Dragon"
+    ]
+  },
+  "KingWhale": {
+    "index": "203",
+    "indexOrder": 2030,
+    "sortOrder": 297,
+    "elements": [
+      "Water"
+    ]
+  },
+  "WorldTreeDragon": {
+    "index": "204",
+    "indexOrder": 2040,
+    "sortOrder": 298,
+    "elements": []
+  }
+}

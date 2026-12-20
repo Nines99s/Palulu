@@ -1,22 +1,5 @@
-import type { BreedingChain, BreedingPair, BreedingResult, Pal } from '../types/breeding';
-import type { ChainFavorite, Favorite, FavoriteInput, SinglePairFavorite } from '../types/favorites';
-
-const STORAGE_KEY = 'palu-favorites-v1';
-
-export function loadFavorites(): Favorite[] {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw) as Favorite[];
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
-}
-
-export function saveFavorites(favorites: Favorite[]): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(favorites));
-}
+import type { BreedingChain, BreedingPair, BreedingResult, Pal, ParentConditions } from '../types/breeding';
+import type { ChainFavorite, FavoriteInput, SinglePairFavorite } from '../types/favorites';
 
 export function favoriteId(input: FavoriteInput): string {
   if (input.kind === 'single_pair') {
@@ -35,6 +18,7 @@ export function createSinglePairFavorite(
   result: Pal,
   isUnique: boolean,
   method?: BreedingResult['method'],
+  conditions?: ParentConditions,
 ): FavoriteInput {
   return {
     kind: 'single_pair',
@@ -49,6 +33,9 @@ export function createSinglePairFavorite(
     parentBNameEn: parentB.nameEn,
     isUnique,
     method,
+    ruleId: conditions?.ruleId,
+    sexA: conditions?.sexA,
+    sexB: conditions?.sexB,
   };
 }
 
@@ -71,6 +58,7 @@ export function createChainFavorite(start: Pal, goal: Pal, chain: BreedingChain)
       mateNameZh: step.mate.nameZh,
       childNameZh: step.child.nameZh,
       method: step.method,
+      ruleId: step.ruleId, sexA: step.sexA, sexB: step.sexB,
     })),
   };
 }
@@ -84,5 +72,5 @@ export function formatChainLabel(fav: ChainFavorite): string {
 }
 
 export function favoriteFromPair(pair: BreedingPair, result: Pal, method?: BreedingResult['method']): FavoriteInput {
-  return createSinglePairFavorite(pair.parentA, pair.parentB, result, pair.isUnique, method);
+  return createSinglePairFavorite(pair.parentA, pair.parentB, result, pair.isUnique, method, pair);
 }

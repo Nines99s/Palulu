@@ -1,0 +1,19 @@
+{
+  "dataVersion": "1.0-r2",
+  "baseline": {
+    "commit": "46cde9e32f87d77b47f2b36d47fa8812a732a75a",
+    "breedingSha256": "f743d10f1b188a8140423b68ada3fb6a6c54e489d37c7f8cbb8ae4493ccd733d",
+    "mapSha256": "7685ff6a75579ab1ef54f42b2888b2968738097d09bfc2d0151340a1d33fe98a",
+    "generatedAt": "2026-07-25T12:00:42.102Z",
+    "palCount": 299,
+    "formulaCount": 203,
+    "rules": 287
+  },
+  "hashes": {
+    "breeding-farm-paldb-en.html": "7ea76519e4a504cfea748ddef803b975b909bf1efb0ad7f0efe39b74f9ad2a18",
+    "breeding-farm-paldb.html": "b299c19f432658422d725c12ad8e138495d491af59b34790901f34074f009495",
+    "paldb-work-suitability.json": "4d0c0668a52e4bbc59a36789818f13abf9105228e85e922f7422af399c2f9cbb",
+    "catalog-1.0.json": "63a03c0bc25a3453e21650ba60bfae72503780c4c1526ef930f3dc63e7df3597",
+    "paldb-reviewed.json": "e8a6d75e6d4b827f24902493303b6882a64cabe9a0c0f28c269f04b153d4ff55"
+  }
+}

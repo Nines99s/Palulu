@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { PAL_ELEMENTS, type PalElement } from '../data/palElements';
 
 interface PalElementBadgeProps {
@@ -8,10 +9,12 @@ interface PalElementBadgeProps {
 /** 游戏内属性图标（T_Icon_element），透明底色圆角徽章，无文字 */
 export function PalElementBadge({ element, size = 16 }: PalElementBadgeProps) {
   const meta = PAL_ELEMENTS[element];
+  const [broken, setBroken] = useState(false);
+  if (broken) return <span className="element-text" title={meta.label}>{meta.label}</span>;
   return (
     <span className={`wiki-pal-elem-badge ${meta.className}`} title={meta.label} aria-label={meta.label}>
       <img
-        className="wiki-pal-elem-icon"
+        className="wiki-pal-elem-icon" onError={() => setBroken(true)}
         src={meta.iconUrl}
         alt=""
         width={size}

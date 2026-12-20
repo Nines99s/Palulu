@@ -1,25 +1,17 @@
 /**
- * 从 paldb.cc map_data_cn.js 提取地图标点 → src/data/map-pois.json
+ * 从 paldb.cc map_data_cn.js 提取地图标点 → .tmp/map-candidate.json
  * 运行: node scripts/generate-map-pois.mjs
  */
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import vm from 'node:vm';
+import { parseFixedDungeon } from './lib/map-input.mjs';
+import { gameToWorld, markerKey, worldToMapPixel } from '../src/lib/mapProject.ts';
+import assert from 'node:assert/strict';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const OUT_PATH = join(__dirname, '..', 'src', 'data', 'map-pois.json');
+const OUT_PATH = join(__dirname, '..', '.tmp', 'map-candidate.json');
 const MAP_DATA_URL = 'https://paldb.cc/js/map_data_cn.js';
-
-const MAP_TEXTURE_SIZE = 8192;
-const MAIN_MAP_BOUNDS = {
-  min: { x: -1_099_400, y: -724_400 },
-  max: { x: 349_400, y: 724_400 },
-};
-
-const GAME_COORD_TRANSLATION_X = 123_930;
-const GAME_COORD_TRANSLATION_Y = 157_935;
-const GAME_COORD_SCALE = 459;
 
 const EFFIGY_TYPES = new Set([
   'Lifmunk Effigy',
@@ -68,43 +60,24 @@ const FRUIT_SPAWN_LABELS = {
   Fruits_SkyIsland_1: '技能果树（天坠岛）',
 };
 
-function worldToMapPixel(worldX, worldY) {
-  const { min, max } = MAIN_MAP_BOUNDS;
-  if (worldX < min.x || worldX > max.x || worldY < min.y || worldY > max.y) return null;
-  const cm = (max.x - min.x) / MAP_TEXTURE_SIZE;
-  const px = (worldY - min.y) / cm;
-  const pyUp = (worldX - min.x) / cm;
-  return {
-    mapX: Math.round((px / MAP_TEXTURE_SIZE) * 16384 * 100) / 100,
-    mapY: Math.round((1 - pyUp / MAP_TEXTURE_SIZE) * 16384 * 100) / 100,
-  };
-}
-
-function gameToWorld(gameX, gameY) {
-  return {
-    worldX: gameY * GAME_COORD_SCALE - GAME_COORD_TRANSLATION_X,
-    worldY: gameX * GAME_COORD_SCALE + GAME_COORD_TRANSLATION_Y,
-  };
-}
-
 function pushMarker(markers, marker, counters) {
+  marker.id = markerKey(marker);
   markers.push(marker);
   counters[marker.category] = (counters[marker.category] ?? 0) + 1;
 }
 
-async function main() {
+async function fetchMap() {
   console.log(`Fetching ${MAP_DATA_URL} ...`);
   const res = await fetch(MAP_DATA_URL, {
     headers: { 'User-Agent': 'Palulu/1.0 (map-poi generator)' },
     signal: AbortSignal.timeout(60000),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const js = await res.text();
+  return res.text();
+}
 
-  const ctx = {};
-  vm.runInNewContext(js, ctx);
-  const fixedDungeon = ctx.fixedDungeon;
-  if (!Array.isArray(fixedDungeon)) throw new Error('fixedDungeon not found');
+async function main() {
+  const fixedDungeon = parseFixedDungeon(process.argv[2] ? readFileSync(process.argv[2], 'utf8') : await fetchMap());
 
   const markers = [];
   const counters = {};
@@ -116,7 +89,8 @@ async function main() {
     else if (EFFIGY_TYPES.has(entry.type) || /Effigy$/.test(entry.type ?? '')) category = 'effigy';
     else if (entry.type === 'Fruit Tree') category = 'skill_fruit';
 
-    if (!category || !entry.pos) continue;
+    if (!category) continue;
+    assert(Number.isFinite(entry.pos?.X) && Number.isFinite(entry.pos?.Y), 'Missing position: ' + entry.type);
 
     const worldX = entry.pos.X;
     const worldY = entry.pos.Y;
@@ -135,21 +109,21 @@ async function main() {
     pushMarker(
       markers,
       {
-        id: `${category}-${counters[category] ?? 0}`,
         category,
         label,
         type: entry.type,
         worldX,
         worldY,
-        mapX: pixel.mapX,
-        mapY: pixel.mapY,
+        mapX: Math.round(pixel.x * 100) / 100,
+        mapY: Math.round(pixel.y * 100) / 100,
       },
       counters,
     );
   }
 
   for (const entry of fixedDungeon) {
-    if (entry.type !== 'Enemy Camp' || !entry.ipos) continue;
+    if (entry.type !== 'Enemy Camp') continue;
+    assert(Number.isFinite(entry.ipos?.X) && Number.isFinite(entry.ipos?.Y), 'Missing camp position');
 
     const { worldX, worldY } = gameToWorld(entry.ipos.X, entry.ipos.Y);
     const pixel = worldToMapPixel(worldX, worldY);
@@ -162,14 +136,13 @@ async function main() {
     pushMarker(
       markers,
       {
-        id: `enemy_camp-${counters.enemy_camp ?? 0}`,
         category: 'enemy_camp',
         label: ENEMY_CAMP_ITEM_LABELS[itemKey] ?? '敌人据点',
         type: itemKey,
         worldX,
         worldY,
-        mapX: pixel.mapX,
-        mapY: pixel.mapY,
+        mapX: Math.round(pixel.x * 100) / 100,
+        mapY: Math.round(pixel.y * 100) / 100,
       },
       counters,
     );
@@ -190,6 +163,20 @@ async function main() {
     markers,
   };
 
+  const ids = new Set(markers.map((p) => p.id));
+  assert.equal(ids.size, markers.length, 'Duplicate map identity');
+  for (const category of ['effigy', 'enemy_camp', 'skill_fruit', 'journal']) assert(counters[category], category);
+  const legacy = JSON.parse(readFileSync(join(__dirname, '../src/data/map-legacy.json')));
+  const previousIds = new Set(Object.values(legacy));
+  const migration = Object.entries(legacy).map(([oldId, id]) => ({
+    oldId, id, status: ids.has(id) ? 'matched' : 'review',
+  }));
+  const added = [...ids].filter((id) => !previousIds.has(id));
+  const review = migration.filter((item) => item.status === 'review').length;
+  mkdirSync(dirname(OUT_PATH), { recursive: true });
+  writeFileSync(join(dirname(OUT_PATH), 'map-migration.json'),
+    JSON.stringify({ matched: migration.length - review, review, added, migration }, null, 2));
+  console.log('Old IDs:', migration.length, 'need review:', review, 'new:', added.length);
   writeFileSync(OUT_PATH, JSON.stringify(output, null, 2), 'utf-8');
   console.log(`Wrote ${markers.length} markers → ${OUT_PATH}`);
   console.log(

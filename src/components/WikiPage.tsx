@@ -26,7 +26,7 @@ import {
 } from '../data/breedingGuide';
 import breedingData from '../data/breeding-data.json';
 import type { BreedingData, BossPalDrop, Pal, PalDrop } from '../types/breeding';
-import { buildPalSearchIndex } from '../lib/palSearch';
+import type { PalSearchEntry } from '../lib/palSearch';
 import { filterAndSortWorkPals, type WorkDexSort } from '../lib/workPalDex';
 import {
   getActiveWorkEntries,
@@ -187,9 +187,11 @@ function ActiveSkillsPanel() {
 
 function WorkTypeIcon({ type, size = 16 }: { type: WorkType; size?: number }) {
   const meta = WORK_TYPES[type];
+  const [broken, setBroken] = useState(false);
+  if (broken) return <span aria-hidden="true">{meta.label[0]}</span>;
   return (
     <img
-      className="wiki-work-icon"
+      className="wiki-work-icon" onError={() => setBroken(true)}
       src={meta.iconUrl}
       alt=""
       width={size}
@@ -356,7 +358,7 @@ function WorkPalRow({
           <div className="wiki-work-row-title">
             <span className="wiki-work-index">#{pal.index}</span>
             <h4>{pal.nameZh}</h4>
-            <PalElementBadges elements={pal.elements} />
+            {pal.elements?.length ? <PalElementBadges elements={pal.elements} /> : <span className="wiki-muted">属性待核实</span>}
           </div>
           <p className="wiki-work-row-en">{pal.nameEn}</p>
         </div>
@@ -373,7 +375,7 @@ function WorkPalRow({
       </div>
       <div className="wiki-work-row-abilities">
         {activeWorks.length === 0 ? (
-          <span className="wiki-work-none">无工作适性</span>
+          <span className="wiki-work-none">{pal.workStatus === 'unknown' ? '适性待核实' : '无工作适性'}</span>
         ) : (
           activeWorks.map(({ type, level }) => (
             <WorkLevelBadge
@@ -391,13 +393,13 @@ function WorkPalRow({
   );
 }
 
-function WorkPalDexPanel() {
+function WorkPalDexPanel({ searchIndex }: { searchIndex: PalSearchEntry[] }) {
   const data = breedingData as BreedingData;
   const [query, setQuery] = useState('');
   const [workFilter, setWorkFilter] = useState<WorkType | 'all'>('all');
   const [sort, setSort] = useState<WorkDexSort>('index');
 
-  const searchIndex = useMemo(() => buildPalSearchIndex(data.pals), [data.pals]);
+
 
   const filtered = useMemo(
     () => filterAndSortWorkPals(searchIndex, query, workFilter, sort),
@@ -424,7 +426,7 @@ function WorkPalDexPanel() {
           每只帕鲁名称旁标注<strong>属性图标</strong>（1.0 游戏内图标，悬停可看属性名），支持双属性，可按「火」「龙属性」等关键词搜索。
         </p>
         <p className="wiki-muted">
-          数据来源 paldb.cc（1.0 正式版），含伙伴技能加成后的适性等级。牧场适性会标注产出物品；
+          工作等级取自 PalDB 分类表的 Level 列，不含四星列。当前有 {data.pals.filter((p) => p.workStatus === 'unknown').length} 种适性待核实。掉落沿用历史记录，尚未逐项实测。牧场适性会标注产出物品；
           <strong>击败、捕获、肢解</strong>共用同一张掉落表（Possible Drops），图鉴中标注为「击败/肢解掉落」。
           捕获后再用切肉刀或肢解传送带可<strong>再 roll 一次</strong>相同表。1.0 已移除「采油」适性，原油请使用
           <strong>原油提炼机</strong>（需帕鲁发电）；部分帕鲁可在牧场产出<strong>优质帕鲁油</strong>（如趴趴鲶）。
@@ -654,45 +656,50 @@ function BuildRecommendationCard({ build }: { build: BuildRecommendation }) {
 }
 
 function BreedingGuidePanel() {
+  const { meta, pals, uniqueBreeds } = breedingData;
+  const special = new Set(uniqueBreeds.map((rule) => rule.child));
+  const sameOnly = pals.filter((p) => p.canParent && !p.formulaEligible && !special.has(p.devName));
+  const excluded = pals.filter((p) => !p.canParent);
   return (
     <div className="wiki-panel">
       <div className="wiki-intro card">
         <h2>配种机制速查</h2>
         <p>
-          Palulu 配种查询基于 Palworld 1.0 正式版数据。以下为游戏内标准规则摘要，详细组合请使用「配种查询」功能。
+          Palworld {meta.version} · 数据包 <strong>{meta.dataVersion}</strong> · 来源采集日期 {meta.generatedAt}
         </p>
+        <p>
+          {meta.palCount} 种图鉴记录中，{meta.breedableCount} 种可作为亲本。普通公式覆盖 {meta.formulaEligibleCount} 种子代，
+          另有 {meta.uniqueBreedCount} 条跨物种特殊配方（含性别条件）。
+        </p>
+        <details>
+          <summary>查看数据来源与适用范围</summary>
+          <ul className="wiki-list">
+            {meta.sources.map((source) => <li key={source}>{source}</li>)}
+          </ul>
+          <p>已隔离 {meta.excludedRules.length} 条特殊表记录。{excluded.map((p) => p.nameZh).join('、')} 仅供百科查询。</p>
+          <p>公开资料与计算器样本不能替代游戏内实测。查询不模拟随机变异和特殊头目形态，其他游戏版本可能不同。</p>
+        </details>
       </div>
 
       <section className="wiki-article card">
-        <h3>1.0 特殊配种变更</h3>
-        <p>
-          1.0 正式版<strong>移除了大量旧版跨物种 Boss 融合</strong>。以下塔 Boss 现<strong>仅能同种自交</strong>（需先捕获一只）：
-        </p>
-        <ul className="wiki-list">
-          <li>百合女王、暴电熊、荷鲁斯、波鲁杰克斯、异构格里芬</li>
-          <li>唤冬兽、唤夜兽、空涡龙、圣光骑士、混沌骑士</li>
-        </ul>
-        <p>
-          仍保留的特殊配种主要为<strong>亚种变体</strong>及 1.0 新帕鲁组合；完整列表以 paldb.cc Breed Unique 1.0 为准。
-          配种力（CombiRank）来自 paldex 解包，与 paldb 表格中的数值列不同。
-        </p>
-        <p className="wiki-muted">
-          旧版捷径如「叶胖达+花丽娜→百合女王」「企丸王+火绒狐→阿努比斯」在 1.0 中已失效。获取百合女王需同种自交或捕获塔 Boss。
-        </p>
+        <h3>同种配种</h3>
+        <details>
+          <summary>在当前规则中，仅有同种配方的帕鲁（{sameOnly.length} 种）</summary>
+          <p>{sameOnly.map((p) => p.nameZh).join('、')}</p>
+        </details>
       </section>
 
       <section className="wiki-article card">
-        <h3>标准配种公式（1.0）</h3>
+        <h3>标准配种公式（{meta.version}）</h3>
         <div className="wiki-formula-box">
           <code>子代强度 = ⌊(父 A 强度 + 父 B 强度 + 1) ÷ 2⌋</code>
         </div>
         <p>
-          游戏内称为 CombiRank（配种强度值，来自 paldex 解包 combi_rank）。系统在<strong>可作为公式子代</strong>的帕鲁中，选取 CombiRank 与计算结果<strong>距离最小</strong>的帕鲁；距离相同时按 paldb 配种表顺序（sortOrder）决胜。跨物种 special combo 的子代（如百合女王）不参与公式池。
+          配种力取自 PalDB CombiRank。普通公式在候选池中选距离最近者，同距时按锁定优先级决胜。变异标记独立于公式资格。
         </p>
         <p>
-          <strong>重要：</strong>约 155 种帕鲁（百合女王、空涡龙、传说帕鲁等）<strong>不能</strong>
-          通过标准公式产出，只能通过<strong>特殊配种</strong>或<strong>同种配种</strong>获得。1.0 中
-          <strong>叶胖达 + 花丽娜</strong> 不再产出百合女王；需<strong>百合女王 + 百合女王</strong>同种繁殖。
+          当前可配种物种中有 {meta.breedableCount - meta.formulaEligibleCount} 种无法通过标准公式产出。
+          可在配种查询中反查特殊配方或选择同种配种。
         </p>
       </section>
 
@@ -700,10 +707,10 @@ function BreedingGuidePanel() {
         <h3>计算优先级</h3>
         <ol className="wiki-ordered-list">
           <li>
-            <strong>特殊配种</strong> — 特定父母组合固定产出（如佩克龙 + 伏特喵 → 派克龙），父母顺序无关
+            <strong>特殊配种</strong> — 特定父母组合固定产出（如佩克龙 + 伏特喵 → 派克龙），通常无需区分顺序，暗巫猫与焰巫狐需核对性别
           </li>
           <li>
-            <strong>同种配种</strong> — 部分帕鲁两只相同可产出自身（如 Frostallion × Frostallion）
+            <strong>同种配种</strong> — 当前收录的可配种物种同种配对产出自身（如 Frostallion × Frostallion）
           </li>
           <li>
             <strong>标准公式</strong> — 按 CombiRank 就近匹配
@@ -792,7 +799,7 @@ function BreedingGuidePanel() {
   );
 }
 
-export function WikiPage() {
+export function WikiPage({ searchIndex }: { searchIndex: PalSearchEntry[] }) {
   const [topic, setTopic] = useState<WikiTopicId>('workDex');
 
   return (
@@ -813,7 +820,7 @@ export function WikiPage() {
 
       {topic === 'passives' && <PassivesPanel />}
       {topic === 'activeSkills' && <ActiveSkillsPanel />}
-      {topic === 'workDex' && <WorkPalDexPanel />}
+      {topic === 'workDex' && <WorkPalDexPanel searchIndex={searchIndex} />}
       {topic === 'breeding' && <BreedingGuidePanel />}
     </div>
   );

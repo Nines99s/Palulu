@@ -198,6 +198,7 @@ function stepToPair(step: BreedingStep): BreedingPair {
     parentA: step.lineage,
     parentB: step.mate,
     isUnique: step.method === 'unique',
+    sexA: step.sexA, sexB: step.sexB, ruleId: step.ruleId,
   };
 }
 
@@ -242,25 +243,15 @@ export function chainToTree(chain: BreedingChain): BreedingTreeNode {
 export function replaceMateKeepingLineage(
   root: BreedingTreeNode,
   nodeId: string,
-  mate: Pal,
-  isUnique: boolean,
+  pair: BreedingPair,
 ): BreedingTreeNode {
   return updateTreeNode(root, nodeId, (node) => {
-    if (!node.parentLeft) {
-      return applyPairToNode(node, {
-        parentA: node.pal,
-        parentB: mate,
-        isUnique,
-      });
-    }
+    if (!node.parentLeft) return applyPairToNode(node, pair);
+    if (node.parentLeft.pal.devName !== pair.parentA.devName) return node;
     return {
       ...node,
-      selectedPair: {
-        parentA: node.parentLeft.pal,
-        parentB: mate,
-        isUnique,
-      },
-      parentRight: createLeafNode(mate, false, 'mate'),
+      selectedPair: pair,
+      parentRight: createLeafNode(pair.parentB, false, 'mate'),
     };
   });
 }

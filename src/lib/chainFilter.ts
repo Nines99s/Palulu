@@ -32,40 +32,11 @@ export function analyzeChainOwnership(
     missingMates,
     ownedMates,
     allMatesOwned: missingMates.length === 0,
-    usesOwnedMaterials: ownedMates.length > 0,
+    usesOwnedMaterials: ownedMates.some((mate) => mate.devName !== startDevName && ownedDevNames.has(mate.devName)),
   };
 }
 
 export interface FilteredChain {
   chain: BreedingChain;
   ownership: ChainOwnershipInfo;
-}
-
-export function filterChainsByOwnership(
-  chains: BreedingChain[],
-  ownedDevNames: Set<string>,
-  startDevName: string,
-  filter: ChainOwnershipFilter,
-): FilteredChain[] {
-  const result = chains.map((chain) => ({
-    chain,
-    ownership: analyzeChainOwnership(chain, ownedDevNames, startDevName),
-  }));
-
-  const filtered =
-    filter === 'fully_owned'
-      ? result.filter((item) => item.ownership.allMatesOwned)
-      : filter === 'uses_owned'
-        ? result.filter((item) => item.ownership.usesOwnedMaterials)
-        : result;
-
-  return filtered.sort((a, b) => {
-    if (filter === 'uses_owned') {
-      const ownedDiff = b.ownership.ownedMates.length - a.ownership.ownedMates.length;
-      if (ownedDiff !== 0) return ownedDiff;
-    }
-    const missingDiff = a.ownership.missingMates.length - b.ownership.missingMates.length;
-    if (missingDiff !== 0) return missingDiff;
-    return a.chain.length - b.chain.length;
-  });
 }

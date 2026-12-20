@@ -1,12 +1,15 @@
-import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import rawPoiData from '../data/map-pois.json';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useFavoritesContext } from '../context/FavoritesContext';
+import type { BreedingContext } from '../lib/breeding';
+import { BackupPanel } from './BackupPanel';
+import { worldToGameCoords, gameToWorld, worldToMapPixel } from '../lib/mapProject';
 import type { MapFitInset } from '../components/PalworldMap';
-import type { MapPoiData, MapPoiMarker } from '../types/map';
+import type { MapPoiMarker } from '../types/map';
 import { EFFIGY_GROUP, ENEMY_CAMP_FILTER, JOURNAL_FILTER, SKILL_FRUIT_FILTER } from '../types/map';
-import { loadCollectedMarkerIds, saveCollectedMarkerIds } from '../lib/mapCollected';
+import { poiData } from '../lib/mapCollected';
 import { PalworldMap } from './PalworldMap';
 
-const poiData = rawPoiData as MapPoiData;
+
 
 function measureViewportObstruction(stage: HTMLElement): MapFitInset {
   const viewport = stage.querySelector('.palworld-map-viewport');
@@ -64,7 +67,7 @@ function isMarkerVisible(
   return false;
 }
 
-export function MapPage() {
+export function MapPage({ ctx }: { ctx: BreedingContext }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [effigyExpanded, setEffigyExpanded] = useState(true);
@@ -76,17 +79,20 @@ export function MapPage() {
   const [skillFruitEnabled, setSkillFruitEnabled] = useState(true);
   const [enemyCampEnabled, setEnemyCampEnabled] = useState(true);
   const [fitInset, setFitInset] = useState<MapFitInset>({ left: 0 });
-  const [collectedIds, setCollectedIds] = useState(() => loadCollectedMarkerIds());
+  const { collectedIds, toggleMarkerCollected, error } = useFavoritesContext();
+  const [target, setTarget] = useState<{ x: number; y: number; label: string }>();
+  const [invalid, setInvalid] = useState(false);
+  const [limit, setLimit] = useState(30);
+  const [search, setSearch] = useState('');
+  const [missingOnly, setMissingOnly] = useState(false);
 
-  const toggleMarkerCollected = useCallback((markerId: string) => {
-    setCollectedIds((prev) => {
-      const next = new Set(prev);
-      if (next.has(markerId)) next.delete(markerId);
-      else next.add(markerId);
-      saveCollectedMarkerIds(next);
-      return next;
-    });
-  }, []);
+  function jump(worldX: number, worldY: number) {
+    const point = worldToMapPixel(worldX, worldY);
+    setInvalid(!point);
+    if (!point) return;
+    const game = worldToGameCoords(worldX, worldY);
+    setTarget({ ...point, label: game.x + ', ' + game.y });
+  }
 
   useLayoutEffect(() => {
     const stage = stageRef.current;
@@ -139,15 +145,46 @@ export function MapPage() {
     });
   };
 
+  const matches = visibleMarkers.filter((m) =>
+    (!missingOnly || !collectedIds.has(m.id)) && m.label.includes(search.trim()));
+
   const sidebarPanel = (
     <div className={`map-sidebar-panel${sidebarOpen ? ' is-open' : ''}`}>
       <aside className="map-sidebar" aria-label="地图标记筛选" aria-hidden={!sidebarOpen}>
         <div className="map-sidebar-scroll">
         <div className="map-sidebar-head">
           <h2 className="map-sidebar-title">地图标记</h2>
-          <p className="map-sidebar-desc">勾选要在地图上显示的类型</p>
+          <p className="map-sidebar-desc">已获取 {collectedIds.size} / {poiData.markers.length} · 当前显示 {visibleMarkers.length}</p>
         </div>
 
+        <BackupPanel ctx={ctx} />
+        <form className="coord-jump" onSubmit={(event) => {
+          event.preventDefault();
+          const form = new FormData(event.currentTarget);
+          const { worldX, worldY } = gameToWorld(Number(form.get('x')), Number(form.get('y')));
+          jump(worldX, worldY);
+        }}>
+          <input required type="number" name="x" placeholder="游戏 X" aria-label="游戏 X" />
+          <input required type="number" name="y" placeholder="游戏 Y" aria-label="游戏 Y" />
+          <button>定位</button>
+        </form>
+        {invalid && <p className="review-note" role="alert">坐标超出主岛范围</p>}
+        <details className="poi-list">
+          <summary>点位列表 · {matches.length}</summary>
+          <input type="search" placeholder="筛选名称" value={search} onChange={(e) => setSearch(e.target.value)} />
+          <label><input type="checkbox" checked={missingOnly} onChange={(e) => setMissingOnly(e.target.checked)} /> 仅未获取</label>
+          {matches.slice(0, limit).map((marker) => {
+            const coords = worldToGameCoords(marker.worldX, marker.worldY);
+            return <div className="poi-row" key={marker.id}>
+              <input type="checkbox" aria-label={'已获取 ' + marker.label + ' ' + coords.x + ',' + coords.y}
+                checked={collectedIds.has(marker.id)} onChange={() => toggleMarkerCollected(marker.id)} />
+              <button type="button" onClick={() => jump(marker.worldX, marker.worldY)}>
+                {marker.label} <small>{coords.x}, {coords.y}</small>
+              </button>
+            </div>;
+          })}
+          {limit < matches.length && <button onClick={() => setLimit(limit + 30)}>显示更多</button>}
+        </details>
         <div className="map-filter-group">
           <div className="map-filter-group-head">
             <button
@@ -345,11 +382,13 @@ export function MapPage() {
 
   return (
     <div className="map-page">
+      {error && <div className="profile-error" role="alert">{error}</div>}
       <div className="map-stage" ref={stageRef}>
         <PalworldMap
           className="map-page-widget"
           fitMode="height"
           fitInset={fitInset}
+          target={target}
           markers={visibleMarkers}
           collectedMarkerIds={collectedIds}
           onToggleMarkerCollected={toggleMarkerCollected}

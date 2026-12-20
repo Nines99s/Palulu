@@ -1,173 +1,95 @@
-/**
- * 从 paldb.cc 抓取帕鲁工作适性（1.0）与牧场产出，写入 scripts/sources/paldb-work-suitability.json
- * 运行: node scripts/fetch-work-suitability.mjs [--all]
- */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+// Fetch only into a review candidate. Offline replay accepts a directory of raw responses.
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { setTimeout as delay } from 'node:timers/promises';
+import { resolve } from 'node:path';
+import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
+import { parseProbe, parseWorkTable, workPages } from './lib/paldb-tables.mjs';
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const OUT = join(__dirname, 'sources', 'paldb-work-suitability.json');
-const BREEDING = join(__dirname, '..', 'src', 'data', 'breeding-data.json');
-
-import { parseButcherDropsFromHtml, normalizeButcherDropFields } from './fetch-butcher-drops.mjs';
-import { parseElementsFromHtml } from './fetch-pal-elements.mjs';
-
-const PALDB_WORK_HREF = {
-  Kindling: 'emit_flame',
-  Watering: 'watering',
-  Planting: 'seeding',
-  Generating_Electricity: 'generate_electricity',
-  Handiwork: 'handcraft',
-  Gathering: 'collection',
-  Logging: 'deforest',
-  Mining: 'mining',
-  Oil_Extraction: 'oil_extraction',
-  Medicine_Production: 'product_medicine',
-  Cooling: 'cool',
-  Transporting: 'transport',
-  Farming: 'monster_farm',
-};
-
-const EMPTY = {
-  emit_flame: 0,
-  watering: 0,
-  seeding: 0,
-  generate_electricity: 0,
-  handcraft: 0,
-  collection: 0,
-  deforest: 0,
-  mining: 0,
-  oil_extraction: 0,
-  product_medicine: 0,
-  cool: 0,
-  transport: 0,
-  monster_farm: 0,
-};
-
-function parseWorkFromHtml(html) {
-  const work = { ...EMPTY };
-  const section = html.match(/工作适应性[\s\S]*?进食量/);
-  if (!section) return work;
-
-  const rowRe =
-    /<a href="(Kindling|Watering|Planting|Generating_Electricity|Handiwork|Gathering|Logging|Mining|Oil_Extraction|Medicine_Production|Cooling|Transporting|Farming)">[\s\S]*?Lv<\/span>(?:<span class="Status_Up">)?(\d+)/g;
-  let m;
-  while ((m = rowRe.exec(section[0])) !== null) {
-    const key = PALDB_WORK_HREF[m[1]];
-    if (key) work[key] = Number(m[2]);
-  }
-  return work;
-}
-
-function parseFarmDropsFromHtml(html) {
-  const section = html.match(/伙伴技能[\s\S]*?工作适应性/);
-  if (!section) return [];
-
-  const text = section[0];
-  if (!/MonsterFarm|家畜牧场|href="Ranch"/.test(text)) return [];
-
-  const drops = [];
-  const seen = new Set();
-  const itemRe = /Status_Keyword"><a class="itemname"[^>]*>([^<]+)<\/a><\/span>/g;
-  let m;
-  while ((m = itemRe.exec(text)) !== null) {
-    const name = m[1].trim();
-    if (name && !seen.has(name)) {
-      seen.add(name);
-      drops.push(name);
+const raw = process.argv[2];
+const catalog = JSON.parse(readFileSync(new URL('sources/catalog-1.0.json', import.meta.url)));
+const references = {};
+const archive = resolve('.tmp', 'responses', new Date().toISOString().replaceAll(':', '-'));
+if (!raw) mkdirSync(archive, { recursive: true });
+async function request(url) {
+  for (let attempt = 0; ; attempt++) {
+    let response;
+    try {
+      response = await fetch(url, { signal: AbortSignal.timeout(30000) });
+      if (response.ok) return await response.text();
+      throw new Error(url + ' HTTP ' + response.status);
+    } catch (error) {
+      if (attempt >= 2 || (response && response.status < 500 && response.status !== 429)) throw error;
+      await delay(1500 * (2 ** attempt));
     }
   }
-  return drops;
 }
-
-function normalizeEntry(raw) {
-  if (!raw) return null;
-  const { normalButcherDrops, bossButcherDrops } = normalizeButcherDropFields(raw);
-  if (raw.workSuitability) {
-    return {
-      workSuitability: { ...EMPTY, ...raw.workSuitability },
-      farmDrops: raw.farmDrops ?? [],
-      normalButcherDrops,
-      bossButcherDrops,
-      elements: raw.elements?.length ? raw.elements : undefined,
-    };
+async function obtain(path, file) {
+  const url = 'https://paldb.cc/' + path;
+  let body;
+  if (raw) body = readFileSync(resolve(raw, file), 'utf8');
+  else {
+    body = await request(url);
+    writeFileSync(resolve(archive, file), body, { flag: 'wx' });
+    await delay(500);
   }
-  return {
-    workSuitability: { ...EMPTY, ...raw },
-    farmDrops: [],
-    normalButcherDrops,
-    bossButcherDrops,
-    elements: undefined,
-  };
+  references[url] = createHash('sha256').update(body).digest('hex');
+  return body;
 }
 
-async function fetchPalMeta(href) {
-  const url = `https://paldb.cc/cn/${href}`;
-  const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  const html = await res.text();
-  return {
-    workSuitability: parseWorkFromHtml(html),
-    farmDrops: parseFarmDropsFromHtml(html),
-    ...parseButcherDropsFromHtml(html),
-    elements: parseElementsFromHtml(html),
-  };
+const input = JSON.parse(await obtain('json/iv_cn.json', 'iv_cn.json'));
+const ignored = [];
+const ids = new Set();
+for (const { Code, IgnoreCombi } of input) {
+  assert(Code && !ids.has(Code) && typeof IgnoreCombi === 'boolean', 'Invalid calculator species ' + Code);
+  ids.add(Code);
+  if (IgnoreCombi && catalog[Code]) ignored.push(Code);
 }
-
-async function mapConcurrent(items, fn, concurrency = 4) {
-  const results = new Array(items.length);
-  let cursor = 0;
-  async function worker() {
-    while (cursor < items.length) {
-      const i = cursor++;
-      results[i] = await fn(items[i], i);
-    }
+for (const dev of Object.keys(catalog)) assert(ids.has(dev), 'Missing calculator ID ' + dev);
+const outsideCatalog = [...ids].filter((id) => !catalog[id]);
+assert.deepEqual(outsideCatalog, ['ChickenPal_Gold'], 'Review changes to the 1.0 catalog');
+const work = {};
+for (const [page, field] of Object.entries(workPages)) {
+  const html = await obtain('cn/' + page, page + '.html');
+  assert(html.includes('href="version">v1.0.5<'), 'Review version before importing ' + page);
+  const levels = parseWorkTable(html, page);
+  for (const id of Object.keys(levels)) {
+    assert(ids.has(id), 'Unresolved work ID ' + id);
+    if (!catalog[id]) delete levels[id];
   }
-  await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
-  return results;
+  work[field] = levels;
 }
 
-async function main() {
-  const forceAll = process.argv.includes('--all');
-  const breeding = JSON.parse(readFileSync(BREEDING, 'utf8'));
-
-  let cached = {};
-  if (existsSync(OUT)) {
-    cached = JSON.parse(readFileSync(OUT, 'utf8'));
-  }
-
-  const targets = breeding.pals.filter((pal) => {
-    if (forceAll) return true;
-    const entry = normalizeEntry(cached[pal.devName]);
-    if (!entry) return true;
-    return Object.values(entry.workSuitability).every((v) => v === 0) && entry.farmDrops.length === 0;
+const probes = {};
+const parents = ['DomeArmorDragon', 'BlueSkyDragon', 'YakushimaMonster001', 'ChickenPal',
+  'SheepBall', 'DrillGame', 'DarkFlameFox', 'JetDragon', 'BlackPuppy_Ice', 'WingGolem', 'CatMage', 'FoxMage'];
+const excluded = ['KingWhale', 'WorldTreeDragon'];
+const mates = Object.keys(catalog).filter((id) => !excluded.includes(id));
+for (const parent of parents) {
+  const html = await obtain('cn/api/pal_breed_2a?parent2a=' + parent, 'pairs-' + parent);
+  const rows = parseProbe(html, parent);
+  assert.equal(rows.size, mates.length + outsideCatalog.length);
+  probes[parent] = mates.map((mate) => {
+    const child = rows.get(mate);
+    assert(child && mates.includes(child), 'Unresolved probe ' + parent + '/' + mate);
+    return child;
   });
-
-  console.log(`Fetching ${targets.length}/${breeding.pals.length} pals from paldb.cc (1.0)...`);
-
-  await mapConcurrent(
-    targets,
-    async (pal) => {
-      const href = pal.nameEn.replace(/\s+/g, '_');
-      try {
-        const meta = await fetchPalMeta(href);
-        cached[pal.devName] = meta;
-        const farmHint = meta.farmDrops.length ? ` · 牧场:${meta.farmDrops.join('、')}` : '';
-        console.log(`  ✓ ${pal.nameZh}${farmHint}`);
-      } catch (err) {
-        console.warn(`  ✗ ${pal.nameZh}: ${err.message}`);
-      }
-      await new Promise((r) => setTimeout(r, 60));
-    },
-    4,
-  );
-
-  writeFileSync(OUT, JSON.stringify(cached, null, 2), 'utf8');
-  console.log(`Saved ${Object.keys(cached).length} entries to ${OUT}`);
 }
-
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const stamp = resolve(raw || archive, 'retrieved.txt');
+if (!raw) writeFileSync(stamp, new Date().toISOString().slice(0, 10), { flag: 'wx' });
+if (!existsSync(stamp)) {
+  throw new Error('Missing retrieved.txt in raw response directory. Supply the original UTC capture date (YYYY-MM-DD).');
+}
+const candidate = {
+  reviewedScope: 'Palulu 1.0', retrieved: readFileSync(stamp, 'utf8').trim(),
+  outsideCatalog, excluded, ignored, work, mates, probes, references,
+};
+if (process.argv[3] === '--verify') {
+  const saved = JSON.parse(readFileSync('.tmp/paldb-candidate.json'));
+  assert.deepEqual(candidate, saved, 'Candidate differs from raw inputs');
+} else {
+  mkdirSync('.tmp', { recursive: true });
+  writeFileSync('.tmp/paldb-candidate.json', JSON.stringify(candidate, null, 2) + '\n');
+  if (!raw) console.log('Raw inputs:', archive);
+  console.log('Candidate saved. Run npm run data:diff to review.');
+}

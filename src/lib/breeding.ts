@@ -1,10 +1,12 @@
+import { findBreedingChains, type ChainOptions, type ChainResult } from './chainPlanner';
+export { findBreedingChains } from './chainPlanner';
 import type {
-  BreedingChain,
   BreedingData,
   BreedingPair,
   BreedingResult,
-  BreedingStep,
   Pal,
+  Sex,
+  ParentConditions,
   UnifiedQueryResult,
   UniqueBreed,
 } from '../types/breeding';
@@ -25,33 +27,6 @@ function makeUniqueKey(a: string, b: string): string {
   return [a, b].sort().join('+');
 }
 
-function buildUniqueMap(uniqueBreeds: UniqueBreed[]): Map<string, UniqueBreed> {
-  const map = new Map<string, UniqueBreed>();
-  for (const combo of uniqueBreeds) {
-    if (combo.type === 'same_species') continue;
-    map.set(makeUniqueKey(combo.parentA, combo.parentB), combo);
-  }
-  return map;
-}
-
-function buildChildToParentsMap(uniqueBreeds: UniqueBreed[]): Map<string, UniqueBreed[]> {
-  const map = new Map<string, UniqueBreed[]>();
-  for (const combo of uniqueBreeds) {
-    const list = map.get(combo.child) ?? [];
-    list.push(combo);
-    map.set(combo.child, list);
-  }
-  return map;
-}
-
-function buildSameSpeciesSet(uniqueBreeds: UniqueBreed[]): Set<string> {
-  const set = new Set<string>();
-  for (const combo of uniqueBreeds) {
-    if (combo.type === 'same_species') set.add(combo.child);
-  }
-  return set;
-}
-
 export function findChildByRank(targetRank: number, formulaPals: Pal[]): Pal | null {
   let best: Pal | null = null;
   let bestDistance = Infinity;
@@ -70,134 +45,98 @@ export function findChildByRank(targetRank: number, formulaPals: Pal[]): Pal | n
   return best;
 }
 
-export function breedParents(
-  parentA: Pal,
-  parentB: Pal,
-  data: BreedingData,
-  uniqueMap: Map<string, UniqueBreed>,
-  formulaPals: Pal[],
-  sameSpeciesSet: Set<string>,
-): BreedingResult | null {
-  const uniqueKey = makeUniqueKey(parentA.devName, parentB.devName);
-  const unique = uniqueMap.get(uniqueKey);
-  if (unique) {
-    const child = data.pals.find((p) => p.devName === unique.child);
-    if (child) return { child, method: 'unique' };
-  }
-
-  if (parentA.devName === parentB.devName) {
-    if (sameSpeciesSet.has(parentA.devName)) return { child: parentA, method: 'same_species' };
-    if (
-      parentA.formulaEligible !== false &&
-      parentA.canBeChild &&
-      isValidBreedingPower(parentA.combiRank)
-    ) {
-      return { child: parentA, method: 'formula', childRank: parentA.combiRank };
-    }
-    return null;
-  }
-
-  if (
-    !isValidBreedingPower(parentA.combiRank) ||
-    !isValidBreedingPower(parentB.combiRank)
-  ) {
-    return null;
-  }
-
-  const childRank = calcChildRank(parentA.combiRank, parentB.combiRank);
-  const child = findChildByRank(childRank, formulaPals);
-  if (!child) return null;
-
-  return { child, method: 'formula', childRank };
+export function sexLabel(sex?: Sex) {
+  return sex === 'Male' ? '♂' : sex === 'Female' ? '♀' : '';
 }
 
-export function findAllPairsForChild(
-  target: Pal,
-  data: BreedingData,
-  childToParents: Map<string, UniqueBreed[]>,
-  breedablePals: Pal[],
-  formulaPals: Pal[],
-  uniqueMap: Map<string, UniqueBreed>,
-  sameSpeciesSet: Set<string>,
-  fixedParent?: Pal,
-): BreedingPair[] {
-  const pairs: BreedingPair[] = [];
-  const seen = new Set<string>();
+export function conditionLabel(a: Pal, b: Pal, rule: ParentConditions) {
+  return rule.sexA ? `${a.nameZh}${sexLabel(rule.sexA)} × ${b.nameZh}${sexLabel(rule.sexB)}` : '';
+}
 
-  function addPair(a: Pal, b: Pal, isUnique: boolean) {
-    const key = makeUniqueKey(a.devName, b.devName);
-    if (seen.has(key)) return;
-    seen.add(key);
-    pairs.push({ parentA: a, parentB: b, isUnique });
+function swapConditions(rule: ParentConditions): ParentConditions {
+  return { sexA: rule.sexB, sexB: rule.sexA, ruleId: rule.ruleId };
+}
+
+// Generate the three views from the same resolved rows. Do not collapse sex-specific outcomes.
+function buildIndexes(pals: Pal[], rules: UniqueBreed[], byId: Map<string, Pal>) {
+  const special = new Map<string, UniqueBreed[]>();
+  for (const rule of rules) {
+    if (rule.type !== 'unique') continue;
+    const key = makeUniqueKey(rule.parentA, rule.parentB);
+    special.set(key, [...(special.get(key) ?? []), rule]);
   }
 
-  const uniqueCombos = childToParents.get(target.devName) ?? [];
-  for (const combo of uniqueCombos) {
-    const pa = data.pals.find((p) => p.devName === combo.parentA);
-    const pb = data.pals.find((p) => p.devName === combo.parentB);
-    if (!pa || !pb) continue;
+  const formulaPals = pals.filter((p) => p.formulaEligible);
+  const byRank = new Map<number, Pal>();
+  const forwardEdges = new Map<string, BreedEdge[]>(pals.map((p) => [p.devName, []]));
+  const reverse = new Map<string, BreedingPair[]>(pals.map((p) => [p.devName, []]));
+  const forward = new Map<string, BreedingResult[]>();
 
-    if (fixedParent) {
-      if (pa.devName === fixedParent.devName) addPair(pa, pb, combo.type === 'unique');
-      else if (pb.devName === fixedParent.devName) addPair(pb, pa, combo.type === 'unique');
-    } else {
-      addPair(pa, pb, combo.type === 'unique');
-    }
+  function resolve(a: Pal, b: Pal): BreedingResult[] {
+    const unique = special.get(makeUniqueKey(a.devName, b.devName));
+    if (unique) return unique.map((rule) => {
+      const cond = rule.parentA === a.devName ? rule : swapConditions(rule);
+      const child = byId.get(rule.child);
+      if (!child?.canBeChild) throw new Error('Invalid child: ' + rule.child);
+      return { child, method: 'unique', ruleId: rule.ruleId, sexA: cond.sexA, sexB: cond.sexB };
+    });
+    if (a === b) return [{ child: a, method: 'same_species' }];
+    const childRank = calcChildRank(a.combiRank!, b.combiRank!);
+    const child = byRank.get(childRank) ?? findChildByRank(childRank, formulaPals);
+    if (!child) return [];
+    byRank.set(childRank, child);
+    return [{ child, method: 'formula', childRank }];
   }
 
-  if (target.canBeChild && sameSpeciesSet.has(target.devName)) {
-    if (!fixedParent) addPair(target, target, false);
-    else if (fixedParent.devName === target.devName) addPair(target, target, false);
-  }
-
-  if (
-    target.formulaEligible &&
-    target.canBeChild &&
-    isValidBreedingPower(target.combiRank)
-  ) {
-    if (!fixedParent) addPair(target, target, false);
-    else if (fixedParent.devName === target.devName) addPair(target, target, false);
-
-    if (fixedParent) {
-      for (const b of breedablePals) {
-        if (!isValidBreedingPower(b.combiRank) || b.devName === fixedParent.devName) continue;
-        const result = breedParents(fixedParent, b, data, uniqueMap, formulaPals, sameSpeciesSet);
-        if (result?.child.devName === target.devName) addPair(fixedParent, b, false);
-      }
-    } else {
-      for (let i = 0; i < breedablePals.length; i++) {
-        const a = breedablePals[i];
-        if (!isValidBreedingPower(a.combiRank)) continue;
-        for (let j = i + 1; j < breedablePals.length; j++) {
-          const b = breedablePals[j];
-          if (!isValidBreedingPower(b.combiRank)) continue;
-          const result = breedParents(a, b, data, uniqueMap, formulaPals, sameSpeciesSet);
-          if (result?.child.devName === target.devName) addPair(a, b, false);
-        }
+  for (let i = 0; i < pals.length; i++) {
+    const a = pals[i];
+    for (let j = i; j < pals.length; j++) {
+      const b = pals[j];
+      const results = resolve(a, b);
+      forward.set(makeUniqueKey(a.devName, b.devName), results);
+      for (const result of results) {
+        const { child, method, ruleId, sexA, sexB } = result;
+        reverse.get(child.devName)!.push({ parentA: a, parentB: b, isUnique: method === 'unique', ruleId, sexA, sexB });
+        forwardEdges.get(a.devName)!.push({ mate: b, ...result });
+        if (i !== j) forwardEdges.get(b.devName)!.push({ mate: a, ...result, ...swapConditions(result) });
       }
     }
   }
-
-  return pairs;
+  for (const pairs of reverse.values()) pairs.sort((a, b) => Number(b.isUnique) - Number(a.isUnique));
+  const order = new Map(pals.map((p, i) => [p.devName, i]));
+  function breedAll(a: Pal, b: Pal, sexA?: Sex, sexB?: Sex) {
+    if (sexA && sexB && sexA === sexB) return [];
+    const rows = forward.get(makeUniqueKey(a.devName, b.devName)) ?? [];
+    const oriented = order.get(a.devName)! > order.get(b.devName)!
+      ? rows.map((r) => ({ ...r, ...swapConditions(r) })) : rows;
+    return oriented.filter((r) => (!sexA || !r.sexA || sexA === r.sexA) && (!sexB || !r.sexB || sexB === r.sexB));
+  }
+  function findPairs(child: Pal, fixed?: Pal): BreedingPair[] {
+    const pairs = reverse.get(child.devName) ?? [];
+    if (!fixed) return pairs;
+    return pairs.filter((p) => p.parentA.devName === fixed.devName || p.parentB.devName === fixed.devName)
+      .map((p) => p.parentA.devName === fixed.devName ? p :
+        { ...p, parentA: p.parentB, parentB: p.parentA, ...swapConditions(p) });
+  }
+  return { forwardEdges, breedAll, findPairs };
 }
 
 export function resolveUnifiedQuery(
   parentA: Pal | undefined,
   parentB: Pal | undefined,
   child: Pal | undefined,
-  ctx: Pick<BreedingContext, 'breed' | 'findPairs'>,
+  ctx: Pick<BreedingContext, 'breedAll' | 'findPairs'>,
+  sexA?: Sex,
+  sexB?: Sex,
 ): UnifiedQueryResult {
   const hasA = !!parentA;
   const hasB = !!parentB;
   const hasC = !!child;
 
   if (hasA && hasB) {
-    const forward = ctx.breed(parentA, parentB);
-    if (hasC) {
-      const mismatch = forward?.child.devName !== child.devName;
-      return { kind: 'forward', forward, mismatch };
-    }
-    return { kind: 'forward', forward };
+    const outcomes = ctx.breedAll(parentA, parentB, sexA, sexB);
+    return { kind: 'forward', outcomes,
+      mismatch: hasC && !outcomes.some((r) => r.child.devName === child.devName) };
   }
 
   if (hasA && hasC && !hasB) {
@@ -220,174 +159,32 @@ export function getOtherParent(pair: BreedingPair, fixed: Pal): Pal {
   return pair.parentA.devName === fixed.devName ? pair.parentB : pair.parentA;
 }
 
-function chainKey(steps: BreedingStep[]): string {
-  return steps
-    .map((s) => `${s.lineage.devName}+${s.mate.devName}=${s.child.devName}`)
-    .join('|');
-}
-
-function buildChain(steps: BreedingStep[]): BreedingChain {
-  const mateSeen = new Set<string>();
-  const requiredMates: Pal[] = [];
-  for (const step of steps) {
-    if (!mateSeen.has(step.mate.devName)) {
-      mateSeen.add(step.mate.devName);
-      requiredMates.push(step.mate);
-    }
-  }
-  return { steps, length: steps.length, requiredMates };
-}
-
-export interface BreedEdge {
+export interface BreedEdge extends BreedingResult {
   mate: Pal;
-  child: Pal;
-  method: BreedingResult['method'];
-  childRank?: number;
-}
-
-function buildForwardEdges(
-  parentCandidates: Pal[],
-  breed: (parentA: Pal, parentB: Pal) => BreedingResult | null,
-): Map<string, BreedEdge[]> {
-  const edges = new Map<string, BreedEdge[]>();
-  for (const lineage of parentCandidates) {
-    const lineageEdges: BreedEdge[] = [];
-    for (const mate of parentCandidates) {
-      const result = breed(lineage, mate);
-      if (!result) continue;
-      lineageEdges.push({
-        mate,
-        child: result.child,
-        method: result.method,
-        childRank: result.childRank,
-      });
-    }
-    if (lineageEdges.length > 0) {
-      edges.set(lineage.devName, lineageEdges);
-    }
-  }
-  return edges;
-}
-
-const DEFAULT_MAX_CHAIN_STEPS = 5;
-const MAX_CHAIN_RESULTS = 80;
-
-interface SearchNode {
-  current: Pal;
-  parent: SearchNode | null;
-  edge: BreedEdge | null;
-  depth: number;
-}
-
-function reconstructSteps(node: SearchNode): BreedingStep[] {
-  const steps: BreedingStep[] = [];
-  let cur: SearchNode | null = node;
-  while (cur?.parent && cur.edge) {
-    const { mate, child, method, childRank } = cur.edge;
-    steps.unshift({ lineage: cur.parent.current, mate, child, method, childRank });
-    cur = cur.parent;
-  }
-  return steps;
-}
-
-function shouldPruneIntermediate(
-  current: Pal,
-  child: Pal,
-  goal: Pal,
-  method: BreedingResult['method'],
-): boolean {
-  if (method !== 'formula') return false;
-  if (current.combiRank === null || child.combiRank === null || goal.combiRank === null) {
-    return false;
-  }
-  const curDist = Math.abs(current.combiRank - goal.combiRank);
-  const childDist = Math.abs(child.combiRank - goal.combiRank);
-  return childDist > curDist + 8;
-}
-
-export function findBreedingChains(
-  start: Pal,
-  goal: Pal,
-  forwardEdges: Map<string, BreedEdge[]>,
-  maxSteps: number = DEFAULT_MAX_CHAIN_STEPS,
-  maxResults: number = MAX_CHAIN_RESULTS,
-): { chains: BreedingChain[]; truncated: boolean } {
-  if (start.devName === goal.devName) {
-    return { chains: [], truncated: false };
-  }
-
-  const chains: BreedingChain[] = [];
-  const seenChains = new Set<string>();
-  const bestDepth = new Map<string, number>();
-  const queue: SearchNode[] = [{ current: start, parent: null, edge: null, depth: 0 }];
-  bestDepth.set(start.devName, 0);
-
-  let truncated = false;
-
-  while (queue.length > 0) {
-    const node = queue.shift()!;
-    if (node.depth >= maxSteps) continue;
-
-    const edges = forwardEdges.get(node.current.devName) ?? [];
-    for (const edge of edges) {
-      const { child, method } = edge;
-
-      if (child.devName === goal.devName) {
-        const nextNode: SearchNode = { current: child, parent: node, edge, depth: node.depth + 1 };
-        const nextSteps = reconstructSteps(nextNode);
-        const key = chainKey(nextSteps);
-        if (!seenChains.has(key)) {
-          seenChains.add(key);
-          chains.push(buildChain(nextSteps));
-          if (chains.length >= maxResults) {
-            truncated = true;
-            return { chains: chains.sort((a, b) => a.length - b.length), truncated };
-          }
-        }
-        continue;
-      }
-
-      const nextDepth = node.depth + 1;
-      if (nextDepth >= maxSteps) continue;
-      if (shouldPruneIntermediate(node.current, child, goal, method)) continue;
-
-      const prevBest = bestDepth.get(child.devName);
-      if (prevBest !== undefined && prevBest < nextDepth) continue;
-
-      bestDepth.set(child.devName, nextDepth);
-      queue.push({ current: child, parent: node, edge, depth: nextDepth });
-    }
-  }
-
-  chains.sort((a, b) => a.length - b.length);
-  return { chains, truncated };
 }
 
 export function createBreedingContext(data: BreedingData) {
   const palByDev = new Map(data.pals.map((p) => [p.devName, p]));
   const breedablePals = data.pals.filter(
-    (p) => p.canBeChild && isValidBreedingPower(p.combiRank),
+    (p) => p.canParent && isValidBreedingPower(p.combiRank),
   );
-  const formulaPals = breedablePals.filter((p) => p.formulaEligible !== false);
-  const uniqueMap = buildUniqueMap(data.uniqueBreeds);
-  const childToParents = buildChildToParentsMap(data.uniqueBreeds);
-  const sameSpeciesSet = buildSameSpeciesSet(data.uniqueBreeds);
-  const parentCandidates = breedablePals;
-  const breedFn = (parentA: Pal, parentB: Pal) =>
-    breedParents(parentA, parentB, data, uniqueMap, formulaPals, sameSpeciesSet);
-  const forwardEdges = buildForwardEdges(parentCandidates, breedFn);
-  const palSearchIndex = buildPalSearchIndex(breedablePals);
-  const chainCache = new Map<string, { chains: BreedingChain[]; truncated: boolean }>();
+  const { forwardEdges, breedAll, findPairs } = buildIndexes(breedablePals, data.uniqueBreeds, palByDev);
+  const allSearchIndex = buildPalSearchIndex(data.pals);
+  const eligible = new Set(breedablePals);
+  const palSearchIndex = allSearchIndex.filter(({ pal }) => eligible.has(pal));
+  const chainCache = new Map<string, ChainResult>();
 
-  function chainCacheKey(start: Pal, goal: Pal, maxSteps?: number): string {
-    return `${start.devName}|${goal.devName}|${maxSteps ?? DEFAULT_MAX_CHAIN_STEPS}`;
+  function chainCacheKey(start: Pal, goal: Pal, maxSteps = 5, options: ChainOptions = {}) {
+    return JSON.stringify([data.meta.dataVersion, start.devName, goal.devName, maxSteps,
+      options.filter ?? 'all', options.order ?? 'steps', [...(options.owned ?? [])].sort()]);
   }
 
-  function findChains(start: Pal, goal: Pal, maxSteps?: number) {
-    const key = chainCacheKey(start, goal, maxSteps);
+  function findChains(start: Pal, goal: Pal, maxSteps = 5, options: ChainOptions = {}) {
+    const key = chainCacheKey(start, goal, maxSteps, options);
     const cached = chainCache.get(key);
     if (cached) return cached;
-    const result = findBreedingChains(start, goal, forwardEdges, maxSteps);
+    const result = findBreedingChains(start, goal, forwardEdges, maxSteps, 80, options);
+    if (chainCache.size >= 32) chainCache.delete(chainCache.keys().next().value!);
     chainCache.set(key, result);
     return result;
   }
@@ -396,26 +193,19 @@ export function createBreedingContext(data: BreedingData) {
     data,
     palByDev,
     breedablePals,
-    parentCandidates,
+    parentCandidates: breedablePals,
     forwardEdges,
+    allSearchIndex,
     palSearchIndex,
-    uniqueMap,
-    childToParents,
-    breed: breedFn,
-    findPairs: (target: Pal, fixedParent?: Pal) =>
-      findAllPairsForChild(
-        target,
-        data,
-        childToParents,
-        breedablePals,
-        formulaPals,
-        uniqueMap,
-        sameSpeciesSet,
-        fixedParent,
-      ),
+    breedAll,
+    breed(a: Pal, b: Pal, sexA?: Sex, sexB?: Sex) {
+      const results = breedAll(a, b, sexA, sexB);
+      return results.length === 1 ? results[0] : null;
+    },
+    findPairs,
     findChains,
-    hasCachedChains: (start: Pal, goal: Pal, maxSteps?: number) =>
-      chainCache.has(chainCacheKey(start, goal, maxSteps)),
+    hasCachedChains: (start: Pal, goal: Pal, maxSteps?: number, options?: ChainOptions) =>
+      chainCache.has(chainCacheKey(start, goal, maxSteps, options)),
   };
 }
 

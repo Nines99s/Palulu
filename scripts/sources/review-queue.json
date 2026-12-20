@@ -1,0 +1,365 @@
+{
+  "baseline": "46cde9e",
+  "eligibility": {
+    "YakushimaMonster001": "default",
+    "YakushimaMonster001_Blue": "default",
+    "YakushimaMonster001_Red": "default",
+    "YakushimaMonster001_Purple": "default",
+    "YakushimaMonster001_Pink": "default",
+    "YakushimaMonster001_Rainbow": "default",
+    "YakushimaMonster002": "default",
+    "YakushimaMonster003": "default",
+    "YakushimaMonster003_Purple": "default",
+    "YakushimaBoss001": "default",
+    "YakushimaBoss001_Small": "default",
+    "BluePlatypus_Fire": "default",
+    "FlyingManta_Thunder": "default",
+    "LeafMomonga": "default",
+    "SamuraiDog": "default",
+    "CloverFairy": "default",
+    "Penguin_Electric": "default",
+    "Monkey_Fire": "default",
+    "NegativeOctopus_Neutral": "default",
+    "TentacleTurtle": "default",
+    "SweetsSheep_Ground": "default",
+    "JellyfishFairy": "default",
+    "JellyfishGhost": "default",
+    "ClioneTwins": "default",
+    "OctopusGirl": "default",
+    "GhostBlackCat": "default",
+    "FluffyBird": "default",
+    "ElecPomeranian": "default",
+    "IceSeal": "mutation",
+    "GrassMinotaur": "default",
+    "IceCrocodile": "default",
+    "StuffedShark": "default",
+    "StuffedShark_Fire": "default",
+    "PandaGirl": "mutation",
+    "GhostAnglerfish": "mutation",
+    "CactusDoll": "default",
+    "VolcanoDragon": "mutation",
+    "TropicalOstrich": "mutation",
+    "Plesiosaur": "mutation",
+    "SnowPeafowl": "mutation",
+    "DarkFlameFox": "mutation",
+    "IceWitch": "mutation",
+    "MummyPal": "mutation",
+    "SwordCutlassfish": "mutation",
+    "RockBeast": "mutation",
+    "SmallYeti": "default",
+    "VenusFlytrap": "mutation",
+    "GrassGolem": "mutation",
+    "Sekhmet": "mutation",
+    "CubeTurtle": "mutation",
+    "IceNarwhal": "mutation",
+    "SumoDog": "mutation",
+    "LongCat": "default",
+    "ElecSnail": "mutation",
+    "DandelionGirl": "default",
+    "BrownRabbit": "mutation",
+    "HoodGhost": "mutation",
+    "ElecLizard": "mutation",
+    "OniGhostGirl": "mutation",
+    "KingSunfish": "mutation",
+    "SleeveRabbit": "mutation",
+    "GhostDragon": "mutation",
+    "ThunderFluffyBird": "mutation",
+    "RedFlowerBird": "mutation",
+    "FoxExorcist": "mutation",
+    "LotusDragon": "mutation",
+    "ClownRabbit": "mutation",
+    "ThiefBird": "mutation",
+    "SnakeGirl": "mutation",
+    "MushroomLady": "mutation",
+    "LanternButler": "mutation",
+    "MoonChild": "mutation",
+    "MonochromeQueen": "mutation",
+    "KabukiMan": "mutation",
+    "DomeArmorDragon": "mutation",
+    "BlueSkyDragon": "default",
+    "Mothman": "default",
+    "FlowerPrince": "default",
+    "LegendDeer": "default",
+    "PoseidonOrca": "default",
+    "KingWhale": "default",
+    "WorldTreeDragon": "default"
+  },
+  "overrides": [
+    {
+      "a": "ElecPanda",
+      "b": "Baphomet",
+      "child": "BadCatgirl",
+      "source": "listOnly"
+    },
+    {
+      "a": "BadCatgirl",
+      "b": "Baphomet",
+      "child": "Manticore",
+      "source": "listOnly"
+    },
+    {
+      "a": "Manticore",
+      "b": "ElecPanda",
+      "child": "SumoDog",
+      "source": "listOnly"
+    },
+    {
+      "a": "SumoDog",
+      "b": "ElecPanda",
+      "child": "RockBeast",
+      "source": "listOnly"
+    },
+    {
+      "a": "ElecPanda",
+      "b": "WindChimes",
+      "child": "LongCat",
+      "source": "listOnly"
+    },
+    {
+      "a": "LongCat",
+      "b": "SumoDog",
+      "child": "DrillGame",
+      "source": "listOnly"
+    },
+    {
+      "a": "DrillGame",
+      "b": "ElecPanda",
+      "child": "HerculesBeetle",
+      "source": "listOnly"
+    },
+    {
+      "a": "HerculesBeetle_Ground",
+      "b": "ElecPanda",
+      "child": "Yeti",
+      "source": "listOnly"
+    },
+    {
+      "a": "RockBeast_Ice",
+      "b": "HerculesBeetle",
+      "child": "Sekhmet",
+      "source": "listOnly"
+    },
+    {
+      "a": "Sekhmet",
+      "b": "RockBeast_Ice",
+      "child": "IceNarwhal",
+      "source": "listOnly"
+    },
+    {
+      "a": "IceNarwhal",
+      "b": "RockBeast_Ice",
+      "child": "Umihebi",
+      "source": "listOnly"
+    },
+    {
+      "a": "Umihebi",
+      "b": "Umihebi_Fire",
+      "child": "FoxExorcist",
+      "source": "listOnly"
+    },
+    {
+      "a": "Umihebi_Fire",
+      "b": "FoxExorcist",
+      "child": "MonochromeQueen",
+      "source": "listOnly"
+    },
+    {
+      "a": "Umihebi",
+      "b": "FoxExorcist",
+      "child": "BlackMetalDragon",
+      "source": "listOnly"
+    },
+    {
+      "a": "RockBeast_Ice",
+      "b": "Umihebi_Fire",
+      "child": "GhostDragon",
+      "source": "listOnly"
+    },
+    {
+      "a": "GhostDragon",
+      "b": "MonochromeQueen",
+      "child": "KabukiMan",
+      "source": "listOnly"
+    },
+    {
+      "a": "KabukiMan",
+      "b": "Umihebi_Fire",
+      "child": "LotusDragon",
+      "source": "listOnly"
+    },
+    {
+      "a": "Manticore",
+      "b": "Umihebi_Fire",
+      "child": "MushroomLady",
+      "source": "listOnly"
+    },
+    {
+      "a": "HerculesBeetle",
+      "b": "Umihebi_Fire",
+      "child": "GoldenHorse",
+      "source": "listOnly"
+    },
+    {
+      "a": "HerculesBeetle",
+      "b": "ElecPanda",
+      "child": "NightBlueHorse",
+      "source": "listOnly"
+    },
+    {
+      "a": "Deer_Ground",
+      "b": "Manticore",
+      "child": "IceFox",
+      "source": "listOnly"
+    },
+    {
+      "a": "ElecPanda",
+      "b": "WhiteDeer",
+      "child": "CubeTurtle",
+      "source": "listOnly"
+    },
+    {
+      "a": "CubeTurtle_Neutral",
+      "b": "KabukiMan",
+      "child": "WingGolem",
+      "source": "listOnly"
+    },
+    {
+      "a": "IceFox",
+      "b": "Yeti",
+      "child": "ThunderFluffyBird",
+      "source": "listOnly"
+    },
+    {
+      "a": "LanternButler",
+      "b": "KingBahamut",
+      "child": "Yeti_Grass",
+      "source": "listOnly"
+    },
+    {
+      "a": "LanternButler",
+      "b": "Yeti_Grass",
+      "child": "VolcanoDragon",
+      "source": "listOnly"
+    },
+    {
+      "a": "KingBahamut",
+      "b": "VolcanoDragon",
+      "child": "Umihebi",
+      "source": "listOnly"
+    },
+    {
+      "a": "KingBahamut",
+      "b": "Umihebi_Fire",
+      "child": "KabukiMan",
+      "source": "listOnly"
+    },
+    {
+      "a": "KabukiMan",
+      "b": "LotusDragon",
+      "child": "WingGolem",
+      "source": "listOnly"
+    },
+    {
+      "a": "KabukiMan",
+      "b": "WingGolem",
+      "child": "MonochromeQueen",
+      "source": "listOnly"
+    },
+    {
+      "a": "LotusDragon",
+      "b": "KingBahamut",
+      "child": "GhostDragon",
+      "source": "listOnly"
+    },
+    {
+      "a": "Umihebi_Fire",
+      "b": "LeafMomonga",
+      "child": "ThunderFluffyBird",
+      "source": "neither"
+    },
+    {
+      "a": "Umihebi_Fire",
+      "b": "WeaselDragon",
+      "child": "BadCatgirl",
+      "source": "listOnly"
+    },
+    {
+      "a": "KabukiMan",
+      "b": "SheepBall",
+      "child": "AmaterasuWolf",
+      "source": "neither"
+    },
+    {
+      "a": "KabukiMan",
+      "b": "FlowerDinosaur",
+      "child": "Suzaku",
+      "source": "listOnly"
+    },
+    {
+      "a": "Suzaku",
+      "b": "WingGolem",
+      "child": "GoldenHorse",
+      "source": "listOnly"
+    },
+    {
+      "a": "HerculesBeetle_Ground",
+      "b": "DrillGame",
+      "child": "LazyDragon",
+      "source": "neither"
+    },
+    {
+      "a": "LazyDragon",
+      "b": "HerculesBeetle_Ground",
+      "child": "SnowPeafowl",
+      "source": "neither"
+    },
+    {
+      "a": "DrillGame",
+      "b": "BluePlatypus",
+      "child": "Kirin",
+      "source": "neither"
+    },
+    {
+      "a": "HerculesBeetle_Ground",
+      "b": "Kirin_Ice",
+      "child": "Umihebi",
+      "source": "neither"
+    },
+    {
+      "a": "Umihebi",
+      "b": "NaughtyCat",
+      "child": "Manticore",
+      "source": "neither"
+    },
+    {
+      "a": "Umihebi_Fire",
+      "b": "HerculesBeetle_Ground",
+      "child": "KingBahamut",
+      "source": "neither"
+    },
+    {
+      "a": "KabukiMan",
+      "b": "FoxExorcist",
+      "child": "GhostDragon",
+      "source": "neither"
+    },
+    {
+      "a": "Umihebi",
+      "b": "SnowPeafowl",
+      "child": "GoldenHorse",
+      "source": "neither"
+    },
+    {
+      "a": "Umihebi_Fire",
+      "b": "NaughtyCat",
+      "child": "NightBlueHorse",
+      "source": "neither"
+    },
+    {
+      "a": "Kirin",
+      "b": "LotusDragon",
+      "child": "BadCatgirl",
+      "source": "neither"
+    }
+  ]
+}

@@ -4025,3 +4025,53 @@ html.drawer-open {
     display: none;
   }
 }
+
+.breed-outcomes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.breed-outcomes label {
+  flex-basis: 100%;
+  text-align: center;
+}
+
+.breed-outcomes select {
+  margin-inline-start: .6rem;
+  padding: .45rem;
+  border-radius: .5rem;
+  font: inherit;
+}
+
+.breed-outcomes strong, .pair-formula-meta strong {
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+
+.chain-recommendation {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: var(--accent-dim);
+  line-height: 1.7;
+  margin-bottom: .85rem;
+}
+
+.chain-recommendation strong { color: var(--accent); }
+.chain-recommendation small { color: var(--text-muted); }
+.chain-alert { color: #fbbf24; margin-block: .75rem; }
+.chain-action {
+  background: var(--bg);
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: .6rem 1rem;
+  cursor: pointer;
+  margin-top: .85rem;
+}
+.chain-action:hover, .chain-action:focus-visible { border-color: var(--accent); }
+.chain-result .chain-list { padding: 0; }
+.chain-result .chain-card:first-child { border-color: var(--accent); }

@@ -10,6 +10,7 @@ import { WikiPage } from './components/WikiPage';
 import { MapPage } from './components/MapPage';
 import { AppHeader } from './components/AppHeader';
 import './App.css';
+import './personal.css';
 
 const data = rawData as BreedingData;
 
@@ -21,7 +22,7 @@ function AppRoutes() {
     return (
       <div className="app">
         <HomePage
-          pals={ctx.breedablePals}
+          pals={data.pals}
           breedableCount={data.meta.breedableCount}
           uniqueBreedCount={data.meta.uniqueBreedCount}
           onNavigate={setSection}
@@ -33,7 +34,7 @@ function AppRoutes() {
   if (section === 'breeding') {
     return (
       <div className="app">
-        <BreedingSection data={data} onBackHome={() => setSection('home')} />
+        <BreedingSection ctx={ctx} onBackHome={() => setSection('home')} />
       </div>
     );
   }
@@ -52,7 +53,7 @@ function AppRoutes() {
           showCollage={false}
         />
         <main className="main wiki-main">
-          <WikiPage />
+          <WikiPage searchIndex={ctx.allSearchIndex} />
           <footer className="footer">
             <p>© {new Date().getFullYear()} Nines99 · 著作权所有</p>
           </footer>
@@ -74,7 +75,7 @@ function AppRoutes() {
         showCollage={false}
       />
       <main className="main map-main">
-        <MapPage />
+        <MapPage ctx={ctx} />
       </main>
     </div>
   );

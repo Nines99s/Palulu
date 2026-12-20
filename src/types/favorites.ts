@@ -1,3 +1,5 @@
+import type { ParentConditions } from './breeding';
+
 export type FavoriteKind = 'single_pair' | 'chain';
 
 interface FavoriteBase {
@@ -9,7 +11,7 @@ interface FavoriteBase {
   resultNameEn: string;
 }
 
-export interface SinglePairFavorite extends FavoriteBase {
+export interface SinglePairFavorite extends FavoriteBase, ParentConditions {
   kind: 'single_pair';
   parentADevName: string;
   parentBDevName: string;
@@ -21,7 +23,7 @@ export interface SinglePairFavorite extends FavoriteBase {
   method?: 'unique' | 'same_species' | 'formula';
 }
 
-export interface ChainStepFavorite {
+export interface ChainStepFavorite extends ParentConditions {
   lineageDevName: string;
   mateDevName: string;
   childDevName: string;

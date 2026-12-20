@@ -1,17 +1,18 @@
-const STORAGE_KEY = 'palu-map-collected-v1';
+import raw from '../data/map-pois.json';
+import legacy from '../data/map-legacy.json';
+import type { MapPoiData, MapPoiMarker } from '../types/map';
+import { markerKey } from './mapProject';
 
-export function loadCollectedMarkerIds(): Set<string> {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return new Set();
-    const parsed = JSON.parse(raw) as unknown;
-    if (!Array.isArray(parsed)) return new Set();
-    return new Set(parsed.filter((id): id is string => typeof id === 'string'));
-  } catch {
-    return new Set();
+export function indexMap(rows: MapPoiMarker[]) {
+  const markers = rows.map((p) => ({ ...p, id: markerKey(p) }));
+  const ids = new Set(markers.map((p) => p.id));
+  if (ids.size !== markers.length) throw Error('重复地图点位');
+  const aliases = new Map(Object.entries(legacy));
+  function resolve(id: string) {
+    const key = aliases.get(id) ?? id;
+    return ids.has(key) ? key : undefined;
   }
+  return { markers, resolve };
 }
 
-export function saveCollectedMarkerIds(ids: ReadonlySet<string>): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify([...ids]));
-}
+export const poiData = { ...raw, ...indexMap((raw as MapPoiData).markers) };

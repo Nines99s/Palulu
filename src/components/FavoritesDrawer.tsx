@@ -1,3 +1,6 @@
+import { BackupPanel } from './BackupPanel';
+import { reviewFavorite } from '../lib/personalData';
+import { conditionLabel } from '../lib/breeding';
 import { useEffect, useMemo, useState } from 'react';
 import type { BreedingContext } from '../lib/breeding';
 import { formatChainLabel, formatSinglePairLabel } from '../lib/favorites';
@@ -7,6 +10,7 @@ import type { Pal } from '../types/breeding';
 import type { ChainFavorite, Favorite, SinglePairFavorite } from '../types/favorites';
 
 interface FavoritesDrawerProps {
+  onRestore: (favorite: Favorite) => void;
   open: boolean;
   onClose: () => void;
   ctx: BreedingContext;
@@ -82,32 +86,53 @@ function UnfavoriteConfirmModal({
 function FavoriteItem({
   favorite,
   ctx,
+  onRestore,
   onRequestUnfavorite,
 }: {
   favorite: Favorite;
   ctx: BreedingContext;
+  onRestore: (favorite: Favorite) => void;
   onRequestUnfavorite: (favorite: Favorite) => void;
 }) {
   if (favorite.kind === 'single_pair') {
     return (
-      <SinglePairItem favorite={favorite} ctx={ctx} onRequestUnfavorite={onRequestUnfavorite} />
+      <SinglePairItem favorite={favorite} ctx={ctx} onRestore={onRestore} onRequestUnfavorite={onRequestUnfavorite} />
     );
   }
-  return <ChainItem favorite={favorite} ctx={ctx} onRequestUnfavorite={onRequestUnfavorite} />;
+  return <ChainItem favorite={favorite} ctx={ctx} onRestore={onRestore} onRequestUnfavorite={onRequestUnfavorite} />;
+}
+
+function ReviewNote({ favorite, ctx, onRestore }: {
+  favorite: Favorite & { savedVersion?: string };
+  ctx: BreedingContext;
+  onRestore: (favorite: Favorite) => void;
+}) {
+  const notes = reviewFavorite(favorite, ctx);
+  return <>
+    <p className="favorite-meta">收藏于 {favorite.savedVersion ?? '旧版'} · {notes.length ? '请复核' : '当前有效'}</p>
+    {notes.map((note) => <p className="review-note" key={note}>{note}</p>)}
+    <button className="restore-query" onClick={() => onRestore(favorite)}>
+      {favorite.kind === 'chain' ? '按起终点重查' : '重新查询'}
+    </button>
+  </>;
 }
 
 function SinglePairItem({
   favorite,
   ctx,
+  onRestore,
   onRequestUnfavorite,
 }: {
   favorite: SinglePairFavorite;
   ctx: BreedingContext;
+  onRestore: (favorite: Favorite) => void;
   onRequestUnfavorite: (favorite: Favorite) => void;
 }) {
   const parentA = ctx.palByDev.get(favorite.parentADevName);
   const parentB = ctx.palByDev.get(favorite.parentBDevName);
   const result = ctx.palByDev.get(favorite.resultDevName);
+  const current = parentA && parentB && ctx.breedAll(parentA, parentB)
+    .find((outcome) => outcome.child.devName === favorite.resultDevName);
 
   return (
     <li className="favorite-item">
@@ -125,8 +150,11 @@ function SinglePairItem({
         <p className="favorite-title">{formatSinglePairLabel(favorite)}</p>
         <p className="favorite-meta">
           结果：{favorite.resultNameZh}
-          {favorite.isUnique && ' · 特殊配种'}
+          {current?.method === 'unique' && ' · 特殊配种'}
+          {current && parentA && parentB && current.sexA && ' · ' + conditionLabel(parentA, parentB, current)}
+          {!current && ' · 当前版本未匹配，请复核'}
         </p>
+        <ReviewNote favorite={favorite} ctx={ctx} onRestore={onRestore} />
       </div>
       <button
         type="button"
@@ -143,10 +171,12 @@ function SinglePairItem({
 function ChainItem({
   favorite,
   ctx,
+  onRestore,
   onRequestUnfavorite,
 }: {
   favorite: ChainFavorite;
   ctx: BreedingContext;
+  onRestore: (favorite: Favorite) => void;
   onRequestUnfavorite: (favorite: Favorite) => void;
 }) {
   const start = ctx.palByDev.get(favorite.startDevName);
@@ -169,6 +199,7 @@ function ChainItem({
             const lineage = ctx.palByDev.get(step.lineageDevName);
             const mate = ctx.palByDev.get(step.mateDevName);
             const child = ctx.palByDev.get(step.childDevName);
+            const current = lineage && mate && ctx.breedAll(lineage, mate).find((r) => r.child === child);
             return (
               <li key={`${step.lineageDevName}+${step.mateDevName}-${i}`} className="favorite-chain-step">
                 <div className="favorite-step-icons">
@@ -179,12 +210,16 @@ function ChainItem({
                   {child && <FavoriteMiniIcon pal={child} size={24} />}
                 </div>
                 <span className="favorite-step-text">
-                  {step.lineageNameZh} + {step.mateNameZh} → {step.childNameZh}
+                  {current && lineage && mate && current.sexA
+                    ? conditionLabel(lineage, mate, current)
+                    : step.lineageNameZh + ' + ' + step.mateNameZh} → {step.childNameZh}
+                  {!current && '（当前版本未匹配）'}
                 </span>
               </li>
             );
           })}
         </ol>
+        <ReviewNote favorite={favorite} ctx={ctx} onRestore={onRestore} />
       </div>
       <button
         type="button"
@@ -198,7 +233,7 @@ function ChainItem({
   );
 }
 
-export function FavoritesDrawer({ open, onClose, ctx }: FavoritesDrawerProps) {
+export function FavoritesDrawer({ open, onClose, ctx, onRestore }: FavoritesDrawerProps) {
   const { favorites, removeFavorite } = useFavoritesContext();
   const [query, setQuery] = useState('');
   const [pendingUnfavorite, setPendingUnfavorite] = useState<Favorite | null>(null);
@@ -225,14 +260,7 @@ export function FavoritesDrawer({ open, onClose, ctx }: FavoritesDrawerProps) {
     if (!open) setPendingUnfavorite(null);
   }, [open]);
 
-  const resultSearchIndex = useMemo(
-    () =>
-      ctx.palSearchIndex.filter((entry, i, arr) => {
-        const first = arr.findIndex((e) => e.pal.devName === entry.pal.devName);
-        return first === i;
-      }),
-    [ctx.palSearchIndex],
-  );
+  const resultSearchIndex = ctx.allSearchIndex;
 
   const filtered = useMemo(() => {
     const q = query.trim();
@@ -285,6 +313,7 @@ export function FavoritesDrawer({ open, onClose, ctx }: FavoritesDrawerProps) {
         </div>
 
         <div className="drawer-body">
+          <BackupPanel ctx={ctx} />
           {filtered.length === 0 ? (
             <p className="drawer-empty">
               {favorites.length === 0 ? '暂无收藏，可在查询结果中点击 ☆ 收藏' : '无匹配收藏'}
@@ -293,6 +322,7 @@ export function FavoritesDrawer({ open, onClose, ctx }: FavoritesDrawerProps) {
             <ul className="favorite-list">
               {filtered.map((favorite) => (
                 <FavoriteItem
+                  onRestore={onRestore}
                   key={favorite.id}
                   favorite={favorite}
                   ctx={ctx}

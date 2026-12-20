@@ -90,3 +90,14 @@ export function worldToGameCoords(worldX: number, worldY: number): { x: number; 
     y: Math.round((worldX + GAME_COORD_TRANSLATION_X) / GAME_COORD_SCALE),
   };
 }
+
+export function gameToWorld(x: number, y: number) {
+  return { worldX: y * GAME_COORD_SCALE - GAME_COORD_TRANSLATION_X,
+    worldY: x * GAME_COORD_SCALE + GAME_COORD_TRANSLATION_Y };
+}
+
+export function markerKey(p: { category: string; type: string; worldX: number; worldY: number }) {
+  if (!p.type || !p.category || !isOnMainMap(p.worldX, p.worldY) ||
+    !Number.isFinite(p.worldX) || !Number.isFinite(p.worldY)) throw Error('无效地图点位');
+  return ['palpagos', p.category, p.type, p.worldX, p.worldY].join(':');
+}

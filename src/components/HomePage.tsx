@@ -127,7 +127,7 @@ export function HomePage({ pals, breedableCount, uniqueBreedCount, onNavigate }:
             <span className="home-card-label">配种查询</span>
             <span className="home-card-desc">单步 A + B = C · 多代链路规划</span>
             <span className="home-card-meta">
-              {breedableCount} 只可配种 · {uniqueBreedCount} 条特殊组合
+              {breedableCount} 只可配种 · {uniqueBreedCount} 条跨物种规则
             </span>
           </button>
 

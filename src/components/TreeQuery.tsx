@@ -1,3 +1,4 @@
+import { useChainPreferences } from '../lib/chainSession';
 import {
   useCallback,
   useEffect,
@@ -7,7 +8,7 @@ import {
   useTransition,
 } from 'react';
 import type { BreedingContext } from '../lib/breeding';
-import { getDisplayName } from '../lib/breeding';
+import { getDisplayName, conditionLabel } from '../lib/breeding';
 import {
   type BreedingTreeNode,
   TREE_MAX_DEPTH,
@@ -43,7 +44,7 @@ interface TreeQueryProps {
 
 function MethodBadge({ pair, child }: { pair: BreedingPair; child: Pal }) {
   if (pair.isUnique) {
-    return <span className="method-tag method-unique">特殊</span>;
+    return <span className="method-tag method-unique">{conditionLabel(pair.parentA, pair.parentB, pair) || '特殊'}</span>;
   }
   if (pair.parentA.devName === pair.parentB.devName) {
     return <span className="method-tag method-same_species">同种</span>;
@@ -366,7 +367,7 @@ function TreeNodeView({
 function StepMethodTag({ step }: { step: BreedingStep }) {
   return (
     <span className={`method-tag method-${step.method}`}>
-      {step.method === 'unique' && '特殊'}
+      {step.method === 'unique' && (conditionLabel(step.lineage, step.mate, step) || '特殊')}
       {step.method === 'same_species' && '同种'}
       {step.method === 'formula' && `公式 ${step.childRank ?? ''}`}
     </span>
@@ -433,6 +434,8 @@ export function TreeQuery({
   const [chains, setChains] = useState<BreedingChain[]>([]);
   const [chainIndex, setChainIndex] = useState(0);
   const [truncated, setTruncated] = useState(false);
+  const { owned, order, filter } = useChainPreferences();
+  const [incomplete, setIncomplete] = useState(false);
   const [transferSearched, setTransferSearched] = useState(false);
   const [isPending, startTransition] = useTransition();
   const pairCacheRef = useRef(new Map<string, BreedingPair[]>());
@@ -475,7 +478,12 @@ export function TreeQuery({
   function buildTransferTree() {
     if (!start || !goal || start.devName === goal.devName) return;
     startTransition(() => {
-      const result = ctx.findChains(start, goal);
+      const ids = new Set(owned);
+      ids.delete(start.devName);
+      const result = ctx.findChains(start, goal, 5, {
+        owned: ids, order, filter: !ids.size && filter === 'uses_owned' ? 'all' : filter,
+      });
+      setIncomplete(result.incomplete);
       const list = result.chains.slice(0, MAX_CHAIN_CHOICES);
       setChains(list);
       setTruncated(result.truncated || result.chains.length > MAX_CHAIN_CHOICES);
@@ -519,16 +527,9 @@ export function TreeQuery({
         (node.transferRole === 'goal' || node.transferRole === 'lineage');
 
       if (keepLineage && node.parentLeft) {
-        const lineageDev = node.parentLeft.pal.devName;
-        const mate =
-          pair.parentA.devName === lineageDev
-            ? pair.parentB
-            : pair.parentB.devName === lineageDev
-              ? pair.parentA
-              : pair.parentB;
         setTree((prev) =>
           prev
-            ? replaceMateKeepingLineage(prev, pickerNodeId, mate, pair.isUnique)
+            ? replaceMateKeepingLineage(prev, pickerNodeId, pair)
             : prev,
         );
       } else {
@@ -602,7 +603,8 @@ export function TreeQuery({
       {subMode === 'transfer' ? (
         <>
           <p className="query-desc">
-            固定带词条的起始帕鲁与目标帕鲁，按最短链路展开为树：左支传承词条，右支为每步配种素材。
+            沿用链路查询的库存和筛选，按{order === 'materials' ? '最少缺料' : '最少步骤'}排序。
+            左支传承词条，右支为每步配种素材。
             可切换其它链路；对素材点「标记未拥有」可继续反向展开；连线上的「…」可更换本步素材（保持词条载体）。
           </p>
           <div className="select-row tree-select-row">
@@ -671,7 +673,7 @@ export function TreeQuery({
         <div className="tree-chain-picker">
           <p className="tree-chain-picker-label">
             可选链路 {chains.length} 条
-            {truncated ? '（已截断）' : ''}
+            {incomplete ? '（搜索未完成）' : truncated ? '（仅展示部分）' : ''}
             · 当前方案 {chainIndex + 1}
           </p>
           <div className="tree-chain-options">
@@ -722,7 +724,7 @@ export function TreeQuery({
       {!tree && !isPending && subMode === 'transfer' && start && goal && start.devName !== goal.devName && (
         <div className="no-result">
           {transferSearched
-            ? '未找到传递链路（最长 5 步内）。可尝试换起始/目标，或改用素材展开。'
+            ? incomplete ? '搜索尚未完成，请调整材料或排序。' : '当前条件下 5 步内没有可用路线。请在链路查询中检查库存和筛选条件。'
             : '点击「生成传递树」查找词条传递路线'}
         </div>
       )}

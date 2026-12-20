@@ -1,49 +1,21 @@
-import type { BreedingChain } from '../types/breeding';
-import type { ChainOwnershipFilter } from '../lib/chainFilter';
+import { useState } from 'react';
+import type { ChainOwnershipFilter } from './chainFilter';
+import type { ChainOrder } from './chainPlanner';
 
-export interface ChainQueryResult {
-  chains: BreedingChain[];
-  truncated: boolean;
+interface Preferences {
+  owned: Set<string>;
+  filter: ChainOwnershipFilter;
+  order: ChainOrder;
 }
 
-export interface ChainSessionSnapshot {
-  result: ChainQueryResult;
-  ownedIds: Set<string>;
-  ownershipFilter: ChainOwnershipFilter;
-  expandedGroups: Set<number>;
-}
+// Keep only preferences across tabs. Results belong to the versioned engine cache.
+let session: Preferences = { owned: new Set(), filter: 'all', order: 'materials' };
 
-const sessionCache = new Map<string, ChainSessionSnapshot>();
-
-function sessionKey(startId: string, goalId: string): string {
-  return `${startId}|${goalId}`;
-}
-
-export function loadChainSession(
-  startId: string,
-  goalId: string,
-): ChainSessionSnapshot | null {
-  if (!startId || !goalId) return null;
-  const cached = sessionCache.get(sessionKey(startId, goalId));
-  if (!cached) return null;
-  return {
-    result: cached.result,
-    ownedIds: new Set(cached.ownedIds),
-    ownershipFilter: cached.ownershipFilter,
-    expandedGroups: new Set(cached.expandedGroups),
-  };
-}
-
-export function saveChainSession(
-  startId: string,
-  goalId: string,
-  snapshot: ChainSessionSnapshot,
-): void {
-  if (!startId || !goalId) return;
-  sessionCache.set(sessionKey(startId, goalId), {
-    result: snapshot.result,
-    ownedIds: new Set(snapshot.ownedIds),
-    ownershipFilter: snapshot.ownershipFilter,
-    expandedGroups: new Set(snapshot.expandedGroups),
-  });
+export function useChainPreferences() {
+  const [prefs, setPrefs] = useState(session);
+  function change(update: Partial<Preferences>) {
+    session = { ...prefs, ...update };
+    setPrefs(session);
+  }
+  return { ...prefs, change };
 }

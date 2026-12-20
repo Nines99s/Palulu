@@ -1,10 +1,10 @@
-import { useDeferredValue, useEffect, useMemo, useRef, useState, useTransition } from 'react';
+import { useDeferredValue, useMemo, useRef, useState } from 'react';
 import type { BreedingChain, BreedingStep, Pal } from '../types/breeding';
 import type { BreedingContext } from '../lib/breeding';
-import { getDisplayName } from '../lib/breeding';
-import { loadChainSession, saveChainSession, type ChainQueryResult } from '../lib/chainSession';
+import { getDisplayName, conditionLabel } from '../lib/breeding';
+import { useChainPreferences } from '../lib/chainSession';
 import { createChainFavorite } from '../lib/favorites';
-import { filterChainsByOwnership, type ChainOwnershipFilter, type FilteredChain } from '../lib/chainFilter';
+import { analyzeChainOwnership, type FilteredChain } from '../lib/chainFilter';
 import { FavoriteButton } from './FavoriteButton';
 import { PalIcon } from './PalIcon';
 import { PalSelect } from './PalSelect';
@@ -22,7 +22,7 @@ interface ChainQueryProps {
 function StepMethodTag({ step }: { step: BreedingStep }) {
   return (
     <span className={`method-tag method-${step.method}`}>
-      {step.method === 'unique' && '特殊'}
+      {step.method === 'unique' && (conditionLabel(step.lineage, step.mate, step) || '特殊')}
       {step.method === 'same_species' && '同种'}
       {step.method === 'formula' && `公式 ${step.childRank ?? ''}`}
     </span>
@@ -62,10 +62,10 @@ function ChainCard({
           <span className="chain-length">
             {chain.length} 步
             {showOwnership && ownership.missingMates.length > 0 && (
-              <span className="chain-missing-count"> · 缺 {ownership.missingMates.length} 只</span>
+              <span className="chain-missing-count"> · 缺 {ownership.missingMates.length} 种</span>
             )}
             {showOwnership && ownership.allMatesOwned && (
-              <span className="chain-ready-tag"> · 材料齐全</span>
+              <span className="chain-ready-tag"> · 物种已齐</span>
             )}
           </span>
           <FavoriteButton input={favoriteInput} compact />
@@ -74,7 +74,7 @@ function ChainCard({
       <ol className="chain-steps">
         {chain.steps.map((step, i) => {
           const mateOwned = effectiveOwned.has(step.mate.devName);
-          const lineageOwned = effectiveOwned.has(step.lineage.devName);
+          const lineageOwned = i === 0;
           return (
             <li
               key={`${step.lineage.devName}+${step.mate.devName}=${step.child.devName}-${i}`}
@@ -82,7 +82,7 @@ function ChainCard({
             >
               <div className={`chain-pal${showOwnership && lineageOwned ? ' owned' : ''}`}>
                 <PalIcon pal={step.lineage} size={40} showName />
-                {showOwnership && lineageOwned && <span className="pal-status owned">已有</span>}
+                {showOwnership && <span className="pal-status owned">{lineageOwned ? '起点' : '上步产出'}</span>}
               </div>
               <span className="plus">+</span>
               <div
@@ -91,7 +91,7 @@ function ChainCard({
                 <PalIcon pal={step.mate} size={40} showName />
                 {showOwnership && (
                   <span className={`pal-status${mateOwned ? ' owned' : ' missing'}`}>
-                    {mateOwned ? '已有' : '需补充'}
+                    {mateOwned ? '已有' : chain.steps.slice(0, i).some((s) => s.mate === step.mate) ? '复用' : '需补充'}
                   </span>
                 )}
               </div>
@@ -114,7 +114,7 @@ function ChainCard({
             ))}
           </p>
         ) : (
-          <p className="chain-mates chain-mates-ready">所需配种材料均已具备</p>
+          <p className="chain-mates chain-mates-ready">所需物种已齐，请确认亲本性别</p>
         )
       ) : (
         <p className="chain-mates">
@@ -131,174 +131,61 @@ function ChainCard({
   );
 }
 
-function groupFilteredChains(items: FilteredChain[]): Map<number, FilteredChain[]> {
-  const groups = new Map<number, FilteredChain[]>();
-  for (const item of items) {
-    const list = groups.get(item.chain.length) ?? [];
-    list.push(item);
-    groups.set(item.chain.length, list);
-  }
-  return groups;
-}
-
 export function ChainQuery({ ctx, startId, goalId, onStartChange, onGoalChange }: ChainQueryProps) {
   const start = ctx.palByDev.get(startId);
   const goal = ctx.palByDev.get(goalId);
-  const initialSession = useMemo(() => loadChainSession(startId, goalId), [startId, goalId]);
   const chainResultRef = useRef<HTMLDivElement>(null);
+  const { owned, order, filter, change } = useChainPreferences();
+  const ownedIds = useMemo(() => {
+    const ids = new Set(owned);
+    ids.delete(startId);
+    return ids;
+  }, [owned, startId]);
+  const ownershipFilter = filter === 'uses_owned' && !ownedIds.size ? 'all' : filter;
+  const excludeStartIds = useMemo(() => new Set([startId]), [startId]);
+  const request = useMemo(() => ({ start, goal, owned: ownedIds, filter: ownershipFilter, order }),
+    [start, goal, ownedIds, ownershipFilter, order]);
+  const deferred = useDeferredValue(request);
+  const computing = deferred !== request;
+  const [page, setPage] = useState({ request, count: 8 });
+  const visible = page.request === request ? page.count : 8;
 
-  const [isPending, startTransition] = useTransition();
-  const deferredStartId = useDeferredValue(startId);
-  const deferredGoalId = useDeferredValue(goalId);
-  const deferredStart = ctx.palByDev.get(deferredStartId);
-  const deferredGoal = ctx.palByDev.get(deferredGoalId);
-  const inputsStale = deferredStartId !== startId || deferredGoalId !== goalId;
+  function toggleOwned(id: string) {
+    const next = new Set(owned);
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+    change({ owned: next, filter: next.size ? filter : 'all' });
+  }
 
-  const [result, setResult] = useState<ChainQueryResult | null>(() => initialSession?.result ?? null);
-  const [isQuerying, setIsQuerying] = useState(() => !initialSession?.result);
-  const [ownedIds, setOwnedIds] = useState<Set<string>>(() => initialSession?.ownedIds ?? new Set());
-  const [ownershipFilter, setOwnershipFilter] = useState<ChainOwnershipFilter>(
-    () => initialSession?.ownershipFilter ?? 'all',
-  );
-  const [expandedGroups, setExpandedGroups] = useState<Set<number>>(
-    () => initialSession?.expandedGroups ?? new Set(),
-  );
-
-  const computing = inputsStale || isPending || isQuerying;
-
-  useEffect(() => {
-    if (ownedIds.size === 0 && ownershipFilter !== 'all') {
-      setOwnershipFilter('all');
-    }
-  }, [ownedIds.size, ownershipFilter]);
-
-  useEffect(() => {
-    const session = loadChainSession(startId, goalId);
-    if (!session) {
-      setOwnedIds(new Set());
-      setOwnershipFilter('all');
-      return;
-    }
-    setOwnedIds(session.ownedIds);
-    setOwnershipFilter(session.ownershipFilter);
-    if (session.result) {
-      setResult(session.result);
-      setIsQuerying(false);
-    }
-  }, [startId, goalId]);
-
-  useEffect(() => {
-    let cancelled = false;
-
-    if (!deferredStart || !deferredGoal || deferredStart.devName === deferredGoal.devName) {
-      setResult({ chains: [], truncated: false });
-      setIsQuerying(false);
-      return () => {
-        cancelled = true;
-      };
-    }
-
-    if (ctx.hasCachedChains(deferredStart, deferredGoal)) {
-      const cached = ctx.findChains(deferredStart, deferredGoal);
-      setResult(cached);
-      setIsQuerying(false);
-      return () => {
-        cancelled = true;
-      };
-    }
-
-    setIsQuerying(true);
-    const frameId = requestAnimationFrame(() => {
-      startTransition(() => {
-        if (cancelled) return;
-        const nextResult = ctx.findChains(deferredStart, deferredGoal);
-        if (!cancelled) {
-          setResult(nextResult);
-          setIsQuerying(false);
-        }
-      });
+  const response = useMemo(() => {
+    const { start: a, goal: b } = deferred;
+    if (!a || !b || a === b) return null;
+    const result = ctx.findChains(a, b, 5, deferred);
+    const alternate = !result.chains.length && !result.incomplete && deferred.filter === 'fully_owned'
+      ? ctx.findChains(a, b, 5, { owned: deferred.owned, order: 'materials' }) : null;
+    const describe = (chain: BreedingChain) => ({
+      chain, ownership: analyzeChainOwnership(chain, deferred.owned, a.devName),
     });
-
-    return () => {
-      cancelled = true;
-      cancelAnimationFrame(frameId);
+    return {
+      ...result,
+      items: result.chains.map(describe),
+      suggestion: alternate?.chains[0] && describe(alternate.chains[0]),
+      incomplete: result.incomplete || alternate?.incomplete,
+      selfOnly: ctx.findPairs(b).every((p) => p.parentA === b && p.parentB === b),
     };
-  }, [ctx, deferredStart, deferredGoal]);
+  }, [ctx, deferred]);
 
-  useEffect(() => {
-    if (!startId || !goalId || !result) return;
-    saveChainSession(startId, goalId, {
-      result,
-      ownedIds,
-      ownershipFilter,
-      expandedGroups,
-    });
-  }, [startId, goalId, result, ownedIds, ownershipFilter, expandedGroups]);
-
-  const chains = useMemo(() => result?.chains ?? [], [result]);
-  const truncated = result?.truncated ?? false;
-
-  const filteredChains = useMemo(() => {
-    if (!deferredStart || computing) return [];
-    return filterChainsByOwnership(chains, ownedIds, deferredStart.devName, ownershipFilter);
-  }, [chains, ownedIds, ownershipFilter, deferredStart, computing]);
-
-  const excludeStartIds = useMemo(
-    () => (start ? new Set([start.devName]) : undefined),
-    [start],
-  );
-
-  const groups = useMemo(() => groupFilteredChains(filteredChains), [filteredChains]);
-  const sortedLengths = useMemo(() => [...groups.keys()].sort((a, b) => a - b), [groups]);
-
-  const showOwnership = ownedIds.size > 0;
-
-  const sortedLengthsKey = sortedLengths.join(',');
-  const expandedInitKeyRef = useRef('');
-
-  useEffect(() => {
-    if (computing) return;
-
-    const initKey = `${startId}|${goalId}|${sortedLengthsKey}`;
-    if (expandedInitKeyRef.current === initKey) return;
-    expandedInitKeyRef.current = initKey;
-
-    if (sortedLengths.length === 0) {
-      setExpandedGroups(new Set());
-      return;
-    }
-
-    const session = loadChainSession(startId, goalId);
-    if (session) {
-      setExpandedGroups(new Set(session.expandedGroups));
-      return;
-    }
-
-    setExpandedGroups(new Set([sortedLengths[0]]));
-  }, [startId, goalId, sortedLengthsKey, sortedLengths, computing]);
-
-  function toggleGroup(len: number) {
-    setExpandedGroups((prev) => {
-      const next = new Set(prev);
-      if (next.has(len)) next.delete(len);
-      else next.add(len);
-      return next;
-    });
-  }
-
-  function toggleOwned(devName: string) {
-    setOwnedIds((prev) => {
-      const next = new Set(prev);
-      if (next.has(devName)) next.delete(devName);
-      else next.add(devName);
-      return next;
-    });
-  }
+  const best = response?.items[0];
+  const suggestion = response?.suggestion;
+  const missingNames = (item: FilteredChain) =>
+    item.ownership.missingMates.map((p) => p.nameZh).join('、');
+  const byMaterials = order === 'materials';
+  const showAll = () => change({ filter: 'all', order: 'materials' });
 
   return (
     <div className="query-panel">
       <p className="query-desc">
-        指定起点 A 与终点 E，查找多代配种链路（每步传承上一子代，最长 5 步）
+        每步由上一代子代继续配种，最多 5 步。未勾选终点时，路线不会要求先拥有目标。
       </p>
       <div className="select-row">
         <PalSelect
@@ -328,7 +215,7 @@ export function ChainQuery({ ctx, startId, goalId, onStartChange, onGoalChange }
           pals={ctx.breedablePals}
           ownedIds={ownedIds}
           onToggle={toggleOwned}
-          onClear={() => setOwnedIds(new Set())}
+          onClear={() => change({ owned: new Set(), filter: 'all' })}
           searchIndex={ctx.palSearchIndex}
           excludeIds={excludeStartIds}
         />
@@ -339,7 +226,7 @@ export function ChainQuery({ ctx, startId, goalId, onStartChange, onGoalChange }
               type="radio"
               name="chain-ownership-filter"
               checked={ownershipFilter === 'all'}
-              onChange={() => setOwnershipFilter('all')}
+              onChange={() => change({ filter: 'all' })}
             />
             显示全部
           </label>
@@ -348,8 +235,7 @@ export function ChainQuery({ ctx, startId, goalId, onStartChange, onGoalChange }
               type="radio"
               name="chain-ownership-filter"
               checked={ownershipFilter === 'fully_owned'}
-              onChange={() => setOwnershipFilter('fully_owned')}
-              disabled={ownedIds.size === 0}
+              onChange={() => change({ filter: 'fully_owned' })}
             />
             仅材料齐全
           </label>
@@ -358,15 +244,28 @@ export function ChainQuery({ ctx, startId, goalId, onStartChange, onGoalChange }
               type="radio"
               name="chain-ownership-filter"
               checked={ownershipFilter === 'uses_owned'}
-              onChange={() => setOwnershipFilter('uses_owned')}
+              onChange={() => change({ filter: 'uses_owned' })}
               disabled={ownedIds.size === 0}
             />
-            包含已选材料
+            使用至少一种已选材料
           </label>
         </div>
-        {start && (
-          <p className="chain-owned-hint">起点「{getDisplayName(start)}」默认视为已有</p>
-        )}
+        <div className="chain-filter-options">
+          <span className="chain-filter-label">推荐排序</span>
+          <label className="chain-filter-check">
+            <input type="radio" name="chain-order" checked={byMaterials}
+              onChange={() => change({ order: 'materials' })} />
+            最少缺料
+          </label>
+          <label className="chain-filter-check">
+            <input type="radio" name="chain-order" checked={!byMaterials}
+              onChange={() => change({ order: 'steps' })} />
+            最少步骤
+          </label>
+        </div>
+        <p className="chain-owned-hint">
+          起点默认已有，不计入已选材料。按出发前的库存统计配偶，重复使用只算一种。请另行确认亲本性别。
+        </p>
       </div>
 
       {(!start || !goal) && (
@@ -384,79 +283,47 @@ export function ChainQuery({ ctx, startId, goalId, onStartChange, onGoalChange }
         </div>
       )}
 
-      {start && goal && start.devName !== goal.devName && !computing && deferredStart && deferredGoal && (
+      {start && goal && !computing && response && (
         <div className="chain-result" ref={chainResultRef}>
-          <div className="target-header">
-            <PalIcon pal={deferredStart} size={56} showName />
-            <span className="chain-arrow-lg">→ … →</span>
-            <PalIcon pal={deferredGoal} size={56} showName />
-            <div className="target-info">
-              <p className="pair-count">
-                {ownedIds.size > 0 && ownershipFilter !== 'all' ? (
-                  <>
-                    筛选后 {filteredChains.length} 条
-                    {chains.length !== filteredChains.length && ` / 共 ${chains.length} 条`}
-                  </>
-                ) : (
-                  <>共 {chains.length} 条链路</>
-                )}
-                {truncated && '（已达上限，更多结果被省略）'}
-              </p>
-            </div>
-          </div>
-
-          {filteredChains.length > 0 ? (
-            <div className="chain-groups">
-              {sortedLengths.map((len) => {
-                const expanded = expandedGroups.has(len);
-                const count = (groups.get(len) ?? []).length;
-                return (
-                  <section key={len} className={`chain-group${expanded ? ' expanded' : ' collapsed'}`}>
-                    <button
-                      type="button"
-                      className="chain-group-toggle"
-                      aria-expanded={expanded}
-                      onClick={() => toggleGroup(len)}
-                    >
-                      <span className="chain-group-title-text">
-                        {len} 步链路
-                        <span className="chain-group-count">（{count} 条）</span>
-                      </span>
-                      <span className="chain-group-chevron">{expanded ? '▼' : '▶'}</span>
-                    </button>
-                    {expanded && (
-                      <ul className="chain-list">
-                        {(groups.get(len) ?? []).map((item, i) => (
-                          <ChainCard
-                            key={chainKey(item.chain)}
-                            item={item}
-                            index={i}
-                            ownedIds={ownedIds}
-                            startDevName={deferredStart.devName}
-                            showOwnership={showOwnership}
-                            start={deferredStart}
-                            goal={deferredGoal}
-                          />
-                        ))}
-                      </ul>
-                    )}
-                  </section>
-                );
-              })}
-            </div>
-          ) : chains.length > 0 ? (
-            <div className="no-result">
-              {ownershipFilter === 'fully_owned'
-                ? '当前已有帕鲁条件下无完全匹配的方案，可取消筛选或补充更多已有帕鲁'
-                : ownershipFilter === 'uses_owned'
-                  ? '当前筛选条件下无包含已选材料的方案，可调整已有帕鲁或切换筛选方式'
-                  : '当前已有帕鲁条件下无完全匹配的方案，可取消筛选或补充更多已有帕鲁'}
-            </div>
-          ) : (
-            <div className="no-result">
-              {deferredGoal.canBeChild
-                ? '5 步内未找到配种链路，可尝试更换起点或终点'
-                : '终点帕鲁无法通过常规配种公式获得'}
+          {response.incomplete && (
+            <p className="chain-alert" role="status">搜索量较大，尚未查完。请缩小材料范围，或改为最少步骤优先。</p>
+          )}
+          {best ? (
+            <>
+              <div className="chain-recommendation" role="status">
+                <strong>{byMaterials ? '最少缺料' : '最少步骤'} · 推荐方案 1</strong>
+                <p>{start.nameZh} → {goal.nameZh} · {best.chain.length} 步 · {best.ownership.allMatesOwned
+                  ? '材料物种已齐' : '需补 ' + best.ownership.missingMates.length + ' 种：' + missingNames(best)}</p>
+                <small>{byMaterials ? '缺料相同时优先步骤少的路线' : '步数相同时优先缺料少的路线'}
+                  {' · '}{response.truncated ? '仅展示排序前 80 条' : '已找到 ' + response.items.length + ' 条'}</small>
+              </div>
+              <ol className="chain-list">
+                {response.items.slice(0, visible).map((item, i) => (
+                  <ChainCard key={chainKey(item.chain)} item={item} index={i}
+                    ownedIds={ownedIds} startDevName={startId} showOwnership start={start} goal={goal} />
+                ))}
+              </ol>
+              {visible < response.items.length && (
+                <button type="button" className="chain-action" onClick={() => setPage({ request, count: visible + 8 })}>
+                  显示更多方案（已展示 {visible} / {response.items.length}）
+                </button>
+              )}
+            </>
+          ) : !response.incomplete && (
+            <div className="no-result" role="status">
+              {response.selfOnly ? (
+                <p>{goal.nameZh} 在当前数据中只能同种繁殖，无法从其他物种传递。</p>
+              ) : suggestion ? (
+                <>
+                  <p>已有物种在 5 步内无法配出目标。最少还需补 {suggestion.ownership.missingMates.length} 种：{missingNames(suggestion)}。</p>
+                  <button type="button" className="chain-action" onClick={showAll}>查看补齐后的 {suggestion.chain.length} 步方案</button>
+                </>
+              ) : ownershipFilter === 'uses_owned' ? (
+                <>
+                  <p>5 步内没有使用已选材料的路线。</p>
+                  <button type="button" className="chain-action" onClick={showAll}>查看不限材料的路线</button>
+                </>
+              ) : <p>当前规则下 5 步内没有到达目标的路线，可尝试更换起点。</p>}
             </div>
           )}
         </div>
